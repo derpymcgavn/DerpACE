@@ -1,0 +1,102 @@
+{
+  "Passed": true,
+  "Count": 31,
+  "Checks": [
+    "No additions/removals:client_portal.dat",
+    "Only0100FA07 equals the exact properZ180 candidate",
+    "All87326unrelated payloads\u002Bmetadata exact:client_portal.dat",
+    "No additions/removals:client_highres.dat",
+    "All2640unrelated payloads\u002Bmetadata exact:client_highres.dat",
+    "No additions/removals:client_cell_1.dat",
+    "All805348unrelated payloads\u002Bmetadata exact:client_cell_1.dat",
+    "No additions/removals:client_local_English.dat",
+    "All118unrelated payloads\u002Bmetadata exact:client_local_English.dat",
+    "Exactly one mesh changes across all four databases",
+    "Actual native geometry obeys exact rigid transform and inverse proof; normalized unrelated bytes exact",
+    "V1i drawing-safe70byte placeholder retained byte-exact",
+    "Native setup/grip/placements/material/atlas/icon exact:0x0200FA0E",
+    "Native setup/grip/placements/material/atlas/icon exact:0x0800FCD8",
+    "Native setup/grip/placements/material/atlas/icon exact:0x05FFFD06",
+    "Native setup/grip/placements/material/atlas/icon exact:0x06FFFBAB",
+    "Native setup/grip/placements/material/atlas/icon exact:0x06FFFBAA",
+    "Existing world/native catalog exact:bow-ids.json",
+    "Existing world/native catalog exact:hammer-ids.json",
+    "Existing world/native catalog exact:hammer-colors.json",
+    "Existing world/native catalog exact:katar-ids.json",
+    "Existing world/native catalog exact:oathblade-ids.json",
+    "Existing world/native catalog exact:oathblade-fx-manifest.json",
+    "Existing world/native catalog exact:mounts.json",
+    "ImmutableV1i source unchanged:client_portal.dat",
+    "ImmutableV1i source unchanged:client_highres.dat",
+    "ImmutableV1i source unchanged:client_cell_1.dat",
+    "ImmutableV1i source unchanged:client_local_English.dat",
+    "Entire non-Portal DAT exact:client_highres.dat",
+    "Entire non-Portal DAT exact:client_cell_1.dat",
+    "Entire non-Portal DAT exact:client_local_English.dat"
+  ],
+  "OnlyChangedIds": [
+    "0x0100FA07"
+  ],
+  "ChangedRecords": 1,
+  "AddedRecords": 0,
+  "UnchangedOriginalEntries": 895432,
+  "UnchangedByDatabase": {
+    "client_portal.dat": 87326,
+    "client_highres.dat": 2640,
+    "client_cell_1.dat": 805348,
+    "client_local_English.dat": 118
+  },
+  "AllUnrelatedPayloadsAndMetadataExact": true,
+  "SafeV1iPlaceholderPreserved": true,
+  "BowSetupGripPlacementsScalesTexturesIconSqlIdsExact": true,
+  "AllPreviousWeaponsAndFXExact": true,
+  "Geometry": {
+    "Axis": "native \u002BZ curve/depth axis",
+    "Degrees": 180,
+    "Determinant": 1,
+    "Pivot": [
+      -0.02625,
+      0,
+      0.0205
+    ],
+    "MatrixDiagonal": [
+      -1,
+      -1,
+      1
+    ],
+    "Translation": [
+      -0.0525,
+      0,
+      0
+    ],
+    "UpperLowerYSwapped": true,
+    "CurveZPreserved": true,
+    "DrawnGripFixed": true,
+    "NormalLengthsPreserved": true,
+    "UVsWindingMaterialsAndIndicesByteExact": true,
+    "MaximumInversePositionError": 3.7252903E-09,
+    "MaximumInverseNormalError": 0,
+    "NativeTriangles": 604,
+    "NativeVertices": 470
+  },
+  "SourceHashes": {
+    "client_portal.dat": "24C658A6A886647A60462E69E95E4D55BEE45E64AE209F4E149E51535FEE15A8",
+    "client_highres.dat": "FCDA2BA1BEFE713946BEE8B879CC9354A7A38404DB897693005FEFEEB785AB28",
+    "client_cell_1.dat": "6DB0ABF00FBCEED62C3F1EE842EE7C1F423D732BED77A5B7C102EE89A52AB99E",
+    "client_local_English.dat": "E85C820280C88FAC7DF6C8043F5E24596E9C8774193AF4123D756546F78FB2BB"
+  },
+  "FinalHashes": {
+    "client_portal.dat": "BF5BE7927EF2F4C700D73EDFBCB303441324B7AC93FC0FB5B1B2C8269AF76927",
+    "client_highres.dat": "FCDA2BA1BEFE713946BEE8B879CC9354A7A38404DB897693005FEFEEB785AB28",
+    "client_cell_1.dat": "6DB0ABF00FBCEED62C3F1EE842EE7C1F423D732BED77A5B7C102EE89A52AB99E",
+    "client_local_English.dat": "E85C820280C88FAC7DF6C8043F5E24596E9C8774193AF4123D756546F78FB2BB"
+  },
+  "OriginalMeshSha256": "CAFE40C2B9DBA3B31FC2E478AD0C38CD63FFAA4CB092484C1DFD76293DA4DCFE",
+  "CandidateMeshSha256": "D8FC7EF7C79FEBC68534F58EF0600580D4FD4807319342BF0E1F7BE91F062D16",
+  "SafePlaceholderSha256": "6C96CF72BD7D76EA92A114304E6F1A7FF27B5FCA7C3F6109CDE6D3A6BF2397E1",
+  "PlanSha256": "A140E0791D28442C3BB748548BFB059A7AFD8D2670D16F95D27BCA25C828CA6B",
+  "AuthorSha256": "45993E2B2367F4696C3069F0DDBCDB41AC6D460B755072EE4040CA1F179943BF",
+  "StudioSha256": "0A960672ACEAE4D5C193AE36DEBE20F03E429094A7A11221348D72BCA90F3852",
+  "NativeClientLoaded": false,
+  "Scope": "Proper orientation transform and exact unrelated-record preservation; native appearance/user approval separate."
+}

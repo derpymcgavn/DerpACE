@@ -1,0 +1,531 @@
+{
+  "Version": 1,
+  "ExpectedDefinitions": [
+    {
+      "DID": {
+        "1": 33618455,
+        "3": 536870932,
+        "8": 117439415,
+        "22": 872415275
+      },
+      "Int": {
+        "1": 1,
+        "5": 550,
+        "9": 33554432,
+        "16": 1,
+        "19": 340,
+        "44": 8,
+        "45": 4,
+        "46": 8,
+        "47": 4,
+        "48": 41,
+        "49": 50,
+        "51": 5,
+        "93": 1044,
+        "292": 2,
+        "353": 11
+      },
+      "Bool": {
+        "22": 1
+      },
+      "Wcid": 900001,
+      "Float": {
+        "21": 1.0,
+        "22": 0.6,
+        "29": 1.0,
+        "62": 1.0
+      },
+      "String": {
+        "1": "Crimson-Eyed Warhammer",
+        "16": "A two-handed bludgeoning warhammer. Crimson eyes glow within its shadowed head."
+      },
+      "ClassName": "ace900001-crimson-eyed-warhammer",
+      "WeenieType": 6
+    },
+    {
+      "DID": {
+        "1": 33618454,
+        "3": 536870932,
+        "8": 117439415,
+        "22": 872415275
+      },
+      "Int": {
+        "1": 1,
+        "5": 550,
+        "9": 33554432,
+        "16": 1,
+        "19": 340,
+        "44": 8,
+        "45": 4,
+        "46": 8,
+        "47": 4,
+        "48": 41,
+        "49": 50,
+        "51": 5,
+        "93": 1044,
+        "292": 2,
+        "353": 11
+      },
+      "Bool": {
+        "22": 1
+      },
+      "Wcid": 900002,
+      "Float": {
+        "21": 1.0,
+        "22": 0.6,
+        "29": 1.0,
+        "62": 1.0
+      },
+      "String": {
+        "1": "Frost Warhammer",
+        "16": "A solid two-handed bludgeoning warhammer with a Frost Warhammer finish, crimson eyes and faint shadow wisps."
+      },
+      "ClassName": "ace900002-frost-warhammer",
+      "WeenieType": 6
+    },
+    {
+      "DID": {
+        "1": 33618453,
+        "3": 536870932,
+        "8": 117439415,
+        "22": 872415275
+      },
+      "Int": {
+        "1": 1,
+        "5": 550,
+        "9": 33554432,
+        "16": 1,
+        "19": 340,
+        "44": 8,
+        "45": 4,
+        "46": 8,
+        "47": 4,
+        "48": 41,
+        "49": 50,
+        "51": 5,
+        "93": 1044,
+        "292": 2,
+        "353": 11
+      },
+      "Bool": {
+        "22": 1
+      },
+      "Wcid": 900003,
+      "Float": {
+        "21": 1.0,
+        "22": 0.6,
+        "29": 1.0,
+        "62": 1.0
+      },
+      "String": {
+        "1": "Emerald Warhammer",
+        "16": "A solid two-handed bludgeoning warhammer with a Emerald Warhammer finish, crimson eyes and faint shadow wisps."
+      },
+      "ClassName": "ace900003-emerald-warhammer",
+      "WeenieType": 6
+    },
+    {
+      "DID": {
+        "1": 33618452,
+        "3": 536870932,
+        "8": 117439415,
+        "22": 872415275
+      },
+      "Int": {
+        "1": 1,
+        "5": 550,
+        "9": 33554432,
+        "16": 1,
+        "19": 340,
+        "44": 8,
+        "45": 4,
+        "46": 8,
+        "47": 4,
+        "48": 41,
+        "49": 50,
+        "51": 5,
+        "93": 1044,
+        "292": 2,
+        "353": 11
+      },
+      "Bool": {
+        "22": 1
+      },
+      "Wcid": 900004,
+      "Float": {
+        "21": 1.0,
+        "22": 0.6,
+        "29": 1.0,
+        "62": 1.0
+      },
+      "String": {
+        "1": "Violet Warhammer",
+        "16": "A solid two-handed bludgeoning warhammer with a Violet Warhammer finish, crimson eyes and faint shadow wisps."
+      },
+      "ClassName": "ace900004-violet-warhammer",
+      "WeenieType": 6
+    },
+    {
+      "DID": {
+        "1": 33618451,
+        "3": 536870932,
+        "8": 117439415,
+        "22": 872415275
+      },
+      "Int": {
+        "1": 1,
+        "5": 550,
+        "9": 33554432,
+        "16": 1,
+        "19": 340,
+        "44": 8,
+        "45": 4,
+        "46": 8,
+        "47": 4,
+        "48": 41,
+        "49": 50,
+        "51": 5,
+        "93": 1044,
+        "292": 2,
+        "353": 11
+      },
+      "Bool": {
+        "22": 1
+      },
+      "Wcid": 900005,
+      "Float": {
+        "21": 1.0,
+        "22": 0.6,
+        "29": 1.0,
+        "62": 1.0
+      },
+      "String": {
+        "1": "Ember Warhammer",
+        "16": "A solid two-handed bludgeoning warhammer with a Ember Warhammer finish, crimson eyes and faint shadow wisps."
+      },
+      "ClassName": "ace900005-ember-warhammer",
+      "WeenieType": 6
+    },
+    {
+      "DID": {
+        "1": 33618450,
+        "3": 536870932,
+        "8": 117439415,
+        "22": 872415275
+      },
+      "Int": {
+        "1": 1,
+        "5": 550,
+        "9": 33554432,
+        "16": 1,
+        "19": 340,
+        "44": 8,
+        "45": 4,
+        "46": 8,
+        "47": 4,
+        "48": 41,
+        "49": 50,
+        "51": 5,
+        "93": 1044,
+        "292": 2,
+        "353": 11
+      },
+      "Bool": {
+        "22": 1
+      },
+      "Wcid": 900006,
+      "Float": {
+        "21": 1.0,
+        "22": 0.6,
+        "29": 1.0,
+        "62": 1.0
+      },
+      "String": {
+        "1": "Golden Warhammer",
+        "16": "A solid two-handed bludgeoning warhammer with a Golden Warhammer finish, crimson eyes and faint shadow wisps."
+      },
+      "ClassName": "ace900006-gold-warhammer",
+      "WeenieType": 6
+    },
+    {
+      "DID": {
+        "1": 33618449,
+        "3": 536870932,
+        "8": 117439415,
+        "22": 872415275
+      },
+      "Int": {
+        "1": 1,
+        "5": 550,
+        "9": 33554432,
+        "16": 1,
+        "19": 340,
+        "44": 8,
+        "45": 4,
+        "46": 8,
+        "47": 4,
+        "48": 41,
+        "49": 50,
+        "51": 5,
+        "93": 1044,
+        "292": 2,
+        "353": 11
+      },
+      "Bool": {
+        "22": 1
+      },
+      "Wcid": 900007,
+      "Float": {
+        "21": 1.0,
+        "22": 0.6,
+        "29": 1.0,
+        "62": 1.0
+      },
+      "String": {
+        "1": "Obsidian Warhammer",
+        "16": "A solid two-handed bludgeoning warhammer with a Obsidian Warhammer finish, crimson eyes and faint shadow wisps."
+      },
+      "ClassName": "ace900007-obsidian-warhammer",
+      "WeenieType": 6
+    },
+    {
+      "DID": {
+        "1": 33618448,
+        "3": 536870932,
+        "8": 117439407,
+        "22": 872415275
+      },
+      "Int": {
+        "1": 1,
+        "5": 135,
+        "9": 1048576,
+        "16": 1,
+        "19": 50,
+        "44": 4,
+        "45": 3,
+        "46": 1,
+        "47": 1,
+        "48": 44,
+        "49": 20,
+        "51": 1,
+        "93": 1044,
+        "353": 1
+      },
+      "Bool": {
+        "22": 1
+      },
+      "Wcid": 900008,
+      "Float": {
+        "21": 0.5,
+        "22": 0.5,
+        "29": 1.0,
+        "62": 1.0
+      },
+      "String": {
+        "1": "Shadowfang Katar",
+        "16": "A one-handed Heavy Weapons katar with a solid shadowed blade and crimson eyes."
+      },
+      "ClassName": "ace900008-shadowfang-katar",
+      "WeenieType": 6
+    },
+    {
+      "DID": {
+        "1": 33618447,
+        "3": 536870932,
+        "8": 117439404,
+        "22": 872415275
+      },
+      "Int": {
+        "1": 1,
+        "5": 450,
+        "8": 180,
+        "9": 1048576,
+        "16": 1,
+        "19": 240,
+        "44": 10,
+        "45": 3,
+        "46": 2,
+        "47": 6,
+        "48": 46,
+        "49": 40,
+        "51": 1,
+        "93": 1044,
+        "150": 103,
+        "151": 2,
+        "353": 2
+      },
+      "Bool": {
+        "22": 1
+      },
+      "Wcid": 900009,
+      "Float": {
+        "21": 0.95,
+        "22": 0.5,
+        "29": 1.0,
+        "39": 1.1,
+        "62": 1.0
+      },
+      "String": {
+        "1": "Crimson Oathblade",
+        "16": "A one-handed Finesse Weapons longsword with crimson eyes set into a shadowed blade."
+      },
+      "ClassName": "ace900009-crimson-oathblade",
+      "WeenieType": 6
+    },
+    {
+      "DID": {
+        "1": 33618446,
+        "3": 536870932,
+        "8": 117439402,
+        "22": 872415275
+      },
+      "Int": {
+        "1": 256,
+        "5": 980,
+        "8": 140,
+        "9": 4194304,
+        "16": 1,
+        "19": 350,
+        "44": 0,
+        "46": 16,
+        "48": 47,
+        "49": 45,
+        "50": 1,
+        "51": 2,
+        "52": 2,
+        "53": 3,
+        "60": 175,
+        "93": 1044,
+        "150": 103,
+        "151": 2,
+        "353": 8
+      },
+      "Bool": {
+        "11": 1,
+        "13": 1,
+        "14": 1,
+        "19": 1,
+        "22": 1
+      },
+      "Wcid": 900010,
+      "Float": {
+        "21": 0.0,
+        "22": 0.0,
+        "26": 27.3,
+        "29": 1.0,
+        "62": 1.0,
+        "63": 1.5,
+        "149": 1.0
+      },
+      "String": {
+        "1": "Shadow Crescent Longbow",
+        "16": "A longbow with the original shadowed crescent limbs and pale bindings. Uses ordinary arrows and Missile Weapons."
+      },
+      "ClassName": "ace900010-shadow-crescent-longbow",
+      "WeenieType": 3
+    },
+    {
+      "DID": {
+        "1": 33618445,
+        "3": 536870932,
+        "8": 117439400,
+        "22": 872415275
+      },
+      "Int": {
+        "1": 256,
+        "5": 960,
+        "8": 320,
+        "9": 4194304,
+        "16": 1,
+        "19": 275,
+        "44": 0,
+        "46": 32,
+        "48": 47,
+        "49": 60,
+        "50": 2,
+        "51": 2,
+        "52": 2,
+        "53": 3,
+        "60": 160,
+        "93": 1044,
+        "150": 103,
+        "151": 2,
+        "353": 9
+      },
+      "Bool": {
+        "11": 1,
+        "13": 1,
+        "14": 1,
+        "19": 1,
+        "22": 1
+      },
+      "Wcid": 900011,
+      "Float": {
+        "21": 0.0,
+        "22": 0.0,
+        "26": 24.9,
+        "29": 1.0,
+        "62": 1.0,
+        "63": 1.8
+      },
+      "String": {
+        "1": "Crimson Moon Crossbow",
+        "16": "A shadow-wreathed twin crescent crossbow. Uses ordinary quarrels and Missile Weapons."
+      },
+      "ClassName": "ace900011-crimson-moon-crossbow",
+      "WeenieType": 3
+    },
+    {
+      "DID": {
+        "1": 33618444,
+        "3": 536870932,
+        "8": 117439398,
+        "22": 872415275
+      },
+      "Int": {
+        "1": 256,
+        "5": 200,
+        "8": 15,
+        "9": 4194304,
+        "16": 1,
+        "19": 200,
+        "44": 0,
+        "46": 1024,
+        "48": 47,
+        "49": 15,
+        "50": 4,
+        "51": 2,
+        "53": 101,
+        "60": 120,
+        "93": 1044,
+        "150": 103,
+        "151": 2,
+        "353": 10
+      },
+      "Bool": {
+        "11": 1,
+        "13": 1,
+        "14": 1,
+        "19": 1,
+        "22": 1
+      },
+      "Wcid": 900012,
+      "Float": {
+        "21": 0.0,
+        "22": 0.0,
+        "26": 24.9,
+        "29": 1.0,
+        "62": 1.0,
+        "63": 1.7
+      },
+      "String": {
+        "1": "Bloodmoon Fang Atlatl",
+        "16": "A Bloodmoon Fang atlatl. Uses ordinary atlatl darts and Missile Weapons."
+      },
+      "ClassName": "ace900012-bloodmoon-fang-atlatl",
+      "WeenieType": 3
+    }
+  ],
+  "Source": "SELECT-only public ace_world templates900001..900012",
+  "CharacterDataRead": false
+}

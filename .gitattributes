@@ -1,6 +1,9 @@
 # Auto detect text files and perform LF normalization
 * text=auto
 
+# Release checksums describe exact payload bytes on every platform.
+Releases/** -text whitespace=trailing-space,space-before-tab,cr-at-eol
+
 # Custom for Visual Studio
 *.cs     diff=csharp
 *.sln    merge=union

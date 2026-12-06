@@ -1,0 +1,39 @@
+{
+  "Passed": true,
+  "ObjectIdLinkedTables": 22,
+  "CoreTypedTables": {
+    "Int": "weenie_properties_int",
+    "Float": "weenie_properties_float",
+    "Bool": "weenie_properties_bool",
+    "DID": "weenie_properties_d_i_d",
+    "String": "weenie_properties_string"
+  },
+  "UnsupportedExtraTables": [
+    "weenie_properties_anim_part",
+    "weenie_properties_attribute",
+    "weenie_properties_attribute_2nd",
+    "weenie_properties_body_part",
+    "weenie_properties_book",
+    "weenie_properties_book_page_data",
+    "weenie_properties_create_list",
+    "weenie_properties_emote",
+    "weenie_properties_event_filter",
+    "weenie_properties_generator",
+    "weenie_properties_i_i_d",
+    "weenie_properties_int64",
+    "weenie_properties_palette",
+    "weenie_properties_position",
+    "weenie_properties_skill",
+    "weenie_properties_spell_book",
+    "weenie_properties_texture_map"
+  ],
+  "WeaponCount": 12,
+  "CountRows": 276,
+  "AllWeaponExtraTablesEmpty": true,
+  "NestedEmoteActionsEmpty": true,
+  "CountsSource": "authoring/all-public-weapon-table-counts.tsv",
+  "CountsSHA256": "A3F2D98A28D7FCD97289FF48177CCAB69A9019526FDD44F65CF77B911DAB3679",
+  "SchemaSHA256": "0A91A502A801E5C959C61EAC58ED7AD943457B900078CB7FA0D11597C7901EC3",
+  "ExpectedMount54ExtraRows": 0,
+  "Scope": "SELECT-only public world templates; no character, account, admin or private-data export"
+}

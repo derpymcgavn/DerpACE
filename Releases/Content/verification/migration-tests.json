@@ -1,0 +1,139 @@
+{
+  "Passed": true,
+  "Cases": [
+    {
+      "Case": "Fresh66",
+      "Passed": true,
+      "Inserted": 66,
+      "Skipped": 0,
+      "All66FiveGroupsExact": true
+    },
+    {
+      "Case": "ExactRerun",
+      "Passed": true,
+      "Inserted": 0,
+      "Skipped": 66,
+      "All66FiveGroupsExact": true,
+      "ExactAllTableSnapshotUnchanged": true
+    },
+    {
+      "Case": "PartialNonPrefixEight",
+      "Passed": true,
+      "Inserted": 58,
+      "Skipped": 8,
+      "All66FiveGroupsExact": true,
+      "ExistingIdentitiesAndTimestampsUnchanged": true
+    },
+    {
+      "Case": "IntMismatch",
+      "Passed": true,
+      "ErrorCode": "3819",
+      "PersistentRowsAndIdsAndTimestampsUnchanged": true,
+      "BeforeSHA256": "257CF67A34C56D18951A951D4A5CF9DF81D5630E3E12659765C671CAC6951BB5",
+      "AfterSHA256": "257CF67A34C56D18951A951D4A5CF9DF81D5630E3E12659765C671CAC6951BB5"
+    },
+    {
+      "Case": "FloatMismatch",
+      "Passed": true,
+      "ErrorCode": "3819",
+      "PersistentRowsAndIdsAndTimestampsUnchanged": true,
+      "BeforeSHA256": "5B5B51682356C5AAD19AE2D0C862BBAF53F687EFA55E611C0848D3490904EC15",
+      "AfterSHA256": "5B5B51682356C5AAD19AE2D0C862BBAF53F687EFA55E611C0848D3490904EC15"
+    },
+    {
+      "Case": "BoolMismatch",
+      "Passed": true,
+      "ErrorCode": "3819",
+      "PersistentRowsAndIdsAndTimestampsUnchanged": true,
+      "BeforeSHA256": "54D7FD2882DD7F61B29C65E8B64917C5727F0847EE97CA18C24733CA55847972",
+      "AfterSHA256": "54D7FD2882DD7F61B29C65E8B64917C5727F0847EE97CA18C24733CA55847972"
+    },
+    {
+      "Case": "DIDMismatch",
+      "Passed": true,
+      "ErrorCode": "3819",
+      "PersistentRowsAndIdsAndTimestampsUnchanged": true,
+      "BeforeSHA256": "4BBA8FE6B6EDBB842848C9FB2F1CF4C5B4EFB26F406CDB06D1ECF200C13CBCD3",
+      "AfterSHA256": "4BBA8FE6B6EDBB842848C9FB2F1CF4C5B4EFB26F406CDB06D1ECF200C13CBCD3"
+    },
+    {
+      "Case": "StringMismatch",
+      "Passed": true,
+      "ErrorCode": "3819",
+      "PersistentRowsAndIdsAndTimestampsUnchanged": true,
+      "BeforeSHA256": "C06CA326AEF5B5EDEFB1FFC3001AEE3994B684FE48C59F0723C3ED8A1C9F969D",
+      "AfterSHA256": "C06CA326AEF5B5EDEFB1FFC3001AEE3994B684FE48C59F0723C3ED8A1C9F969D"
+    },
+    {
+      "Case": "ClassNameCollision",
+      "Passed": true,
+      "ErrorCode": "3819",
+      "PersistentRowsAndIdsAndTimestampsUnchanged": true,
+      "BeforeSHA256": "FF2AD32967772C812ACC76293E8356D6A31CB97583AC5484E6CA996F25D04FC2",
+      "AfterSHA256": "FF2AD32967772C812ACC76293E8356D6A31CB97583AC5484E6CA996F25D04FC2"
+    },
+    {
+      "Case": "OrphanCoreProperty",
+      "Passed": true,
+      "ErrorCode": "3819",
+      "PersistentRowsAndIdsAndTimestampsUnchanged": true,
+      "BeforeSHA256": "E46141834CD5EDB43DA8BEB7B92EA270B3135339E0238DA24EF97C59D203BE1D",
+      "AfterSHA256": "E46141834CD5EDB43DA8BEB7B92EA270B3135339E0238DA24EF97C59D203BE1D"
+    },
+    {
+      "Case": "UnsupportedSpellbookExtra",
+      "Passed": true,
+      "ErrorCode": "3819",
+      "PersistentRowsAndIdsAndTimestampsUnchanged": true,
+      "BeforeSHA256": "3DCFC5800B05E5BFB2EC227117E8B6ACA89257D06EC56E355B4F65A920CDA6B1",
+      "AfterSHA256": "3DCFC5800B05E5BFB2EC227117E8B6ACA89257D06EC56E355B4F65A920CDA6B1"
+    },
+    {
+      "Case": "FailureAfterPersistentWritesRollsBackAll",
+      "Passed": true,
+      "ErrorCode": "3819",
+      "PersistentRowsAndIdsAndTimestampsUnchanged": true,
+      "BeforeSHA256": "FC8A6E6ED26BE3872A26C5D1C4E0BDCC6BA4F5022B0CF40B9CA23BD096F96A00",
+      "AfterSHA256": "FC8A6E6ED26BE3872A26C5D1C4E0BDCC6BA4F5022B0CF40B9CA23BD096F96A00"
+    }
+  ],
+  "CaseCount": 12,
+  "Failure": null,
+  "MigrationSHA256": "DE17126F1372E7FFF0848DCBA754E046F5EB61D16F490100D7A231301907CEB8",
+  "Expected66SHA256": "F3C69C289DF016119BA4CAD5F948F4814246C4702C56159ACCA4570D26B4B779",
+  "CoreSHA256": "9866575E6A45B818F34A45E5BADC49768116D7BAFF07AB1717F1CCF7B37A224A",
+  "OwnedLoopbackEndpointVerified": true,
+  "SourceWorldRowsCopiedOrModified": false,
+  "OnlySourceSchemaDefinitionsRead": true,
+  "NoCharacterShardOrAccountQueries": true,
+  "CreatedSchemas": [
+    "ace_release_6fc6f8d59f0e41fda87f152167d3e666",
+    "ace_release_ad190d11acbd47f79f0e1e597cc0fe3b",
+    "ace_release_e25e525fcec94eee96cd5bf30ee576cb",
+    "ace_release_fdcab677816d4054bda8b09c4dd1a4bb",
+    "ace_release_331b2a3d89214cf1b7e2161a3ec3ed59",
+    "ace_release_871ee392742f43c0bd892960bde7578d",
+    "ace_release_e30ca04497c44d6c8f34941a55dd5a79",
+    "ace_release_92f264ff2754436aa89a168e251c99b3",
+    "ace_release_f3cc9279652945cba3dc63f2b89cf8b2",
+    "ace_release_8a18d1ffc266491685cade28fc1a9241",
+    "ace_release_5bffd8b4ff494361adfe8dfe3d551ff5"
+  ],
+  "DroppedSchemas": [
+    "ace_release_6fc6f8d59f0e41fda87f152167d3e666",
+    "ace_release_ad190d11acbd47f79f0e1e597cc0fe3b",
+    "ace_release_e25e525fcec94eee96cd5bf30ee576cb",
+    "ace_release_fdcab677816d4054bda8b09c4dd1a4bb",
+    "ace_release_331b2a3d89214cf1b7e2161a3ec3ed59",
+    "ace_release_871ee392742f43c0bd892960bde7578d",
+    "ace_release_e30ca04497c44d6c8f34941a55dd5a79",
+    "ace_release_92f264ff2754436aa89a168e251c99b3",
+    "ace_release_f3cc9279652945cba3dc63f2b89cf8b2",
+    "ace_release_8a18d1ffc266491685cade28fc1a9241",
+    "ace_release_5bffd8b4ff494361adfe8dfe3d551ff5"
+  ],
+  "AllCreatedSchemasDropped": true,
+  "Utf8Mb4SingleConnectionPerMigration": true,
+  "FirstErrorAbortNoForce": true,
+  "Scope": "Authorized disposable ace_release_GUID schema fixtures only. No existing world/config/server/client changes. Explicit66 public expected definitions and schema-only CREATE TABLE LIKE source."
+}

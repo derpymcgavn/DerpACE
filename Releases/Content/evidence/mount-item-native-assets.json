@@ -1,0 +1,139 @@
+{
+  "Passed": true,
+  "Scope": "Read-only nativeV1o typed export and actual Studio model preview. No DAT record modified or newly authored; no client/gameplay claim.",
+  "NativeDonorWcid": 36068,
+  "NativeDonorName": "Essence of Loyalty",
+  "NativeDonorWeenieType": 1,
+  "Setup": "0x02000921",
+  "Icon": "0x060066E9",
+  "ModelVisibleInReviewedPreview": true,
+  "ModelPreview": "native-donor-proof/ESSENCE-MODEL.png",
+  "ModelPreviewSHA256": "5B683764456E34A5C159973592B54334DEA12B2096725AEA3793E34F72685330",
+  "OneRigidPart": "0x010007AD",
+  "DefaultMotionTable": "0x00000000",
+  "DefaultAnimation": "0x00000000",
+  "NativeCosmeticStartupScript": "0x3300095D",
+  "NativeCosmeticEmitter": "0x3200052F",
+  "NativeEmitterMaximum": 6,
+  "NativeEmitterParentLocal": true,
+  "DefaultSpellPetGeneratorPropertiesCopied": false,
+  "IconDecodedWidth": 32,
+  "IconDecodedHeight": 32,
+  "IconDecodedFormat": "BGRA32 PNG export",
+  "IconPngSHA256": "EABF476534854519D6C4564696C6C34FA3CB747C87E12AC00C98A8968585359D",
+  "NativeIconRecordSHA256": "B61F3FA66DB85F134F09B33DB526CB07D3CC169A4596C5EDAA880B327B99B388",
+  "SourceDATs": {
+    "client_portal.dat": "98B6171A8D174D9745B020E5E4B106AC8578C68538963AC87AD07899C71166F8",
+    "client_highres.dat": "FCDA2BA1BEFE713946BEE8B879CC9354A7A38404DB897693005FEFEEB785AB28",
+    "client_cell_1.dat": "6DB0ABF00FBCEED62C3F1EE842EE7C1F423D732BED77A5B7C102EE89A52AB99E",
+    "client_local_English.dat": "E85C820280C88FAC7DF6C8043F5E24596E9C8774193AF4123D756546F78FB2BB"
+  },
+  "NativePhysicsState1044": [
+    "Ethereal",
+    "IgnoreCollisions",
+    "Gravity"
+  ],
+  "PhysicsStateMatchesDonor": true,
+  "NativeSetupHeight": 0.2,
+  "NativeSetupRadius": 0.16007811,
+  "Records": [
+    {
+      "Id": "0x02000921",
+      "Kind": "Setup",
+      "File": "native-donor-proof\\model\\records\\02000921.bin",
+      "SHA256": "A06FFE70A391CB6A37E2510AF3ACB24D79AE8DA9236BC9CA9E382B5CB86F8742",
+      "Bytes": 392
+    },
+    {
+      "Id": "0x3300095D",
+      "Kind": "PhysicsScript",
+      "File": "native-donor-proof\\model\\records\\3300095D.bin",
+      "SHA256": "D1E3E464FE60467C48E5C99563DB6D38522C084F40E995CDF4D385ED4EA6863C",
+      "Bytes": 64
+    },
+    {
+      "Id": "0x010007AD",
+      "Kind": "GfxObj",
+      "File": "native-donor-proof\\model\\records\\010007AD.bin",
+      "SHA256": "BF02947F04024610061E2B2C513AF566733CBA4B46655899766C42976895A4B5",
+      "Bytes": 848
+    },
+    {
+      "Id": "0x3200052F",
+      "Kind": "ParticleEmitter",
+      "File": "native-donor-proof\\model\\records\\3200052F.bin",
+      "SHA256": "E8261D9E235702981C1C0AD320E0156894BFB17DD343E58C0DCF55244EACFB4A",
+      "Bytes": 176
+    },
+    {
+      "Id": "0x0800041F",
+      "Kind": "Surface",
+      "File": "native-donor-proof\\model\\records\\0800041F.bin",
+      "SHA256": "0FFF72BAA1929780CB99DD98087A80D0F0C87EE32982014B75313233B9F276A6",
+      "Bytes": 24
+    },
+    {
+      "Id": "0x010016C8",
+      "Kind": "GfxObj",
+      "File": "native-donor-proof\\model\\records\\010016C8.bin",
+      "SHA256": "606C5E2571E045312B1DDCF7F0AE9F3D77DBDC5CABA525867231574AB55FC40D",
+      "Bytes": 244
+    },
+    {
+      "Id": "0x050010D7",
+      "Kind": "SurfaceTexture",
+      "File": "native-donor-proof\\model\\records\\050010D7.bin",
+      "SHA256": "C4EB3A575BEAC8E04D7C9722B7300F77EBA3967B66AE9830F0C01E9BA029A473",
+      "Bytes": 21
+    },
+    {
+      "Id": "0x08000498",
+      "Kind": "Surface",
+      "File": "native-donor-proof\\model\\records\\08000498.bin",
+      "SHA256": "64633E98D317F36DC3B8A2EDC45C58A3BB3AE7ECF73FB76D749BE0082A0058C9",
+      "Bytes": 24
+    },
+    {
+      "Id": "0x06003DAE",
+      "Kind": "RenderSurface",
+      "File": "native-donor-proof\\model\\records\\06003DAE.bin",
+      "SHA256": "C9D23BFEEEFC4E2E38DD4E6CB61A9660CA779B0BF69583211BC6B1A60B158F34",
+      "Bytes": 8220
+    },
+    {
+      "Id": "0x06003DAF",
+      "Kind": "RenderSurface",
+      "File": "native-donor-proof\\model\\records\\06003DAF.bin",
+      "SHA256": "3643E15C270305D13084C8A6030666922BE3076D0648F199CD41A42698243A29",
+      "Bytes": 2076
+    },
+    {
+      "Id": "0x050016E7",
+      "Kind": "SurfaceTexture",
+      "File": "native-donor-proof\\model\\records\\050016E7.bin",
+      "SHA256": "E36A5273E1DB97316B8FA7E5540BAF202EB77D59BF1395C22EEBD052266FC141",
+      "Bytes": 17
+    },
+    {
+      "Id": "0x04000BEF",
+      "Kind": "Palette",
+      "File": "native-donor-proof\\model\\records\\04000BEF.bin",
+      "SHA256": "C6A60EE922698AEC0B68A88584FE94A7A99A40F8BFCD6A7D9F0176E157DFA928",
+      "Bytes": 8200
+    },
+    {
+      "Id": "0x06003E68",
+      "Kind": "RenderSurface",
+      "File": "native-donor-proof\\model\\records\\06003E68.bin",
+      "SHA256": "4221FCC65F02F0D5650B659F02B59567198E635433D25EC1F86DA2AC6C6206EC",
+      "Bytes": 12312
+    },
+    {
+      "Id": "0x060066E9",
+      "Kind": "RenderSurface",
+      "File": "native-donor-proof\\icon\\records\\060066E9.bin",
+      "SHA256": "B61F3FA66DB85F134F09B33DB526CB07D3CC169A4596C5EDAA880B327B99B388",
+      "Bytes": 4120
+    }
+  ]
+}

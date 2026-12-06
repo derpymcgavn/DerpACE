@@ -1,0 +1,124 @@
+{
+  "Version": 1,
+  "Prepared": true,
+  "MigrationExecutionVerified": true,
+  "RequiredServerCoreSHA256": "9606E7848592BDFC4F0DFC3053EE13FCDDE5D519EE9795FFB3498A0DCD071C33",
+  "UnmodifiedRetailClient": true,
+  "RequiredClientAndServerDatSet": "V1o exact4files",
+  "WorldOnlyMigration": true,
+  "NoHardcodedWorldDatabase": true,
+  "NoShardOrCharacterQueries": true,
+  "ExpectedTemplates": 66,
+  "Weapons": 12,
+  "MountEssences": 54,
+  "ConfigProfiles": 1512,
+  "ConfigCommandFamilies": 54,
+  "ConfigBodies": 28,
+  "AllowCommandMounting": false,
+  "ExistingExactSkip": true,
+  "MissingIndependentInsert": true,
+  "ExistingMismatchFails": true,
+  "UnsupportedExtrasFail": true,
+  "NoPersistentDeleteUpdateReplaceIgnore": true,
+  "SingleDedicatedUtf8mb4BatchConnectionRequired": true,
+  "FirstErrorAbortWithoutForceRequired": true,
+  "ExistingPropertyAndTemplateIDsUntouched": true,
+  "ExistingLastModifiedUntouched": true,
+  "Files": [
+    {
+      "Path": "README.txt",
+      "Bytes": 4820,
+      "SHA256": "5A79395926FFF6C2A373951F44491D1A2D6BD8110CCE652573BD943853DEBD93"
+    },
+    {
+      "Path": "CATALOG.md",
+      "Bytes": 3732,
+      "SHA256": "99F41E89770637401621801A776F62EA68A4D753C2518DD2A5FF98106E971B60"
+    },
+    {
+      "Path": "world/expected-world-templates.json",
+      "Bytes": 81330,
+      "SHA256": "F3C69C289DF016119BA4CAD5F948F4814246C4702C56159ACCA4570D26B4B779"
+    },
+    {
+      "Path": "world/Install-WorldContent.sql",
+      "Bytes": 140590,
+      "SHA256": "DE17126F1372E7FFF0848DCBA754E046F5EB61D16F490100D7A231301907CEB8"
+    },
+    {
+      "Path": "world/Readback-WorldContent.sql",
+      "Bytes": 1090,
+      "SHA256": "BB17284DB57E15EC45023570A6A41B4D10BAF055318024773391E93B86CA196C"
+    },
+    {
+      "Path": "registry/mounts.json",
+      "Bytes": 684317,
+      "SHA256": "0B51E13C733CD5A4A6D7F3642E7906883102E46EDB650C50080A72ACCAC94682"
+    },
+    {
+      "Path": "public-weapons-12.json",
+      "Bytes": 11336,
+      "SHA256": "BA0A6917D0DD1EC1EC39013E3EE7733C7E3904C34E4D7714553CE63E7B720922"
+    },
+    {
+      "Path": "world-schema.json",
+      "Bytes": 23730,
+      "SHA256": "0A91A502A801E5C959C61EAC58ED7AD943457B900078CB7FA0D11597C7901EC3"
+    },
+    {
+      "Path": "schema-coverage.json",
+      "Bytes": 1419,
+      "SHA256": "FC695BA3190C2BAE094A70D494823D340FF1FB9C8273222DE54992346BBE4D07"
+    },
+    {
+      "Path": "dat-payload-map.json",
+      "Bytes": 925,
+      "SHA256": "32F4C1A7CF741E0DE3C9C3751DC2D9A49FADA00688E84FD3777D8CF562621BC2"
+    },
+    {
+      "Path": "content-proof-bindings.json",
+      "Bytes": 2243,
+      "SHA256": "0E8E433092E48B6CAC6F3B86E7351ED1EB0101C98BCC3FED44D5A72BAC4DF289"
+    },
+    {
+      "Path": "verification/migration-tests.json",
+      "Bytes": 5703,
+      "SHA256": "D9B10865E2D1FA08BB02211D41DC46EEB256F0CF829C974FB623A57F69853BC2"
+    },
+    {
+      "Path": "evidence/default-animation-rollback-baseline.json",
+      "Bytes": 10737,
+      "SHA256": "2F5839105D7B7D06433C78983F9BCB63FA7CB0846984498137A3DDD2E8DAEA5A"
+    },
+    {
+      "Path": "evidence/atlatl-v1o-preservation.json",
+      "Bytes": 7077,
+      "SHA256": "C62F7EA776377C0EFB32F2EF9C0B01773B7F8D669C69334D7E457FEAFFED0B2D"
+    },
+    {
+      "Path": "evidence/bow-safe-placeholder.json",
+      "Bytes": 4501,
+      "SHA256": "26367E4C34083C7B9069A1A452905181FFC800534488727210103189CEFCA79D"
+    },
+    {
+      "Path": "evidence/bow-upper-lower-orientation.json",
+      "Bytes": 4701,
+      "SHA256": "D29E6EED8FD93A6109634471C7C25C53B6FB3E7BD5490008B0EF23FFD9F0A604"
+    },
+    {
+      "Path": "evidence/current-12-smoke.json",
+      "Bytes": 21201,
+      "SHA256": "3EF2E7CF0CCF9B23E937934A95D741E214253D701A8D341174DD8333B5F35B67"
+    },
+    {
+      "Path": "evidence/mount-item-native-assets.json",
+      "Bytes": 5160,
+      "SHA256": "A2B7FCFEFEE35E6422D1D81A2930E2A7326063010AF97D7091C3C904E6E4601F"
+    }
+  ],
+  "RequiredServerSourceCommit": "668d26fd207d556748405d91e08f9f75d2db4a6c",
+  "HistoricalGameplayCandidateSHA256": "9866575E6A45B818F34A45E5BADC49768116D7BAFF07AB1717F1CCF7B37A224A",
+  "SqlTestsLoadServerRuntime": false,
+  "MigrationValidationScope": "12 cases in11 newly created disposable schemas; all dropped. Existing world/shard/account untouched.",
+  "MigrationReceiptSHA256": "D9B10865E2D1FA08BB02211D41DC46EEB256F0CF829C974FB623A57F69853BC2"
+}

@@ -1,0 +1,49 @@
+{
+  "StaticBindingPassed": true,
+  "TemporarySchemaMigrationTestPassed": true,
+  "ExactDefaultTwoHandAnimation": true,
+  "RejectedTrial03FA17Absent": true,
+  "BowSafePlaceholderAndOrientationPreserved": true,
+  "All12CurrentSmokeBindings": true,
+  "Proofs": [
+    {
+      "Path": "evidence/default-animation-rollback-baseline.json",
+      "SHA256": "2F5839105D7B7D06433C78983F9BCB63FA7CB0846984498137A3DDD2E8DAEA5A",
+      "SourcePath": "work/two-hand-animation/rollback-default/rollback-baseline-proof.json"
+    },
+    {
+      "Path": "evidence/atlatl-v1o-preservation.json",
+      "SHA256": "C62F7EA776377C0EFB32F2EF9C0B01773B7F8D669C69334D7E457FEAFFED0B2D",
+      "SourcePath": "work/shadow-atlatl/verification/final-v1o/atlatl-final-readback.json"
+    },
+    {
+      "Path": "evidence/bow-safe-placeholder.json",
+      "SHA256": "26367E4C34083C7B9069A1A452905181FFC800534488727210103189CEFCA79D",
+      "SourcePath": "work/shadow-crescent/repair-v1i/verification/final-v1i/placeholder-final-readback.json"
+    },
+    {
+      "Path": "evidence/bow-upper-lower-orientation.json",
+      "SHA256": "D29E6EED8FD93A6109634471C7C25C53B6FB3E7BD5490008B0EF23FFD9F0A604",
+      "SourcePath": "work/shadow-crescent/orientation-v1j/verification/final-v1j/orientation-final-readback.json"
+    },
+    {
+      "Path": "evidence/current-12-smoke.json",
+      "SHA256": "3EF2E7CF0CCF9B23E937934A95D741E214253D701A8D341174DD8333B5F35B67",
+      "SourcePath": "outputs/Shadow-Arsenal-DATs-v1o/arsenal-smoke-manifest-v1o.json"
+    },
+    {
+      "Path": "evidence/mount-item-native-assets.json",
+      "SHA256": "A2B7FCFEFEE35E6422D1D81A2930E2A7326063010AF97D7091C3C904E6E4601F",
+      "SourcePath": "work/mount-items/definitions/native-asset-proof.json"
+    }
+  ],
+  "Scope": "Uses frozen fullpreservation/default-animation proofs. No new broadDAT scan or native playtest.",
+  "ProductionWorldMigrationExecutedByThisAuthor": false,
+  "ExistingWorldOrShardRowsModified": false,
+  "MigrationCaseCount": 12,
+  "DisposableSchemasCreatedAndDropped": 11,
+  "MigrationReceipt": {
+    "Path": "verification/migration-tests.json",
+    "SHA256": "D9B10865E2D1FA08BB02211D41DC46EEB256F0CF829C974FB623A57F69853BC2"
+  }
+}

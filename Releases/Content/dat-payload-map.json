@@ -1,0 +1,30 @@
+{
+  "Version": "V1o",
+  "FullFiles": true,
+  "Files": [
+    {
+      "Name": "client_portal.dat",
+      "Bytes": 1661730816,
+      "SHA256": "98B6171A8D174D9745B020E5E4B106AC8578C68538963AC87AD07899C71166F8"
+    },
+    {
+      "Name": "client_highres.dat",
+      "Bytes": 195375104,
+      "SHA256": "FCDA2BA1BEFE713946BEE8B879CC9354A7A38404DB897693005FEFEEB785AB28"
+    },
+    {
+      "Name": "client_cell_1.dat",
+      "Bytes": 348127232,
+      "SHA256": "6DB0ABF00FBCEED62C3F1EE842EE7C1F423D732BED77A5B7C102EE89A52AB99E"
+    },
+    {
+      "Name": "client_local_English.dat",
+      "Bytes": 1048576,
+      "SHA256": "E85C820280C88FAC7DF6C8043F5E24596E9C8774193AF4123D756546F78FB2BB"
+    }
+  ],
+  "TotalBytes": 2206281728,
+  "NoRejectedAnimation": true,
+  "SourceDataset": "Shadow-Arsenal-DATs-v1o",
+  "Scope": "Exact full4DAT map; content authoring does not duplicate or modify these files."
+}

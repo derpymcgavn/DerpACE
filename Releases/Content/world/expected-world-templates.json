@@ -1,0 +1,2412 @@
+{
+  "Version": 1,
+  "TemplateCount": 66,
+  "WeaponCount": 12,
+  "MountEssenceCount": 54,
+  "Wcids": [
+    900001,
+    900002,
+    900003,
+    900004,
+    900005,
+    900006,
+    900007,
+    900008,
+    900009,
+    900010,
+    900011,
+    900012,
+    900100,
+    900101,
+    900102,
+    900103,
+    900104,
+    900105,
+    900106,
+    900107,
+    900108,
+    900109,
+    900110,
+    900111,
+    900112,
+    900113,
+    900114,
+    900115,
+    900116,
+    900117,
+    900118,
+    900119,
+    900120,
+    900121,
+    900122,
+    900123,
+    900124,
+    900125,
+    900126,
+    900127,
+    900128,
+    900129,
+    900130,
+    900131,
+    900132,
+    900133,
+    900134,
+    900135,
+    900136,
+    900137,
+    900138,
+    900139,
+    900140,
+    900141,
+    900142,
+    900143,
+    900144,
+    900145,
+    900146,
+    900147,
+    900148,
+    900149,
+    900150,
+    900151,
+    900152,
+    900153
+  ],
+  "ExpectedDefinitions": [
+    {
+      "DID": {
+        "1": 33618455,
+        "3": 536870932,
+        "8": 117439415,
+        "22": 872415275
+      },
+      "Int": {
+        "1": 1,
+        "5": 550,
+        "9": 33554432,
+        "16": 1,
+        "19": 340,
+        "44": 8,
+        "45": 4,
+        "46": 8,
+        "47": 4,
+        "48": 41,
+        "49": 50,
+        "51": 5,
+        "93": 1044,
+        "292": 2,
+        "353": 11
+      },
+      "Bool": {
+        "22": 1
+      },
+      "Wcid": 900001,
+      "Float": {
+        "21": 1.0,
+        "22": 0.6,
+        "29": 1.0,
+        "62": 1.0
+      },
+      "String": {
+        "1": "Crimson-Eyed Warhammer",
+        "16": "A two-handed bludgeoning warhammer. Crimson eyes glow within its shadowed head."
+      },
+      "ClassName": "ace900001-crimson-eyed-warhammer",
+      "WeenieType": 6
+    },
+    {
+      "DID": {
+        "1": 33618454,
+        "3": 536870932,
+        "8": 117439415,
+        "22": 872415275
+      },
+      "Int": {
+        "1": 1,
+        "5": 550,
+        "9": 33554432,
+        "16": 1,
+        "19": 340,
+        "44": 8,
+        "45": 4,
+        "46": 8,
+        "47": 4,
+        "48": 41,
+        "49": 50,
+        "51": 5,
+        "93": 1044,
+        "292": 2,
+        "353": 11
+      },
+      "Bool": {
+        "22": 1
+      },
+      "Wcid": 900002,
+      "Float": {
+        "21": 1.0,
+        "22": 0.6,
+        "29": 1.0,
+        "62": 1.0
+      },
+      "String": {
+        "1": "Frost Warhammer",
+        "16": "A solid two-handed bludgeoning warhammer with a Frost Warhammer finish, crimson eyes and faint shadow wisps."
+      },
+      "ClassName": "ace900002-frost-warhammer",
+      "WeenieType": 6
+    },
+    {
+      "DID": {
+        "1": 33618453,
+        "3": 536870932,
+        "8": 117439415,
+        "22": 872415275
+      },
+      "Int": {
+        "1": 1,
+        "5": 550,
+        "9": 33554432,
+        "16": 1,
+        "19": 340,
+        "44": 8,
+        "45": 4,
+        "46": 8,
+        "47": 4,
+        "48": 41,
+        "49": 50,
+        "51": 5,
+        "93": 1044,
+        "292": 2,
+        "353": 11
+      },
+      "Bool": {
+        "22": 1
+      },
+      "Wcid": 900003,
+      "Float": {
+        "21": 1.0,
+        "22": 0.6,
+        "29": 1.0,
+        "62": 1.0
+      },
+      "String": {
+        "1": "Emerald Warhammer",
+        "16": "A solid two-handed bludgeoning warhammer with a Emerald Warhammer finish, crimson eyes and faint shadow wisps."
+      },
+      "ClassName": "ace900003-emerald-warhammer",
+      "WeenieType": 6
+    },
+    {
+      "DID": {
+        "1": 33618452,
+        "3": 536870932,
+        "8": 117439415,
+        "22": 872415275
+      },
+      "Int": {
+        "1": 1,
+        "5": 550,
+        "9": 33554432,
+        "16": 1,
+        "19": 340,
+        "44": 8,
+        "45": 4,
+        "46": 8,
+        "47": 4,
+        "48": 41,
+        "49": 50,
+        "51": 5,
+        "93": 1044,
+        "292": 2,
+        "353": 11
+      },
+      "Bool": {
+        "22": 1
+      },
+      "Wcid": 900004,
+      "Float": {
+        "21": 1.0,
+        "22": 0.6,
+        "29": 1.0,
+        "62": 1.0
+      },
+      "String": {
+        "1": "Violet Warhammer",
+        "16": "A solid two-handed bludgeoning warhammer with a Violet Warhammer finish, crimson eyes and faint shadow wisps."
+      },
+      "ClassName": "ace900004-violet-warhammer",
+      "WeenieType": 6
+    },
+    {
+      "DID": {
+        "1": 33618451,
+        "3": 536870932,
+        "8": 117439415,
+        "22": 872415275
+      },
+      "Int": {
+        "1": 1,
+        "5": 550,
+        "9": 33554432,
+        "16": 1,
+        "19": 340,
+        "44": 8,
+        "45": 4,
+        "46": 8,
+        "47": 4,
+        "48": 41,
+        "49": 50,
+        "51": 5,
+        "93": 1044,
+        "292": 2,
+        "353": 11
+      },
+      "Bool": {
+        "22": 1
+      },
+      "Wcid": 900005,
+      "Float": {
+        "21": 1.0,
+        "22": 0.6,
+        "29": 1.0,
+        "62": 1.0
+      },
+      "String": {
+        "1": "Ember Warhammer",
+        "16": "A solid two-handed bludgeoning warhammer with a Ember Warhammer finish, crimson eyes and faint shadow wisps."
+      },
+      "ClassName": "ace900005-ember-warhammer",
+      "WeenieType": 6
+    },
+    {
+      "DID": {
+        "1": 33618450,
+        "3": 536870932,
+        "8": 117439415,
+        "22": 872415275
+      },
+      "Int": {
+        "1": 1,
+        "5": 550,
+        "9": 33554432,
+        "16": 1,
+        "19": 340,
+        "44": 8,
+        "45": 4,
+        "46": 8,
+        "47": 4,
+        "48": 41,
+        "49": 50,
+        "51": 5,
+        "93": 1044,
+        "292": 2,
+        "353": 11
+      },
+      "Bool": {
+        "22": 1
+      },
+      "Wcid": 900006,
+      "Float": {
+        "21": 1.0,
+        "22": 0.6,
+        "29": 1.0,
+        "62": 1.0
+      },
+      "String": {
+        "1": "Golden Warhammer",
+        "16": "A solid two-handed bludgeoning warhammer with a Golden Warhammer finish, crimson eyes and faint shadow wisps."
+      },
+      "ClassName": "ace900006-gold-warhammer",
+      "WeenieType": 6
+    },
+    {
+      "DID": {
+        "1": 33618449,
+        "3": 536870932,
+        "8": 117439415,
+        "22": 872415275
+      },
+      "Int": {
+        "1": 1,
+        "5": 550,
+        "9": 33554432,
+        "16": 1,
+        "19": 340,
+        "44": 8,
+        "45": 4,
+        "46": 8,
+        "47": 4,
+        "48": 41,
+        "49": 50,
+        "51": 5,
+        "93": 1044,
+        "292": 2,
+        "353": 11
+      },
+      "Bool": {
+        "22": 1
+      },
+      "Wcid": 900007,
+      "Float": {
+        "21": 1.0,
+        "22": 0.6,
+        "29": 1.0,
+        "62": 1.0
+      },
+      "String": {
+        "1": "Obsidian Warhammer",
+        "16": "A solid two-handed bludgeoning warhammer with a Obsidian Warhammer finish, crimson eyes and faint shadow wisps."
+      },
+      "ClassName": "ace900007-obsidian-warhammer",
+      "WeenieType": 6
+    },
+    {
+      "DID": {
+        "1": 33618448,
+        "3": 536870932,
+        "8": 117439407,
+        "22": 872415275
+      },
+      "Int": {
+        "1": 1,
+        "5": 135,
+        "9": 1048576,
+        "16": 1,
+        "19": 50,
+        "44": 4,
+        "45": 3,
+        "46": 1,
+        "47": 1,
+        "48": 44,
+        "49": 20,
+        "51": 1,
+        "93": 1044,
+        "353": 1
+      },
+      "Bool": {
+        "22": 1
+      },
+      "Wcid": 900008,
+      "Float": {
+        "21": 0.5,
+        "22": 0.5,
+        "29": 1.0,
+        "62": 1.0
+      },
+      "String": {
+        "1": "Shadowfang Katar",
+        "16": "A one-handed Heavy Weapons katar with a solid shadowed blade and crimson eyes."
+      },
+      "ClassName": "ace900008-shadowfang-katar",
+      "WeenieType": 6
+    },
+    {
+      "DID": {
+        "1": 33618447,
+        "3": 536870932,
+        "8": 117439404,
+        "22": 872415275
+      },
+      "Int": {
+        "1": 1,
+        "5": 450,
+        "8": 180,
+        "9": 1048576,
+        "16": 1,
+        "19": 240,
+        "44": 10,
+        "45": 3,
+        "46": 2,
+        "47": 6,
+        "48": 46,
+        "49": 40,
+        "51": 1,
+        "93": 1044,
+        "150": 103,
+        "151": 2,
+        "353": 2
+      },
+      "Bool": {
+        "22": 1
+      },
+      "Wcid": 900009,
+      "Float": {
+        "21": 0.95,
+        "22": 0.5,
+        "29": 1.0,
+        "39": 1.1,
+        "62": 1.0
+      },
+      "String": {
+        "1": "Crimson Oathblade",
+        "16": "A one-handed Finesse Weapons longsword with crimson eyes set into a shadowed blade."
+      },
+      "ClassName": "ace900009-crimson-oathblade",
+      "WeenieType": 6
+    },
+    {
+      "DID": {
+        "1": 33618446,
+        "3": 536870932,
+        "8": 117439402,
+        "22": 872415275
+      },
+      "Int": {
+        "1": 256,
+        "5": 980,
+        "8": 140,
+        "9": 4194304,
+        "16": 1,
+        "19": 350,
+        "44": 0,
+        "46": 16,
+        "48": 47,
+        "49": 45,
+        "50": 1,
+        "51": 2,
+        "52": 2,
+        "53": 3,
+        "60": 175,
+        "93": 1044,
+        "150": 103,
+        "151": 2,
+        "353": 8
+      },
+      "Bool": {
+        "11": 1,
+        "13": 1,
+        "14": 1,
+        "19": 1,
+        "22": 1
+      },
+      "Wcid": 900010,
+      "Float": {
+        "21": 0.0,
+        "22": 0.0,
+        "26": 27.3,
+        "29": 1.0,
+        "62": 1.0,
+        "63": 1.5,
+        "149": 1.0
+      },
+      "String": {
+        "1": "Shadow Crescent Longbow",
+        "16": "A longbow with the original shadowed crescent limbs and pale bindings. Uses ordinary arrows and Missile Weapons."
+      },
+      "ClassName": "ace900010-shadow-crescent-longbow",
+      "WeenieType": 3
+    },
+    {
+      "DID": {
+        "1": 33618445,
+        "3": 536870932,
+        "8": 117439400,
+        "22": 872415275
+      },
+      "Int": {
+        "1": 256,
+        "5": 960,
+        "8": 320,
+        "9": 4194304,
+        "16": 1,
+        "19": 275,
+        "44": 0,
+        "46": 32,
+        "48": 47,
+        "49": 60,
+        "50": 2,
+        "51": 2,
+        "52": 2,
+        "53": 3,
+        "60": 160,
+        "93": 1044,
+        "150": 103,
+        "151": 2,
+        "353": 9
+      },
+      "Bool": {
+        "11": 1,
+        "13": 1,
+        "14": 1,
+        "19": 1,
+        "22": 1
+      },
+      "Wcid": 900011,
+      "Float": {
+        "21": 0.0,
+        "22": 0.0,
+        "26": 24.9,
+        "29": 1.0,
+        "62": 1.0,
+        "63": 1.8
+      },
+      "String": {
+        "1": "Crimson Moon Crossbow",
+        "16": "A shadow-wreathed twin crescent crossbow. Uses ordinary quarrels and Missile Weapons."
+      },
+      "ClassName": "ace900011-crimson-moon-crossbow",
+      "WeenieType": 3
+    },
+    {
+      "DID": {
+        "1": 33618444,
+        "3": 536870932,
+        "8": 117439398,
+        "22": 872415275
+      },
+      "Int": {
+        "1": 256,
+        "5": 200,
+        "8": 15,
+        "9": 4194304,
+        "16": 1,
+        "19": 200,
+        "44": 0,
+        "46": 1024,
+        "48": 47,
+        "49": 15,
+        "50": 4,
+        "51": 2,
+        "53": 101,
+        "60": 120,
+        "93": 1044,
+        "150": 103,
+        "151": 2,
+        "353": 10
+      },
+      "Bool": {
+        "11": 1,
+        "13": 1,
+        "14": 1,
+        "19": 1,
+        "22": 1
+      },
+      "Wcid": 900012,
+      "Float": {
+        "21": 0.0,
+        "22": 0.0,
+        "26": 24.9,
+        "29": 1.0,
+        "62": 1.0,
+        "63": 1.7
+      },
+      "String": {
+        "1": "Bloodmoon Fang Atlatl",
+        "16": "A Bloodmoon Fang atlatl. Uses ordinary atlatl darts and Missile Weapons."
+      },
+      "ClassName": "ace900012-bloodmoon-fang-atlatl",
+      "WeenieType": 3
+    },
+    {
+      "Wcid": 900100,
+      "ClassName": "ace900100-mount-asheron",
+      "WeenieType": 1,
+      "Int": {
+        "1": 128,
+        "5": 10,
+        "16": 8,
+        "19": 100,
+        "83": 2,
+        "91": 50,
+        "92": 50,
+        "93": 1044,
+        "280": 30000
+      },
+      "Float": {
+        "167": 5.0
+      },
+      "Bool": {
+        "22": true
+      },
+      "DID": {
+        "1": 33556769,
+        "3": 536870932,
+        "8": 100689641,
+        "22": 872415275
+      },
+      "String": {
+        "1": "Asheron (Piggyback) Mount Essence",
+        "14": "Use from your inventory to summon Asheron (Piggyback). Requires Riding 200. Each successful mounting spends one charge and starts a shared five-second cooldown. Use this same item or @dismount to dismiss freely, including while on cooldown.",
+        "16": "Fifty-charge mount essence. Mounted Run bonus: 50 plus half your current Riding, rounded down, capped at300 before normal Run limits. Mount stamina: 120; actual running uses 2/s, stationary ground rest restores 10/s. Walking neither spends nor restores energy. Mount energy is saved on this item; zero stays exhausted. Palette appearances share the same provisional balance."
+      }
+    },
+    {
+      "Wcid": 900101,
+      "ClassName": "ace900101-mount-asheron-crimson",
+      "WeenieType": 1,
+      "Int": {
+        "1": 128,
+        "5": 10,
+        "16": 8,
+        "19": 100,
+        "83": 2,
+        "91": 50,
+        "92": 50,
+        "93": 1044,
+        "280": 30000
+      },
+      "Float": {
+        "167": 5.0
+      },
+      "Bool": {
+        "22": true
+      },
+      "DID": {
+        "1": 33556769,
+        "3": 536870932,
+        "8": 100689641,
+        "22": 872415275
+      },
+      "String": {
+        "1": "Crimson Asheron (Piggyback) Mount Essence",
+        "14": "Use from your inventory to summon Crimson Asheron (Piggyback). Requires Riding 200. Each successful mounting spends one charge and starts a shared five-second cooldown. Use this same item or @dismount to dismiss freely, including while on cooldown.",
+        "16": "Fifty-charge mount essence. Mounted Run bonus: 50 plus half your current Riding, rounded down, capped at300 before normal Run limits. Mount stamina: 120; actual running uses 2/s, stationary ground rest restores 10/s. Walking neither spends nor restores energy. Mount energy is saved on this item; zero stays exhausted. Palette appearances share the same provisional balance."
+      }
+    },
+    {
+      "Wcid": 900102,
+      "ClassName": "ace900102-mount-asheron-silver-robes",
+      "WeenieType": 1,
+      "Int": {
+        "1": 128,
+        "5": 10,
+        "16": 8,
+        "19": 100,
+        "83": 2,
+        "91": 50,
+        "92": 50,
+        "93": 1044,
+        "280": 30000
+      },
+      "Float": {
+        "167": 5.0
+      },
+      "Bool": {
+        "22": true
+      },
+      "DID": {
+        "1": 33556769,
+        "3": 536870932,
+        "8": 100689641,
+        "22": 872415275
+      },
+      "String": {
+        "1": "Silver Robes Asheron (Piggyback) Mount Essence",
+        "14": "Use from your inventory to summon Silver Robes Asheron (Piggyback). Requires Riding 200. Each successful mounting spends one charge and starts a shared five-second cooldown. Use this same item or @dismount to dismiss freely, including while on cooldown.",
+        "16": "Fifty-charge mount essence. Mounted Run bonus: 50 plus half your current Riding, rounded down, capped at300 before normal Run limits. Mount stamina: 120; actual running uses 2/s, stationary ground rest restores 10/s. Walking neither spends nor restores energy. Mount energy is saved on this item; zero stays exhausted. Palette appearances share the same provisional balance."
+      }
+    },
+    {
+      "Wcid": 900103,
+      "ClassName": "ace900103-mount-auroch",
+      "WeenieType": 1,
+      "Int": {
+        "1": 128,
+        "5": 10,
+        "16": 8,
+        "19": 100,
+        "83": 2,
+        "91": 50,
+        "92": 50,
+        "93": 1044,
+        "280": 30000
+      },
+      "Float": {
+        "167": 5.0
+      },
+      "Bool": {
+        "22": true
+      },
+      "DID": {
+        "1": 33556769,
+        "3": 536870932,
+        "8": 100689641,
+        "22": 872415275
+      },
+      "String": {
+        "1": "Auroch Bull Mount Essence",
+        "14": "Use from your inventory to summon Auroch Bull. Requires Riding 75. Each successful mounting spends one charge and starts a shared five-second cooldown. Use this same item or @dismount to dismiss freely, including while on cooldown.",
+        "16": "Fifty-charge mount essence. Mounted Run bonus: 30 plus half your current Riding, rounded down, capped at300 before normal Run limits. Mount stamina: 200; actual running uses 2/s, stationary ground rest restores 10/s. Walking neither spends nor restores energy. Mount energy is saved on this item; zero stays exhausted. Palette appearances share the same provisional balance."
+      }
+    },
+    {
+      "Wcid": 900104,
+      "ClassName": "ace900104-mount-auroch-babe-blue",
+      "WeenieType": 1,
+      "Int": {
+        "1": 128,
+        "5": 10,
+        "16": 8,
+        "19": 100,
+        "83": 2,
+        "91": 50,
+        "92": 50,
+        "93": 1044,
+        "280": 30000
+      },
+      "Float": {
+        "167": 5.0
+      },
+      "Bool": {
+        "22": true
+      },
+      "DID": {
+        "1": 33556769,
+        "3": 536870932,
+        "8": 100689641,
+        "22": 872415275
+      },
+      "String": {
+        "1": "Babe Blue Auroch Bull Mount Essence",
+        "14": "Use from your inventory to summon Babe Blue Auroch Bull. Requires Riding 75. Each successful mounting spends one charge and starts a shared five-second cooldown. Use this same item or @dismount to dismiss freely, including while on cooldown.",
+        "16": "Fifty-charge mount essence. Mounted Run bonus: 30 plus half your current Riding, rounded down, capped at300 before normal Run limits. Mount stamina: 200; actual running uses 2/s, stationary ground rest restores 10/s. Walking neither spends nor restores energy. Mount energy is saved on this item; zero stays exhausted. Palette appearances share the same provisional balance."
+      }
+    },
+    {
+      "Wcid": 900105,
+      "ClassName": "ace900105-mount-auroch-herdmaster",
+      "WeenieType": 1,
+      "Int": {
+        "1": 128,
+        "5": 10,
+        "16": 8,
+        "19": 100,
+        "83": 2,
+        "91": 50,
+        "92": 50,
+        "93": 1044,
+        "280": 30000
+      },
+      "Float": {
+        "167": 5.0
+      },
+      "Bool": {
+        "22": true
+      },
+      "DID": {
+        "1": 33556769,
+        "3": 536870932,
+        "8": 100689641,
+        "22": 872415275
+      },
+      "String": {
+        "1": "Herdmaster Auroch Bull Mount Essence",
+        "14": "Use from your inventory to summon Herdmaster Auroch Bull. Requires Riding 75. Each successful mounting spends one charge and starts a shared five-second cooldown. Use this same item or @dismount to dismiss freely, including while on cooldown.",
+        "16": "Fifty-charge mount essence. Mounted Run bonus: 30 plus half your current Riding, rounded down, capped at300 before normal Run limits. Mount stamina: 200; actual running uses 2/s, stationary ground rest restores 10/s. Walking neither spends nor restores energy. Mount energy is saved on this item; zero stays exhausted. Palette appearances share the same provisional balance."
+      }
+    },
+    {
+      "Wcid": 900106,
+      "ClassName": "ace900106-mount-baelzharon",
+      "WeenieType": 1,
+      "Int": {
+        "1": 128,
+        "5": 10,
+        "16": 8,
+        "19": 100,
+        "83": 2,
+        "91": 50,
+        "92": 50,
+        "93": 1044,
+        "280": 30000
+      },
+      "Float": {
+        "167": 5.0
+      },
+      "Bool": {
+        "22": true
+      },
+      "DID": {
+        "1": 33556769,
+        "3": 536870932,
+        "8": 100689641,
+        "22": 872415275
+      },
+      "String": {
+        "1": "Bael’Zharon (Front Carry) Mount Essence",
+        "14": "Use from your inventory to summon Bael’Zharon (Front Carry). Requires Riding 250. Each successful mounting spends one charge and starts a shared five-second cooldown. Use this same item or @dismount to dismiss freely, including while on cooldown.",
+        "16": "Fifty-charge mount essence. Mounted Run bonus: 65 plus half your current Riding, rounded down, capped at300 before normal Run limits. Mount stamina: 160; actual running uses 3/s, stationary ground rest restores 10/s. Walking neither spends nor restores energy. Mount energy is saved on this item; zero stays exhausted. Palette appearances share the same provisional balance."
+      }
+    },
+    {
+      "Wcid": 900107,
+      "ClassName": "ace900107-mount-baelzharon-ember",
+      "WeenieType": 1,
+      "Int": {
+        "1": 128,
+        "5": 10,
+        "16": 8,
+        "19": 100,
+        "83": 2,
+        "91": 50,
+        "92": 50,
+        "93": 1044,
+        "280": 30000
+      },
+      "Float": {
+        "167": 5.0
+      },
+      "Bool": {
+        "22": true
+      },
+      "DID": {
+        "1": 33556769,
+        "3": 536870932,
+        "8": 100689641,
+        "22": 872415275
+      },
+      "String": {
+        "1": "Ember Bael’Zharon (Front Carry) Mount Essence",
+        "14": "Use from your inventory to summon Ember Bael’Zharon (Front Carry). Requires Riding 250. Each successful mounting spends one charge and starts a shared five-second cooldown. Use this same item or @dismount to dismiss freely, including while on cooldown.",
+        "16": "Fifty-charge mount essence. Mounted Run bonus: 65 plus half your current Riding, rounded down, capped at300 before normal Run limits. Mount stamina: 160; actual running uses 3/s, stationary ground rest restores 10/s. Walking neither spends nor restores energy. Mount energy is saved on this item; zero stays exhausted. Palette appearances share the same provisional balance."
+      }
+    },
+    {
+      "Wcid": 900108,
+      "ClassName": "ace900108-mount-baelzharon-frost",
+      "WeenieType": 1,
+      "Int": {
+        "1": 128,
+        "5": 10,
+        "16": 8,
+        "19": 100,
+        "83": 2,
+        "91": 50,
+        "92": 50,
+        "93": 1044,
+        "280": 30000
+      },
+      "Float": {
+        "167": 5.0
+      },
+      "Bool": {
+        "22": true
+      },
+      "DID": {
+        "1": 33556769,
+        "3": 536870932,
+        "8": 100689641,
+        "22": 872415275
+      },
+      "String": {
+        "1": "Frost Bael’Zharon (Front Carry) Mount Essence",
+        "14": "Use from your inventory to summon Frost Bael’Zharon (Front Carry). Requires Riding 250. Each successful mounting spends one charge and starts a shared five-second cooldown. Use this same item or @dismount to dismiss freely, including while on cooldown.",
+        "16": "Fifty-charge mount essence. Mounted Run bonus: 65 plus half your current Riding, rounded down, capped at300 before normal Run limits. Mount stamina: 160; actual running uses 3/s, stationary ground rest restores 10/s. Walking neither spends nor restores energy. Mount energy is saved on this item; zero stays exhausted. Palette appearances share the same provisional balance."
+      }
+    },
+    {
+      "Wcid": 900109,
+      "ClassName": "ace900109-mount-carenziskates",
+      "WeenieType": 1,
+      "Int": {
+        "1": 128,
+        "5": 10,
+        "16": 8,
+        "19": 100,
+        "83": 2,
+        "91": 50,
+        "92": 50,
+        "93": 1044,
+        "280": 30000
+      },
+      "Float": {
+        "167": 5.0
+      },
+      "Bool": {
+        "22": true
+      },
+      "DID": {
+        "1": 33556769,
+        "3": 536870932,
+        "8": 100689641,
+        "22": 872415275
+      },
+      "String": {
+        "1": "Carenzi Skates Mount Essence",
+        "14": "Use from your inventory to summon Carenzi Skates. Requires Riding 125. Each successful mounting spends one charge and starts a shared five-second cooldown. Use this same item or @dismount to dismiss freely, including while on cooldown.",
+        "16": "Fifty-charge mount essence. Mounted Run bonus: 55 plus half your current Riding, rounded down, capped at300 before normal Run limits. Mount stamina: 100; actual running uses 3/s, stationary ground rest restores 8/s. Walking neither spends nor restores energy. Mount energy is saved on this item; zero stays exhausted. Palette appearances share the same provisional balance."
+      }
+    },
+    {
+      "Wcid": 900110,
+      "ClassName": "ace900110-mount-carenziskates-ravager-purple",
+      "WeenieType": 1,
+      "Int": {
+        "1": 128,
+        "5": 10,
+        "16": 8,
+        "19": 100,
+        "83": 2,
+        "91": 50,
+        "92": 50,
+        "93": 1044,
+        "280": 30000
+      },
+      "Float": {
+        "167": 5.0
+      },
+      "Bool": {
+        "22": true
+      },
+      "DID": {
+        "1": 33556769,
+        "3": 536870932,
+        "8": 100689641,
+        "22": 872415275
+      },
+      "String": {
+        "1": "Ravager Purple Carenzi Skates Mount Essence",
+        "14": "Use from your inventory to summon Ravager Purple Carenzi Skates. Requires Riding 125. Each successful mounting spends one charge and starts a shared five-second cooldown. Use this same item or @dismount to dismiss freely, including while on cooldown.",
+        "16": "Fifty-charge mount essence. Mounted Run bonus: 55 plus half your current Riding, rounded down, capped at300 before normal Run limits. Mount stamina: 100; actual running uses 3/s, stationary ground rest restores 8/s. Walking neither spends nor restores energy. Mount energy is saved on this item; zero stays exhausted. Palette appearances share the same provisional balance."
+      }
+    },
+    {
+      "Wcid": 900111,
+      "ClassName": "ace900111-mount-carenziskates-snarl-black",
+      "WeenieType": 1,
+      "Int": {
+        "1": 128,
+        "5": 10,
+        "16": 8,
+        "19": 100,
+        "83": 2,
+        "91": 50,
+        "92": 50,
+        "93": 1044,
+        "280": 30000
+      },
+      "Float": {
+        "167": 5.0
+      },
+      "Bool": {
+        "22": true
+      },
+      "DID": {
+        "1": 33556769,
+        "3": 536870932,
+        "8": 100689641,
+        "22": 872415275
+      },
+      "String": {
+        "1": "Snarl Black Carenzi Skates Mount Essence",
+        "14": "Use from your inventory to summon Snarl Black Carenzi Skates. Requires Riding 125. Each successful mounting spends one charge and starts a shared five-second cooldown. Use this same item or @dismount to dismiss freely, including while on cooldown.",
+        "16": "Fifty-charge mount essence. Mounted Run bonus: 55 plus half your current Riding, rounded down, capped at300 before normal Run limits. Mount stamina: 100; actual running uses 3/s, stationary ground rest restores 8/s. Walking neither spends nor restores energy. Mount energy is saved on this item; zero stays exhausted. Palette appearances share the same provisional balance."
+      }
+    },
+    {
+      "Wcid": 900112,
+      "ClassName": "ace900112-mount-chicken",
+      "WeenieType": 1,
+      "Int": {
+        "1": 128,
+        "5": 10,
+        "16": 8,
+        "19": 100,
+        "83": 2,
+        "91": 50,
+        "92": 50,
+        "93": 1044,
+        "280": 30000
+      },
+      "Float": {
+        "167": 5.0
+      },
+      "Bool": {
+        "22": true
+      },
+      "DID": {
+        "1": 33556769,
+        "3": 536870932,
+        "8": 100689641,
+        "22": 872415275
+      },
+      "String": {
+        "1": "Chicken Mount Essence",
+        "14": "Use from your inventory to summon Chicken. Requires Riding 0. Each successful mounting spends one charge and starts a shared five-second cooldown. Use this same item or @dismount to dismiss freely, including while on cooldown.",
+        "16": "Fifty-charge mount essence. Mounted Run bonus: 15 plus half your current Riding, rounded down, capped at300 before normal Run limits. Mount stamina: 70; actual running uses 1.5/s, stationary ground rest restores 8/s. Walking neither spends nor restores energy. Mount energy is saved on this item; zero stays exhausted. Palette appearances share the same provisional balance."
+      }
+    },
+    {
+      "Wcid": 900113,
+      "ClassName": "ace900113-mount-chicken-farmyard",
+      "WeenieType": 1,
+      "Int": {
+        "1": 128,
+        "5": 10,
+        "16": 8,
+        "19": 100,
+        "83": 2,
+        "91": 50,
+        "92": 50,
+        "93": 1044,
+        "280": 30000
+      },
+      "Float": {
+        "167": 5.0
+      },
+      "Bool": {
+        "22": true
+      },
+      "DID": {
+        "1": 33556769,
+        "3": 536870932,
+        "8": 100689641,
+        "22": 872415275
+      },
+      "String": {
+        "1": "Farmyard Chicken Mount Essence",
+        "14": "Use from your inventory to summon Farmyard Chicken. Requires Riding 0. Each successful mounting spends one charge and starts a shared five-second cooldown. Use this same item or @dismount to dismiss freely, including while on cooldown.",
+        "16": "Fifty-charge mount essence. Mounted Run bonus: 15 plus half your current Riding, rounded down, capped at300 before normal Run limits. Mount stamina: 70; actual running uses 1.5/s, stationary ground rest restores 8/s. Walking neither spends nor restores energy. Mount energy is saved on this item; zero stays exhausted. Palette appearances share the same provisional balance."
+      }
+    },
+    {
+      "Wcid": 900114,
+      "ClassName": "ace900114-mount-chicken-moss",
+      "WeenieType": 1,
+      "Int": {
+        "1": 128,
+        "5": 10,
+        "16": 8,
+        "19": 100,
+        "83": 2,
+        "91": 50,
+        "92": 50,
+        "93": 1044,
+        "280": 30000
+      },
+      "Float": {
+        "167": 5.0
+      },
+      "Bool": {
+        "22": true
+      },
+      "DID": {
+        "1": 33556769,
+        "3": 536870932,
+        "8": 100689641,
+        "22": 872415275
+      },
+      "String": {
+        "1": "Moss Chicken Mount Essence",
+        "14": "Use from your inventory to summon Moss Chicken. Requires Riding 0. Each successful mounting spends one charge and starts a shared five-second cooldown. Use this same item or @dismount to dismiss freely, including while on cooldown.",
+        "16": "Fifty-charge mount essence. Mounted Run bonus: 15 plus half your current Riding, rounded down, capped at300 before normal Run limits. Mount stamina: 70; actual running uses 1.5/s, stationary ground rest restores 8/s. Walking neither spends nor restores energy. Mount energy is saved on this item; zero stays exhausted. Palette appearances share the same provisional balance."
+      }
+    },
+    {
+      "Wcid": 900115,
+      "ClassName": "ace900115-mount-cow",
+      "WeenieType": 1,
+      "Int": {
+        "1": 128,
+        "5": 10,
+        "16": 8,
+        "19": 100,
+        "83": 2,
+        "91": 50,
+        "92": 50,
+        "93": 1044,
+        "280": 30000
+      },
+      "Float": {
+        "167": 5.0
+      },
+      "Bool": {
+        "22": true
+      },
+      "DID": {
+        "1": 33556769,
+        "3": 536870932,
+        "8": 100689641,
+        "22": 872415275
+      },
+      "String": {
+        "1": "Cow Mount Essence",
+        "14": "Use from your inventory to summon Cow. Requires Riding 25. Each successful mounting spends one charge and starts a shared five-second cooldown. Use this same item or @dismount to dismiss freely, including while on cooldown.",
+        "16": "Fifty-charge mount essence. Mounted Run bonus: 20 plus half your current Riding, rounded down, capped at300 before normal Run limits. Mount stamina: 160; actual running uses 2/s, stationary ground rest restores 10/s. Walking neither spends nor restores energy. Mount energy is saved on this item; zero stays exhausted. Palette appearances share the same provisional balance."
+      }
+    },
+    {
+      "Wcid": 900116,
+      "ClassName": "ace900116-mount-cow-brown",
+      "WeenieType": 1,
+      "Int": {
+        "1": 128,
+        "5": 10,
+        "16": 8,
+        "19": 100,
+        "83": 2,
+        "91": 50,
+        "92": 50,
+        "93": 1044,
+        "280": 30000
+      },
+      "Float": {
+        "167": 5.0
+      },
+      "Bool": {
+        "22": true
+      },
+      "DID": {
+        "1": 33556769,
+        "3": 536870932,
+        "8": 100689641,
+        "22": 872415275
+      },
+      "String": {
+        "1": "Brown Cow Mount Essence",
+        "14": "Use from your inventory to summon Brown Cow. Requires Riding 25. Each successful mounting spends one charge and starts a shared five-second cooldown. Use this same item or @dismount to dismiss freely, including while on cooldown.",
+        "16": "Fifty-charge mount essence. Mounted Run bonus: 20 plus half your current Riding, rounded down, capped at300 before normal Run limits. Mount stamina: 160; actual running uses 2/s, stationary ground rest restores 10/s. Walking neither spends nor restores energy. Mount energy is saved on this item; zero stays exhausted. Palette appearances share the same provisional balance."
+      }
+    },
+    {
+      "Wcid": 900117,
+      "ClassName": "ace900117-mount-cow-holstein",
+      "WeenieType": 1,
+      "Int": {
+        "1": 128,
+        "5": 10,
+        "16": 8,
+        "19": 100,
+        "83": 2,
+        "91": 50,
+        "92": 50,
+        "93": 1044,
+        "280": 30000
+      },
+      "Float": {
+        "167": 5.0
+      },
+      "Bool": {
+        "22": true
+      },
+      "DID": {
+        "1": 33556769,
+        "3": 536870932,
+        "8": 100689641,
+        "22": 872415275
+      },
+      "String": {
+        "1": "Holstein Cow Mount Essence",
+        "14": "Use from your inventory to summon Holstein Cow. Requires Riding 25. Each successful mounting spends one charge and starts a shared five-second cooldown. Use this same item or @dismount to dismiss freely, including while on cooldown.",
+        "16": "Fifty-charge mount essence. Mounted Run bonus: 20 plus half your current Riding, rounded down, capped at300 before normal Run limits. Mount stamina: 160; actual running uses 2/s, stationary ground rest restores 10/s. Walking neither spends nor restores energy. Mount energy is saved on this item; zero stays exhausted. Palette appearances share the same provisional balance."
+      }
+    },
+    {
+      "Wcid": 900118,
+      "ClassName": "ace900118-mount-festivuscarpet",
+      "WeenieType": 1,
+      "Int": {
+        "1": 128,
+        "5": 10,
+        "16": 8,
+        "19": 100,
+        "83": 2,
+        "91": 50,
+        "92": 50,
+        "93": 1044,
+        "280": 30000
+      },
+      "Float": {
+        "167": 5.0
+      },
+      "Bool": {
+        "22": true
+      },
+      "DID": {
+        "1": 33556769,
+        "3": 536870932,
+        "8": 100689641,
+        "22": 872415275
+      },
+      "String": {
+        "1": "Festivus Flying Carpet Mount Essence",
+        "14": "Use from your inventory to summon Festivus Flying Carpet. Requires Riding 125. Each successful mounting spends one charge and starts a shared five-second cooldown. Use this same item or @dismount to dismiss freely, including while on cooldown.",
+        "16": "Fifty-charge mount essence. Mounted Run bonus: 50 plus half your current Riding, rounded down, capped at300 before normal Run limits. Mount stamina: 120; actual running uses 2.5/s, stationary ground rest restores 8/s. Walking neither spends nor restores energy. Mount energy is saved on this item; zero stays exhausted. Palette appearances share the same provisional balance."
+      }
+    },
+    {
+      "Wcid": 900119,
+      "ClassName": "ace900119-mount-festivuscarpet-jade",
+      "WeenieType": 1,
+      "Int": {
+        "1": 128,
+        "5": 10,
+        "16": 8,
+        "19": 100,
+        "83": 2,
+        "91": 50,
+        "92": 50,
+        "93": 1044,
+        "280": 30000
+      },
+      "Float": {
+        "167": 5.0
+      },
+      "Bool": {
+        "22": true
+      },
+      "DID": {
+        "1": 33556769,
+        "3": 536870932,
+        "8": 100689641,
+        "22": 872415275
+      },
+      "String": {
+        "1": "Jade Festivus Flying Carpet Mount Essence",
+        "14": "Use from your inventory to summon Jade Festivus Flying Carpet. Requires Riding 125. Each successful mounting spends one charge and starts a shared five-second cooldown. Use this same item or @dismount to dismiss freely, including while on cooldown.",
+        "16": "Fifty-charge mount essence. Mounted Run bonus: 50 plus half your current Riding, rounded down, capped at300 before normal Run limits. Mount stamina: 120; actual running uses 2.5/s, stationary ground rest restores 8/s. Walking neither spends nor restores energy. Mount energy is saved on this item; zero stays exhausted. Palette appearances share the same provisional balance."
+      }
+    },
+    {
+      "Wcid": 900120,
+      "ClassName": "ace900120-mount-festivuscarpet-lapis",
+      "WeenieType": 1,
+      "Int": {
+        "1": 128,
+        "5": 10,
+        "16": 8,
+        "19": 100,
+        "83": 2,
+        "91": 50,
+        "92": 50,
+        "93": 1044,
+        "280": 30000
+      },
+      "Float": {
+        "167": 5.0
+      },
+      "Bool": {
+        "22": true
+      },
+      "DID": {
+        "1": 33556769,
+        "3": 536870932,
+        "8": 100689641,
+        "22": 872415275
+      },
+      "String": {
+        "1": "Lapis Festivus Flying Carpet Mount Essence",
+        "14": "Use from your inventory to summon Lapis Festivus Flying Carpet. Requires Riding 125. Each successful mounting spends one charge and starts a shared five-second cooldown. Use this same item or @dismount to dismiss freely, including while on cooldown.",
+        "16": "Fifty-charge mount essence. Mounted Run bonus: 50 plus half your current Riding, rounded down, capped at300 before normal Run limits. Mount stamina: 120; actual running uses 2.5/s, stationary ground rest restores 8/s. Walking neither spends nor restores energy. Mount energy is saved on this item; zero stays exhausted. Palette appearances share the same provisional balance."
+      }
+    },
+    {
+      "Wcid": 900121,
+      "ClassName": "ace900121-mount-grievver",
+      "WeenieType": 1,
+      "Int": {
+        "1": 128,
+        "5": 10,
+        "16": 8,
+        "19": 100,
+        "83": 2,
+        "91": 50,
+        "92": 50,
+        "93": 1044,
+        "280": 30000
+      },
+      "Float": {
+        "167": 5.0
+      },
+      "Bool": {
+        "22": true
+      },
+      "DID": {
+        "1": 33556769,
+        "3": 536870932,
+        "8": 100689641,
+        "22": 872415275
+      },
+      "String": {
+        "1": "Grievver Mount Essence",
+        "14": "Use from your inventory to summon Grievver. Requires Riding 100. Each successful mounting spends one charge and starts a shared five-second cooldown. Use this same item or @dismount to dismiss freely, including while on cooldown.",
+        "16": "Fifty-charge mount essence. Mounted Run bonus: 40 plus half your current Riding, rounded down, capped at300 before normal Run limits. Mount stamina: 140; actual running uses 2.5/s, stationary ground rest restores 10/s. Walking neither spends nor restores energy. Mount energy is saved on this item; zero stays exhausted. Palette appearances share the same provisional balance."
+      }
+    },
+    {
+      "Wcid": 900122,
+      "ClassName": "ace900122-mount-grievver-scrawed",
+      "WeenieType": 1,
+      "Int": {
+        "1": 128,
+        "5": 10,
+        "16": 8,
+        "19": 100,
+        "83": 2,
+        "91": 50,
+        "92": 50,
+        "93": 1044,
+        "280": 30000
+      },
+      "Float": {
+        "167": 5.0
+      },
+      "Bool": {
+        "22": true
+      },
+      "DID": {
+        "1": 33556769,
+        "3": 536870932,
+        "8": 100689641,
+        "22": 872415275
+      },
+      "String": {
+        "1": "Scrawed Grievver Mount Essence",
+        "14": "Use from your inventory to summon Scrawed Grievver. Requires Riding 100. Each successful mounting spends one charge and starts a shared five-second cooldown. Use this same item or @dismount to dismiss freely, including while on cooldown.",
+        "16": "Fifty-charge mount essence. Mounted Run bonus: 40 plus half your current Riding, rounded down, capped at300 before normal Run limits. Mount stamina: 140; actual running uses 2.5/s, stationary ground rest restores 10/s. Walking neither spends nor restores energy. Mount energy is saved on this item; zero stays exhausted. Palette appearances share the same provisional balance."
+      }
+    },
+    {
+      "Wcid": 900123,
+      "ClassName": "ace900123-mount-grievver-virulent",
+      "WeenieType": 1,
+      "Int": {
+        "1": 128,
+        "5": 10,
+        "16": 8,
+        "19": 100,
+        "83": 2,
+        "91": 50,
+        "92": 50,
+        "93": 1044,
+        "280": 30000
+      },
+      "Float": {
+        "167": 5.0
+      },
+      "Bool": {
+        "22": true
+      },
+      "DID": {
+        "1": 33556769,
+        "3": 536870932,
+        "8": 100689641,
+        "22": 872415275
+      },
+      "String": {
+        "1": "Virulent Grievver Mount Essence",
+        "14": "Use from your inventory to summon Virulent Grievver. Requires Riding 100. Each successful mounting spends one charge and starts a shared five-second cooldown. Use this same item or @dismount to dismiss freely, including while on cooldown.",
+        "16": "Fifty-charge mount essence. Mounted Run bonus: 40 plus half your current Riding, rounded down, capped at300 before normal Run limits. Mount stamina: 140; actual running uses 2.5/s, stationary ground rest restores 10/s. Walking neither spends nor restores energy. Mount energy is saved on this item; zero stays exhausted. Palette appearances share the same provisional balance."
+      }
+    },
+    {
+      "Wcid": 900124,
+      "ClassName": "ace900124-mount-gromnie",
+      "WeenieType": 1,
+      "Int": {
+        "1": 128,
+        "5": 10,
+        "16": 8,
+        "19": 100,
+        "83": 2,
+        "91": 50,
+        "92": 50,
+        "93": 1044,
+        "280": 30000
+      },
+      "Float": {
+        "167": 5.0
+      },
+      "Bool": {
+        "22": true
+      },
+      "DID": {
+        "1": 33556769,
+        "3": 536870932,
+        "8": 100689641,
+        "22": 872415275
+      },
+      "String": {
+        "1": "Gromnie Mount Essence",
+        "14": "Use from your inventory to summon Gromnie. Requires Riding 50. Each successful mounting spends one charge and starts a shared five-second cooldown. Use this same item or @dismount to dismiss freely, including while on cooldown.",
+        "16": "Fifty-charge mount essence. Mounted Run bonus: 25 plus half your current Riding, rounded down, capped at300 before normal Run limits. Mount stamina: 100; actual running uses 2/s, stationary ground rest restores 8/s. Walking neither spends nor restores energy. Mount energy is saved on this item; zero stays exhausted. Palette appearances share the same provisional balance."
+      }
+    },
+    {
+      "Wcid": 900125,
+      "ClassName": "ace900125-mount-gromnie-ebon",
+      "WeenieType": 1,
+      "Int": {
+        "1": 128,
+        "5": 10,
+        "16": 8,
+        "19": 100,
+        "83": 2,
+        "91": 50,
+        "92": 50,
+        "93": 1044,
+        "280": 30000
+      },
+      "Float": {
+        "167": 5.0
+      },
+      "Bool": {
+        "22": true
+      },
+      "DID": {
+        "1": 33556769,
+        "3": 536870932,
+        "8": 100689641,
+        "22": 872415275
+      },
+      "String": {
+        "1": "Ebon Gromnie Mount Essence",
+        "14": "Use from your inventory to summon Ebon Gromnie. Requires Riding 50. Each successful mounting spends one charge and starts a shared five-second cooldown. Use this same item or @dismount to dismiss freely, including while on cooldown.",
+        "16": "Fifty-charge mount essence. Mounted Run bonus: 25 plus half your current Riding, rounded down, capped at300 before normal Run limits. Mount stamina: 100; actual running uses 2/s, stationary ground rest restores 8/s. Walking neither spends nor restores energy. Mount energy is saved on this item; zero stays exhausted. Palette appearances share the same provisional balance."
+      }
+    },
+    {
+      "Wcid": 900126,
+      "ClassName": "ace900126-mount-gromnie-rust",
+      "WeenieType": 1,
+      "Int": {
+        "1": 128,
+        "5": 10,
+        "16": 8,
+        "19": 100,
+        "83": 2,
+        "91": 50,
+        "92": 50,
+        "93": 1044,
+        "280": 30000
+      },
+      "Float": {
+        "167": 5.0
+      },
+      "Bool": {
+        "22": true
+      },
+      "DID": {
+        "1": 33556769,
+        "3": 536870932,
+        "8": 100689641,
+        "22": 872415275
+      },
+      "String": {
+        "1": "Rust Gromnie Mount Essence",
+        "14": "Use from your inventory to summon Rust Gromnie. Requires Riding 50. Each successful mounting spends one charge and starts a shared five-second cooldown. Use this same item or @dismount to dismiss freely, including while on cooldown.",
+        "16": "Fifty-charge mount essence. Mounted Run bonus: 25 plus half your current Riding, rounded down, capped at300 before normal Run limits. Mount stamina: 100; actual running uses 2/s, stationary ground rest restores 8/s. Walking neither spends nor restores energy. Mount energy is saved on this item; zero stays exhausted. Palette appearances share the same provisional balance."
+      }
+    },
+    {
+      "Wcid": 900127,
+      "ClassName": "ace900127-mount-isinduledisc",
+      "WeenieType": 1,
+      "Int": {
+        "1": 128,
+        "5": 10,
+        "16": 8,
+        "19": 100,
+        "83": 2,
+        "91": 50,
+        "92": 50,
+        "93": 1044,
+        "280": 30000
+      },
+      "Float": {
+        "167": 5.0
+      },
+      "Bool": {
+        "22": true
+      },
+      "DID": {
+        "1": 33556769,
+        "3": 536870932,
+        "8": 100689641,
+        "22": 872415275
+      },
+      "String": {
+        "1": "Isin Dule’s Mage Disc Mount Essence",
+        "14": "Use from your inventory to summon Isin Dule’s Mage Disc. Requires Riding 150. Each successful mounting spends one charge and starts a shared five-second cooldown. Use this same item or @dismount to dismiss freely, including while on cooldown.",
+        "16": "Fifty-charge mount essence. Mounted Run bonus: 55 plus half your current Riding, rounded down, capped at300 before normal Run limits. Mount stamina: 120; actual running uses 2.5/s, stationary ground rest restores 8/s. Walking neither spends nor restores energy. Mount energy is saved on this item; zero stays exhausted. Palette appearances share the same provisional balance."
+      }
+    },
+    {
+      "Wcid": 900128,
+      "ClassName": "ace900128-mount-isinduledisc-cobalt",
+      "WeenieType": 1,
+      "Int": {
+        "1": 128,
+        "5": 10,
+        "16": 8,
+        "19": 100,
+        "83": 2,
+        "91": 50,
+        "92": 50,
+        "93": 1044,
+        "280": 30000
+      },
+      "Float": {
+        "167": 5.0
+      },
+      "Bool": {
+        "22": true
+      },
+      "DID": {
+        "1": 33556769,
+        "3": 536870932,
+        "8": 100689641,
+        "22": 872415275
+      },
+      "String": {
+        "1": "Cobalt Isin Dule’s Mage Disc Mount Essence",
+        "14": "Use from your inventory to summon Cobalt Isin Dule’s Mage Disc. Requires Riding 150. Each successful mounting spends one charge and starts a shared five-second cooldown. Use this same item or @dismount to dismiss freely, including while on cooldown.",
+        "16": "Fifty-charge mount essence. Mounted Run bonus: 55 plus half your current Riding, rounded down, capped at300 before normal Run limits. Mount stamina: 120; actual running uses 2.5/s, stationary ground rest restores 8/s. Walking neither spends nor restores energy. Mount energy is saved on this item; zero stays exhausted. Palette appearances share the same provisional balance."
+      }
+    },
+    {
+      "Wcid": 900129,
+      "ClassName": "ace900129-mount-isinduledisc-emerald",
+      "WeenieType": 1,
+      "Int": {
+        "1": 128,
+        "5": 10,
+        "16": 8,
+        "19": 100,
+        "83": 2,
+        "91": 50,
+        "92": 50,
+        "93": 1044,
+        "280": 30000
+      },
+      "Float": {
+        "167": 5.0
+      },
+      "Bool": {
+        "22": true
+      },
+      "DID": {
+        "1": 33556769,
+        "3": 536870932,
+        "8": 100689641,
+        "22": 872415275
+      },
+      "String": {
+        "1": "Emerald Isin Dule’s Mage Disc Mount Essence",
+        "14": "Use from your inventory to summon Emerald Isin Dule’s Mage Disc. Requires Riding 150. Each successful mounting spends one charge and starts a shared five-second cooldown. Use this same item or @dismount to dismiss freely, including while on cooldown.",
+        "16": "Fifty-charge mount essence. Mounted Run bonus: 55 plus half your current Riding, rounded down, capped at300 before normal Run limits. Mount stamina: 120; actual running uses 2.5/s, stationary ground rest restores 8/s. Walking neither spends nor restores energy. Mount energy is saved on this item; zero stays exhausted. Palette appearances share the same provisional balance."
+      }
+    },
+    {
+      "Wcid": 900130,
+      "ClassName": "ace900130-mount-mattekar",
+      "WeenieType": 1,
+      "Int": {
+        "1": 128,
+        "5": 10,
+        "16": 8,
+        "19": 100,
+        "83": 2,
+        "91": 50,
+        "92": 50,
+        "93": 1044,
+        "280": 30000
+      },
+      "Float": {
+        "167": 5.0
+      },
+      "Bool": {
+        "22": true
+      },
+      "DID": {
+        "1": 33556769,
+        "3": 536870932,
+        "8": 100689641,
+        "22": 872415275
+      },
+      "String": {
+        "1": "Mattekar Mount Essence",
+        "14": "Use from your inventory to summon Mattekar. Requires Riding 125. Each successful mounting spends one charge and starts a shared five-second cooldown. Use this same item or @dismount to dismiss freely, including while on cooldown.",
+        "16": "Fifty-charge mount essence. Mounted Run bonus: 35 plus half your current Riding, rounded down, capped at300 before normal Run limits. Mount stamina: 220; actual running uses 2/s, stationary ground rest restores 12/s. Walking neither spends nor restores energy. Mount energy is saved on this item; zero stays exhausted. Palette appearances share the same provisional balance."
+      }
+    },
+    {
+      "Wcid": 900131,
+      "ClassName": "ace900131-mount-mattekar-snowy",
+      "WeenieType": 1,
+      "Int": {
+        "1": 128,
+        "5": 10,
+        "16": 8,
+        "19": 100,
+        "83": 2,
+        "91": 50,
+        "92": 50,
+        "93": 1044,
+        "280": 30000
+      },
+      "Float": {
+        "167": 5.0
+      },
+      "Bool": {
+        "22": true
+      },
+      "DID": {
+        "1": 33556769,
+        "3": 536870932,
+        "8": 100689641,
+        "22": 872415275
+      },
+      "String": {
+        "1": "Snowy Mattekar Mount Essence",
+        "14": "Use from your inventory to summon Snowy Mattekar. Requires Riding 125. Each successful mounting spends one charge and starts a shared five-second cooldown. Use this same item or @dismount to dismiss freely, including while on cooldown.",
+        "16": "Fifty-charge mount essence. Mounted Run bonus: 35 plus half your current Riding, rounded down, capped at300 before normal Run limits. Mount stamina: 220; actual running uses 2/s, stationary ground rest restores 12/s. Walking neither spends nor restores energy. Mount energy is saved on this item; zero stays exhausted. Palette appearances share the same provisional balance."
+      }
+    },
+    {
+      "Wcid": 900132,
+      "ClassName": "ace900132-mount-mattekar-white",
+      "WeenieType": 1,
+      "Int": {
+        "1": 128,
+        "5": 10,
+        "16": 8,
+        "19": 100,
+        "83": 2,
+        "91": 50,
+        "92": 50,
+        "93": 1044,
+        "280": 30000
+      },
+      "Float": {
+        "167": 5.0
+      },
+      "Bool": {
+        "22": true
+      },
+      "DID": {
+        "1": 33556769,
+        "3": 536870932,
+        "8": 100689641,
+        "22": 872415275
+      },
+      "String": {
+        "1": "White Mattekar Mount Essence",
+        "14": "Use from your inventory to summon White Mattekar. Requires Riding 125. Each successful mounting spends one charge and starts a shared five-second cooldown. Use this same item or @dismount to dismiss freely, including while on cooldown.",
+        "16": "Fifty-charge mount essence. Mounted Run bonus: 35 plus half your current Riding, rounded down, capped at300 before normal Run limits. Mount stamina: 220; actual running uses 2/s, stationary ground rest restores 12/s. Walking neither spends nor restores energy. Mount energy is saved on this item; zero stays exhausted. Palette appearances share the same provisional balance."
+      }
+    },
+    {
+      "Wcid": 900133,
+      "ClassName": "ace900133-mount-mukkir",
+      "WeenieType": 1,
+      "Int": {
+        "1": 128,
+        "5": 10,
+        "16": 8,
+        "19": 100,
+        "83": 2,
+        "91": 50,
+        "92": 50,
+        "93": 1044,
+        "280": 30000
+      },
+      "Float": {
+        "167": 5.0
+      },
+      "Bool": {
+        "22": true
+      },
+      "DID": {
+        "1": 33556769,
+        "3": 536870932,
+        "8": 100689641,
+        "22": 872415275
+      },
+      "String": {
+        "1": "Mukkir Mount Essence",
+        "14": "Use from your inventory to summon Mukkir. Requires Riding 150. Each successful mounting spends one charge and starts a shared five-second cooldown. Use this same item or @dismount to dismiss freely, including while on cooldown.",
+        "16": "Fifty-charge mount essence. Mounted Run bonus: 45 plus half your current Riding, rounded down, capped at300 before normal Run limits. Mount stamina: 200; actual running uses 2.5/s, stationary ground rest restores 12/s. Walking neither spends nor restores energy. Mount energy is saved on this item; zero stays exhausted. Palette appearances share the same provisional balance."
+      }
+    },
+    {
+      "Wcid": 900134,
+      "ClassName": "ace900134-mount-mukkir-barbaric",
+      "WeenieType": 1,
+      "Int": {
+        "1": 128,
+        "5": 10,
+        "16": 8,
+        "19": 100,
+        "83": 2,
+        "91": 50,
+        "92": 50,
+        "93": 1044,
+        "280": 30000
+      },
+      "Float": {
+        "167": 5.0
+      },
+      "Bool": {
+        "22": true
+      },
+      "DID": {
+        "1": 33556769,
+        "3": 536870932,
+        "8": 100689641,
+        "22": 872415275
+      },
+      "String": {
+        "1": "Barbaric Mukkir Mount Essence",
+        "14": "Use from your inventory to summon Barbaric Mukkir. Requires Riding 150. Each successful mounting spends one charge and starts a shared five-second cooldown. Use this same item or @dismount to dismiss freely, including while on cooldown.",
+        "16": "Fifty-charge mount essence. Mounted Run bonus: 45 plus half your current Riding, rounded down, capped at300 before normal Run limits. Mount stamina: 200; actual running uses 2.5/s, stationary ground rest restores 12/s. Walking neither spends nor restores energy. Mount energy is saved on this item; zero stays exhausted. Palette appearances share the same provisional balance."
+      }
+    },
+    {
+      "Wcid": 900135,
+      "ClassName": "ace900135-mount-mukkir-fanatical",
+      "WeenieType": 1,
+      "Int": {
+        "1": 128,
+        "5": 10,
+        "16": 8,
+        "19": 100,
+        "83": 2,
+        "91": 50,
+        "92": 50,
+        "93": 1044,
+        "280": 30000
+      },
+      "Float": {
+        "167": 5.0
+      },
+      "Bool": {
+        "22": true
+      },
+      "DID": {
+        "1": 33556769,
+        "3": 536870932,
+        "8": 100689641,
+        "22": 872415275
+      },
+      "String": {
+        "1": "Fanatical Mukkir Mount Essence",
+        "14": "Use from your inventory to summon Fanatical Mukkir. Requires Riding 150. Each successful mounting spends one charge and starts a shared five-second cooldown. Use this same item or @dismount to dismiss freely, including while on cooldown.",
+        "16": "Fifty-charge mount essence. Mounted Run bonus: 45 plus half your current Riding, rounded down, capped at300 before normal Run limits. Mount stamina: 200; actual running uses 2.5/s, stationary ground rest restores 12/s. Walking neither spends nor restores energy. Mount energy is saved on this item; zero stays exhausted. Palette appearances share the same provisional balance."
+      }
+    },
+    {
+      "Wcid": 900136,
+      "ClassName": "ace900136-mount-rabbit",
+      "WeenieType": 1,
+      "Int": {
+        "1": 128,
+        "5": 10,
+        "16": 8,
+        "19": 100,
+        "83": 2,
+        "91": 50,
+        "92": 50,
+        "93": 1044,
+        "280": 30000
+      },
+      "Float": {
+        "167": 5.0
+      },
+      "Bool": {
+        "22": true
+      },
+      "DID": {
+        "1": 33556769,
+        "3": 536870932,
+        "8": 100689641,
+        "22": 872415275
+      },
+      "String": {
+        "1": "Bunny Mount Essence",
+        "14": "Use from your inventory to summon Bunny. Requires Riding 0. Each successful mounting spends one charge and starts a shared five-second cooldown. Use this same item or @dismount to dismiss freely, including while on cooldown.",
+        "16": "Fifty-charge mount essence. Mounted Run bonus: 35 plus half your current Riding, rounded down, capped at300 before normal Run limits. Mount stamina: 80; actual running uses 2.5/s, stationary ground rest restores 10/s. Walking neither spends nor restores energy. Mount energy is saved on this item; zero stays exhausted. Palette appearances share the same provisional balance."
+      }
+    },
+    {
+      "Wcid": 900137,
+      "ClassName": "ace900137-mount-rabbit-black",
+      "WeenieType": 1,
+      "Int": {
+        "1": 128,
+        "5": 10,
+        "16": 8,
+        "19": 100,
+        "83": 2,
+        "91": 50,
+        "92": 50,
+        "93": 1044,
+        "280": 30000
+      },
+      "Float": {
+        "167": 5.0
+      },
+      "Bool": {
+        "22": true
+      },
+      "DID": {
+        "1": 33556769,
+        "3": 536870932,
+        "8": 100689641,
+        "22": 872415275
+      },
+      "String": {
+        "1": "Black Bunny Mount Essence",
+        "14": "Use from your inventory to summon Black Bunny. Requires Riding 0. Each successful mounting spends one charge and starts a shared five-second cooldown. Use this same item or @dismount to dismiss freely, including while on cooldown.",
+        "16": "Fifty-charge mount essence. Mounted Run bonus: 35 plus half your current Riding, rounded down, capped at300 before normal Run limits. Mount stamina: 80; actual running uses 2.5/s, stationary ground rest restores 10/s. Walking neither spends nor restores energy. Mount energy is saved on this item; zero stays exhausted. Palette appearances share the same provisional balance."
+      }
+    },
+    {
+      "Wcid": 900138,
+      "ClassName": "ace900138-mount-rabbit-brown",
+      "WeenieType": 1,
+      "Int": {
+        "1": 128,
+        "5": 10,
+        "16": 8,
+        "19": 100,
+        "83": 2,
+        "91": 50,
+        "92": 50,
+        "93": 1044,
+        "280": 30000
+      },
+      "Float": {
+        "167": 5.0
+      },
+      "Bool": {
+        "22": true
+      },
+      "DID": {
+        "1": 33556769,
+        "3": 536870932,
+        "8": 100689641,
+        "22": 872415275
+      },
+      "String": {
+        "1": "Brown Bunny Mount Essence",
+        "14": "Use from your inventory to summon Brown Bunny. Requires Riding 0. Each successful mounting spends one charge and starts a shared five-second cooldown. Use this same item or @dismount to dismiss freely, including while on cooldown.",
+        "16": "Fifty-charge mount essence. Mounted Run bonus: 35 plus half your current Riding, rounded down, capped at300 before normal Run limits. Mount stamina: 80; actual running uses 2.5/s, stationary ground rest restores 10/s. Walking neither spends nor restores energy. Mount energy is saved on this item; zero stays exhausted. Palette appearances share the same provisional balance."
+      }
+    },
+    {
+      "Wcid": 900139,
+      "ClassName": "ace900139-mount-reedshark",
+      "WeenieType": 1,
+      "Int": {
+        "1": 128,
+        "5": 10,
+        "16": 8,
+        "19": 100,
+        "83": 2,
+        "91": 50,
+        "92": 50,
+        "93": 1044,
+        "280": 30000
+      },
+      "Float": {
+        "167": 5.0
+      },
+      "Bool": {
+        "22": true
+      },
+      "DID": {
+        "1": 33556769,
+        "3": 536870932,
+        "8": 100689641,
+        "22": 872415275
+      },
+      "String": {
+        "1": "Reedshark Mount Essence",
+        "14": "Use from your inventory to summon Reedshark. Requires Riding 75. Each successful mounting spends one charge and starts a shared five-second cooldown. Use this same item or @dismount to dismiss freely, including while on cooldown.",
+        "16": "Fifty-charge mount essence. Mounted Run bonus: 40 plus half your current Riding, rounded down, capped at300 before normal Run limits. Mount stamina: 120; actual running uses 2.5/s, stationary ground rest restores 10/s. Walking neither spends nor restores energy. Mount energy is saved on this item; zero stays exhausted. Palette appearances share the same provisional balance."
+      }
+    },
+    {
+      "Wcid": 900140,
+      "ClassName": "ace900140-mount-reedshark-elder",
+      "WeenieType": 1,
+      "Int": {
+        "1": 128,
+        "5": 10,
+        "16": 8,
+        "19": 100,
+        "83": 2,
+        "91": 50,
+        "92": 50,
+        "93": 1044,
+        "280": 30000
+      },
+      "Float": {
+        "167": 5.0
+      },
+      "Bool": {
+        "22": true
+      },
+      "DID": {
+        "1": 33556769,
+        "3": 536870932,
+        "8": 100689641,
+        "22": 872415275
+      },
+      "String": {
+        "1": "Elder Reedshark Mount Essence",
+        "14": "Use from your inventory to summon Elder Reedshark. Requires Riding 75. Each successful mounting spends one charge and starts a shared five-second cooldown. Use this same item or @dismount to dismiss freely, including while on cooldown.",
+        "16": "Fifty-charge mount essence. Mounted Run bonus: 40 plus half your current Riding, rounded down, capped at300 before normal Run limits. Mount stamina: 120; actual running uses 2.5/s, stationary ground rest restores 10/s. Walking neither spends nor restores energy. Mount energy is saved on this item; zero stays exhausted. Palette appearances share the same provisional balance."
+      }
+    },
+    {
+      "Wcid": 900141,
+      "ClassName": "ace900141-mount-reedshark-veteran",
+      "WeenieType": 1,
+      "Int": {
+        "1": 128,
+        "5": 10,
+        "16": 8,
+        "19": 100,
+        "83": 2,
+        "91": 50,
+        "92": 50,
+        "93": 1044,
+        "280": 30000
+      },
+      "Float": {
+        "167": 5.0
+      },
+      "Bool": {
+        "22": true
+      },
+      "DID": {
+        "1": 33556769,
+        "3": 536870932,
+        "8": 100689641,
+        "22": 872415275
+      },
+      "String": {
+        "1": "Veteran Reedshark Mount Essence",
+        "14": "Use from your inventory to summon Veteran Reedshark. Requires Riding 75. Each successful mounting spends one charge and starts a shared five-second cooldown. Use this same item or @dismount to dismiss freely, including while on cooldown.",
+        "16": "Fifty-charge mount essence. Mounted Run bonus: 40 plus half your current Riding, rounded down, capped at300 before normal Run limits. Mount stamina: 120; actual running uses 2.5/s, stationary ground rest restores 10/s. Walking neither spends nor restores energy. Mount energy is saved on this item; zero stays exhausted. Palette appearances share the same provisional balance."
+      }
+    },
+    {
+      "Wcid": 900142,
+      "ClassName": "ace900142-mount-shreth",
+      "WeenieType": 1,
+      "Int": {
+        "1": 128,
+        "5": 10,
+        "16": 8,
+        "19": 100,
+        "83": 2,
+        "91": 50,
+        "92": 50,
+        "93": 1044,
+        "280": 30000
+      },
+      "Float": {
+        "167": 5.0
+      },
+      "Bool": {
+        "22": true
+      },
+      "DID": {
+        "1": 33556769,
+        "3": 536870932,
+        "8": 100689641,
+        "22": 872415275
+      },
+      "String": {
+        "1": "Shreth Mount Essence",
+        "14": "Use from your inventory to summon Shreth. Requires Riding 50. Each successful mounting spends one charge and starts a shared five-second cooldown. Use this same item or @dismount to dismiss freely, including while on cooldown.",
+        "16": "Fifty-charge mount essence. Mounted Run bonus: 30 plus half your current Riding, rounded down, capped at300 before normal Run limits. Mount stamina: 120; actual running uses 2/s, stationary ground rest restores 10/s. Walking neither spends nor restores energy. Mount energy is saved on this item; zero stays exhausted. Palette appearances share the same provisional balance."
+      }
+    },
+    {
+      "Wcid": 900143,
+      "ClassName": "ace900143-mount-shreth-hunter",
+      "WeenieType": 1,
+      "Int": {
+        "1": 128,
+        "5": 10,
+        "16": 8,
+        "19": 100,
+        "83": 2,
+        "91": 50,
+        "92": 50,
+        "93": 1044,
+        "280": 30000
+      },
+      "Float": {
+        "167": 5.0
+      },
+      "Bool": {
+        "22": true
+      },
+      "DID": {
+        "1": 33556769,
+        "3": 536870932,
+        "8": 100689641,
+        "22": 872415275
+      },
+      "String": {
+        "1": "Hunter Shreth Mount Essence",
+        "14": "Use from your inventory to summon Hunter Shreth. Requires Riding 50. Each successful mounting spends one charge and starts a shared five-second cooldown. Use this same item or @dismount to dismiss freely, including while on cooldown.",
+        "16": "Fifty-charge mount essence. Mounted Run bonus: 30 plus half your current Riding, rounded down, capped at300 before normal Run limits. Mount stamina: 120; actual running uses 2/s, stationary ground rest restores 10/s. Walking neither spends nor restores energy. Mount energy is saved on this item; zero stays exhausted. Palette appearances share the same provisional balance."
+      }
+    },
+    {
+      "Wcid": 900144,
+      "ClassName": "ace900144-mount-shreth-vorous",
+      "WeenieType": 1,
+      "Int": {
+        "1": 128,
+        "5": 10,
+        "16": 8,
+        "19": 100,
+        "83": 2,
+        "91": 50,
+        "92": 50,
+        "93": 1044,
+        "280": 30000
+      },
+      "Float": {
+        "167": 5.0
+      },
+      "Bool": {
+        "22": true
+      },
+      "DID": {
+        "1": 33556769,
+        "3": 536870932,
+        "8": 100689641,
+        "22": 872415275
+      },
+      "String": {
+        "1": "Vorous Shreth Mount Essence",
+        "14": "Use from your inventory to summon Vorous Shreth. Requires Riding 50. Each successful mounting spends one charge and starts a shared five-second cooldown. Use this same item or @dismount to dismiss freely, including while on cooldown.",
+        "16": "Fifty-charge mount essence. Mounted Run bonus: 30 plus half your current Riding, rounded down, capped at300 before normal Run limits. Mount stamina: 120; actual running uses 2/s, stationary ground rest restores 10/s. Walking neither spends nor restores energy. Mount energy is saved on this item; zero stays exhausted. Palette appearances share the same provisional balance."
+      }
+    },
+    {
+      "Wcid": 900145,
+      "ClassName": "ace900145-mount-siraluun",
+      "WeenieType": 1,
+      "Int": {
+        "1": 128,
+        "5": 10,
+        "16": 8,
+        "19": 100,
+        "83": 2,
+        "91": 50,
+        "92": 50,
+        "93": 1044,
+        "280": 30000
+      },
+      "Float": {
+        "167": 5.0
+      },
+      "Bool": {
+        "22": true
+      },
+      "DID": {
+        "1": 33556769,
+        "3": 536870932,
+        "8": 100689641,
+        "22": 872415275
+      },
+      "String": {
+        "1": "Siraluun Mount Essence",
+        "14": "Use from your inventory to summon Siraluun. Requires Riding 100. Each successful mounting spends one charge and starts a shared five-second cooldown. Use this same item or @dismount to dismiss freely, including while on cooldown.",
+        "16": "Fifty-charge mount essence. Mounted Run bonus: 50 plus half your current Riding, rounded down, capped at300 before normal Run limits. Mount stamina: 100; actual running uses 3/s, stationary ground rest restores 10/s. Walking neither spends nor restores energy. Mount energy is saved on this item; zero stays exhausted. Palette appearances share the same provisional balance."
+      }
+    },
+    {
+      "Wcid": 900146,
+      "ClassName": "ace900146-mount-siraluun-littoral",
+      "WeenieType": 1,
+      "Int": {
+        "1": 128,
+        "5": 10,
+        "16": 8,
+        "19": 100,
+        "83": 2,
+        "91": 50,
+        "92": 50,
+        "93": 1044,
+        "280": 30000
+      },
+      "Float": {
+        "167": 5.0
+      },
+      "Bool": {
+        "22": true
+      },
+      "DID": {
+        "1": 33556769,
+        "3": 536870932,
+        "8": 100689641,
+        "22": 872415275
+      },
+      "String": {
+        "1": "Littoral Siraluun Mount Essence",
+        "14": "Use from your inventory to summon Littoral Siraluun. Requires Riding 100. Each successful mounting spends one charge and starts a shared five-second cooldown. Use this same item or @dismount to dismiss freely, including while on cooldown.",
+        "16": "Fifty-charge mount essence. Mounted Run bonus: 50 plus half your current Riding, rounded down, capped at300 before normal Run limits. Mount stamina: 100; actual running uses 3/s, stationary ground rest restores 10/s. Walking neither spends nor restores energy. Mount energy is saved on this item; zero stays exhausted. Palette appearances share the same provisional balance."
+      }
+    },
+    {
+      "Wcid": 900147,
+      "ClassName": "ace900147-mount-siraluun-tidal",
+      "WeenieType": 1,
+      "Int": {
+        "1": 128,
+        "5": 10,
+        "16": 8,
+        "19": 100,
+        "83": 2,
+        "91": 50,
+        "92": 50,
+        "93": 1044,
+        "280": 30000
+      },
+      "Float": {
+        "167": 5.0
+      },
+      "Bool": {
+        "22": true
+      },
+      "DID": {
+        "1": 33556769,
+        "3": 536870932,
+        "8": 100689641,
+        "22": 872415275
+      },
+      "String": {
+        "1": "Tidal Siraluun Mount Essence",
+        "14": "Use from your inventory to summon Tidal Siraluun. Requires Riding 100. Each successful mounting spends one charge and starts a shared five-second cooldown. Use this same item or @dismount to dismiss freely, including while on cooldown.",
+        "16": "Fifty-charge mount essence. Mounted Run bonus: 50 plus half your current Riding, rounded down, capped at300 before normal Run limits. Mount stamina: 100; actual running uses 3/s, stationary ground rest restores 10/s. Walking neither spends nor restores energy. Mount energy is saved on this item; zero stays exhausted. Palette appearances share the same provisional balance."
+      }
+    },
+    {
+      "Wcid": 900148,
+      "ClassName": "ace900148-mount-ursuin",
+      "WeenieType": 1,
+      "Int": {
+        "1": 128,
+        "5": 10,
+        "16": 8,
+        "19": 100,
+        "83": 2,
+        "91": 50,
+        "92": 50,
+        "93": 1044,
+        "280": 30000
+      },
+      "Float": {
+        "167": 5.0
+      },
+      "Bool": {
+        "22": true
+      },
+      "DID": {
+        "1": 33556769,
+        "3": 536870932,
+        "8": 100689641,
+        "22": 872415275
+      },
+      "String": {
+        "1": "Ursuin Mount Essence",
+        "14": "Use from your inventory to summon Ursuin. Requires Riding 100. Each successful mounting spends one charge and starts a shared five-second cooldown. Use this same item or @dismount to dismiss freely, including while on cooldown.",
+        "16": "Fifty-charge mount essence. Mounted Run bonus: 40 plus half your current Riding, rounded down, capped at300 before normal Run limits. Mount stamina: 180; actual running uses 2/s, stationary ground rest restores 10/s. Walking neither spends nor restores energy. Mount energy is saved on this item; zero stays exhausted. Palette appearances share the same provisional balance."
+      }
+    },
+    {
+      "Wcid": 900149,
+      "ClassName": "ace900149-mount-ursuin-polar",
+      "WeenieType": 1,
+      "Int": {
+        "1": 128,
+        "5": 10,
+        "16": 8,
+        "19": 100,
+        "83": 2,
+        "91": 50,
+        "92": 50,
+        "93": 1044,
+        "280": 30000
+      },
+      "Float": {
+        "167": 5.0
+      },
+      "Bool": {
+        "22": true
+      },
+      "DID": {
+        "1": 33556769,
+        "3": 536870932,
+        "8": 100689641,
+        "22": 872415275
+      },
+      "String": {
+        "1": "Polar Ursuin Mount Essence",
+        "14": "Use from your inventory to summon Polar Ursuin. Requires Riding 100. Each successful mounting spends one charge and starts a shared five-second cooldown. Use this same item or @dismount to dismiss freely, including while on cooldown.",
+        "16": "Fifty-charge mount essence. Mounted Run bonus: 40 plus half your current Riding, rounded down, capped at300 before normal Run limits. Mount stamina: 180; actual running uses 2/s, stationary ground rest restores 10/s. Walking neither spends nor restores energy. Mount energy is saved on this item; zero stays exhausted. Palette appearances share the same provisional balance."
+      }
+    },
+    {
+      "Wcid": 900150,
+      "ClassName": "ace900150-mount-ursuin-raging",
+      "WeenieType": 1,
+      "Int": {
+        "1": 128,
+        "5": 10,
+        "16": 8,
+        "19": 100,
+        "83": 2,
+        "91": 50,
+        "92": 50,
+        "93": 1044,
+        "280": 30000
+      },
+      "Float": {
+        "167": 5.0
+      },
+      "Bool": {
+        "22": true
+      },
+      "DID": {
+        "1": 33556769,
+        "3": 536870932,
+        "8": 100689641,
+        "22": 872415275
+      },
+      "String": {
+        "1": "Raging Ursuin Mount Essence",
+        "14": "Use from your inventory to summon Raging Ursuin. Requires Riding 100. Each successful mounting spends one charge and starts a shared five-second cooldown. Use this same item or @dismount to dismiss freely, including while on cooldown.",
+        "16": "Fifty-charge mount essence. Mounted Run bonus: 40 plus half your current Riding, rounded down, capped at300 before normal Run limits. Mount stamina: 180; actual running uses 2/s, stationary ground rest restores 10/s. Walking neither spends nor restores energy. Mount energy is saved on this item; zero stays exhausted. Palette appearances share the same provisional balance."
+      }
+    },
+    {
+      "Wcid": 900151,
+      "ClassName": "ace900151-mount-zefir",
+      "WeenieType": 1,
+      "Int": {
+        "1": 128,
+        "5": 10,
+        "16": 8,
+        "19": 100,
+        "83": 2,
+        "91": 50,
+        "92": 50,
+        "93": 1044,
+        "280": 30000
+      },
+      "Float": {
+        "167": 5.0
+      },
+      "Bool": {
+        "22": true
+      },
+      "DID": {
+        "1": 33556769,
+        "3": 536870932,
+        "8": 100689641,
+        "22": 872415275
+      },
+      "String": {
+        "1": "Zefir Mount Essence",
+        "14": "Use from your inventory to summon Zefir. Requires Riding 150. Each successful mounting spends one charge and starts a shared five-second cooldown. Use this same item or @dismount to dismiss freely, including while on cooldown.",
+        "16": "Fifty-charge mount essence. Mounted Run bonus: 60 plus half your current Riding, rounded down, capped at300 before normal Run limits. Mount stamina: 100; actual running uses 3/s, stationary ground rest restores 8/s. Walking neither spends nor restores energy. Mount energy is saved on this item; zero stays exhausted. Palette appearances share the same provisional balance."
+      }
+    },
+    {
+      "Wcid": 900152,
+      "ClassName": "ace900152-mount-zefir-kilif",
+      "WeenieType": 1,
+      "Int": {
+        "1": 128,
+        "5": 10,
+        "16": 8,
+        "19": 100,
+        "83": 2,
+        "91": 50,
+        "92": 50,
+        "93": 1044,
+        "280": 30000
+      },
+      "Float": {
+        "167": 5.0
+      },
+      "Bool": {
+        "22": true
+      },
+      "DID": {
+        "1": 33556769,
+        "3": 536870932,
+        "8": 100689641,
+        "22": 872415275
+      },
+      "String": {
+        "1": "Kilif Zefir Mount Essence",
+        "14": "Use from your inventory to summon Kilif Zefir. Requires Riding 150. Each successful mounting spends one charge and starts a shared five-second cooldown. Use this same item or @dismount to dismiss freely, including while on cooldown.",
+        "16": "Fifty-charge mount essence. Mounted Run bonus: 60 plus half your current Riding, rounded down, capped at300 before normal Run limits. Mount stamina: 100; actual running uses 3/s, stationary ground rest restores 8/s. Walking neither spends nor restores energy. Mount energy is saved on this item; zero stays exhausted. Palette appearances share the same provisional balance."
+      }
+    },
+    {
+      "Wcid": 900153,
+      "ClassName": "ace900153-mount-zefir-sufut",
+      "WeenieType": 1,
+      "Int": {
+        "1": 128,
+        "5": 10,
+        "16": 8,
+        "19": 100,
+        "83": 2,
+        "91": 50,
+        "92": 50,
+        "93": 1044,
+        "280": 30000
+      },
+      "Float": {
+        "167": 5.0
+      },
+      "Bool": {
+        "22": true
+      },
+      "DID": {
+        "1": 33556769,
+        "3": 536870932,
+        "8": 100689641,
+        "22": 872415275
+      },
+      "String": {
+        "1": "Sufut Zefir Mount Essence",
+        "14": "Use from your inventory to summon Sufut Zefir. Requires Riding 150. Each successful mounting spends one charge and starts a shared five-second cooldown. Use this same item or @dismount to dismiss freely, including while on cooldown.",
+        "16": "Fifty-charge mount essence. Mounted Run bonus: 60 plus half your current Riding, rounded down, capped at300 before normal Run limits. Mount stamina: 100; actual running uses 3/s, stationary ground rest restores 8/s. Walking neither spends nor restores energy. Mount energy is saved on this item; zero stays exhausted. Palette appearances share the same provisional balance."
+      }
+    }
+  ],
+  "SourceWeaponsSHA256": "BA0A6917D0DD1EC1EC39013E3EE7733C7E3904C34E4D7714553CE63E7B720922",
+  "SourceMounts54SHA256": "16DDB1DD98216EDB00D849BF2D8E51D9D0B0A7662CB2C53C7309C7B32C66E9D8",
+  "SourceMounts54BytePreserved": true,
+  "ExpectedExtraPropertyRows": 0,
+  "SupportedObjectIdTables": [
+    "weenie_properties_anim_part",
+    "weenie_properties_attribute",
+    "weenie_properties_attribute_2nd",
+    "weenie_properties_body_part",
+    "weenie_properties_book",
+    "weenie_properties_book_page_data",
+    "weenie_properties_bool",
+    "weenie_properties_create_list",
+    "weenie_properties_d_i_d",
+    "weenie_properties_emote",
+    "weenie_properties_event_filter",
+    "weenie_properties_float",
+    "weenie_properties_generator",
+    "weenie_properties_i_i_d",
+    "weenie_properties_int",
+    "weenie_properties_int64",
+    "weenie_properties_palette",
+    "weenie_properties_position",
+    "weenie_properties_skill",
+    "weenie_properties_spell_book",
+    "weenie_properties_string",
+    "weenie_properties_texture_map"
+  ],
+  "IgnoredIdentityField": "last_Modified: existing rows are never rewritten",
+  "CharacterOrAccountDataIncluded": false
+}

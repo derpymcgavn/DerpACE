@@ -1,0 +1,994 @@
+{
+  "Tables": [
+    "weenie_properties_anim_part",
+    "weenie_properties_attribute",
+    "weenie_properties_attribute_2nd",
+    "weenie_properties_body_part",
+    "weenie_properties_book",
+    "weenie_properties_book_page_data",
+    "weenie_properties_bool",
+    "weenie_properties_create_list",
+    "weenie_properties_d_i_d",
+    "weenie_properties_emote",
+    "weenie_properties_event_filter",
+    "weenie_properties_float",
+    "weenie_properties_generator",
+    "weenie_properties_i_i_d",
+    "weenie_properties_int",
+    "weenie_properties_int64",
+    "weenie_properties_palette",
+    "weenie_properties_position",
+    "weenie_properties_skill",
+    "weenie_properties_spell_book",
+    "weenie_properties_string",
+    "weenie_properties_texture_map"
+  ],
+  "Columns": [
+    {
+      "Table": "weenie_properties_anim_part",
+      "Column": "id",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_anim_part",
+      "Column": "object_Id",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_anim_part",
+      "Column": "index",
+      "Type": "tinyint unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_anim_part",
+      "Column": "animation_Id",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_attribute",
+      "Column": "id",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_attribute",
+      "Column": "object_Id",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_attribute",
+      "Column": "type",
+      "Type": "smallint unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_attribute",
+      "Column": "init_Level",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_attribute",
+      "Column": "level_From_C_P",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_attribute",
+      "Column": "c_P_Spent",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_attribute_2nd",
+      "Column": "id",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_attribute_2nd",
+      "Column": "object_Id",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_attribute_2nd",
+      "Column": "type",
+      "Type": "smallint unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_attribute_2nd",
+      "Column": "init_Level",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_attribute_2nd",
+      "Column": "level_From_C_P",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_attribute_2nd",
+      "Column": "c_P_Spent",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_attribute_2nd",
+      "Column": "current_Level",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_body_part",
+      "Column": "id",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_body_part",
+      "Column": "object_Id",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_body_part",
+      "Column": "key",
+      "Type": "smallint unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_body_part",
+      "Column": "d_Type",
+      "Type": "int",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_body_part",
+      "Column": "d_Val",
+      "Type": "int",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_body_part",
+      "Column": "d_Var",
+      "Type": "float",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_body_part",
+      "Column": "base_Armor",
+      "Type": "int",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_body_part",
+      "Column": "armor_Vs_Slash",
+      "Type": "int",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_body_part",
+      "Column": "armor_Vs_Pierce",
+      "Type": "int",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_body_part",
+      "Column": "armor_Vs_Bludgeon",
+      "Type": "int",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_body_part",
+      "Column": "armor_Vs_Cold",
+      "Type": "int",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_body_part",
+      "Column": "armor_Vs_Fire",
+      "Type": "int",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_body_part",
+      "Column": "armor_Vs_Acid",
+      "Type": "int",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_body_part",
+      "Column": "armor_Vs_Electric",
+      "Type": "int",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_body_part",
+      "Column": "armor_Vs_Nether",
+      "Type": "int",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_body_part",
+      "Column": "b_h",
+      "Type": "int",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_body_part",
+      "Column": "h_l_f",
+      "Type": "float",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_body_part",
+      "Column": "m_l_f",
+      "Type": "float",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_body_part",
+      "Column": "l_l_f",
+      "Type": "float",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_body_part",
+      "Column": "h_r_f",
+      "Type": "float",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_body_part",
+      "Column": "m_r_f",
+      "Type": "float",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_body_part",
+      "Column": "l_r_f",
+      "Type": "float",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_body_part",
+      "Column": "h_l_b",
+      "Type": "float",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_body_part",
+      "Column": "m_l_b",
+      "Type": "float",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_body_part",
+      "Column": "l_l_b",
+      "Type": "float",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_body_part",
+      "Column": "h_r_b",
+      "Type": "float",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_body_part",
+      "Column": "m_r_b",
+      "Type": "float",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_body_part",
+      "Column": "l_r_b",
+      "Type": "float",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_book",
+      "Column": "id",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_book",
+      "Column": "object_Id",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_book",
+      "Column": "max_Num_Pages",
+      "Type": "int",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_book",
+      "Column": "max_Num_Chars_Per_Page",
+      "Type": "int",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_book_page_data",
+      "Column": "id",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_book_page_data",
+      "Column": "object_Id",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_book_page_data",
+      "Column": "page_Id",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_book_page_data",
+      "Column": "author_Id",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_book_page_data",
+      "Column": "author_Name",
+      "Type": "varchar(255)",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_book_page_data",
+      "Column": "author_Account",
+      "Type": "varchar(255)",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_book_page_data",
+      "Column": "ignore_Author",
+      "Type": "bit(1)",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_book_page_data",
+      "Column": "page_Text",
+      "Type": "text",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_bool",
+      "Column": "id",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_bool",
+      "Column": "object_Id",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_bool",
+      "Column": "type",
+      "Type": "smallint unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_bool",
+      "Column": "value",
+      "Type": "bit(1)",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_create_list",
+      "Column": "id",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_create_list",
+      "Column": "object_Id",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_create_list",
+      "Column": "destination_Type",
+      "Type": "tinyint",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_create_list",
+      "Column": "weenie_Class_Id",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_create_list",
+      "Column": "stack_Size",
+      "Type": "int",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_create_list",
+      "Column": "palette",
+      "Type": "tinyint",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_create_list",
+      "Column": "shade",
+      "Type": "float",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_create_list",
+      "Column": "try_To_Bond",
+      "Type": "bit(1)",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_d_i_d",
+      "Column": "id",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_d_i_d",
+      "Column": "object_Id",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_d_i_d",
+      "Column": "type",
+      "Type": "smallint unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_d_i_d",
+      "Column": "value",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_emote",
+      "Column": "id",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_emote",
+      "Column": "object_Id",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_emote",
+      "Column": "category",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_emote",
+      "Column": "probability",
+      "Type": "float",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_emote",
+      "Column": "weenie_Class_Id",
+      "Type": "int unsigned",
+      "Nullable": "YES"
+    },
+    {
+      "Table": "weenie_properties_emote",
+      "Column": "style",
+      "Type": "int unsigned",
+      "Nullable": "YES"
+    },
+    {
+      "Table": "weenie_properties_emote",
+      "Column": "substyle",
+      "Type": "int unsigned",
+      "Nullable": "YES"
+    },
+    {
+      "Table": "weenie_properties_emote",
+      "Column": "quest",
+      "Type": "text",
+      "Nullable": "YES"
+    },
+    {
+      "Table": "weenie_properties_emote",
+      "Column": "vendor_Type",
+      "Type": "int",
+      "Nullable": "YES"
+    },
+    {
+      "Table": "weenie_properties_emote",
+      "Column": "min_Health",
+      "Type": "float",
+      "Nullable": "YES"
+    },
+    {
+      "Table": "weenie_properties_emote",
+      "Column": "max_Health",
+      "Type": "float",
+      "Nullable": "YES"
+    },
+    {
+      "Table": "weenie_properties_event_filter",
+      "Column": "id",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_event_filter",
+      "Column": "object_Id",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_event_filter",
+      "Column": "event",
+      "Type": "int",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_float",
+      "Column": "id",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_float",
+      "Column": "object_Id",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_float",
+      "Column": "type",
+      "Type": "smallint unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_float",
+      "Column": "value",
+      "Type": "double",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_generator",
+      "Column": "id",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_generator",
+      "Column": "object_Id",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_generator",
+      "Column": "probability",
+      "Type": "float",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_generator",
+      "Column": "weenie_Class_Id",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_generator",
+      "Column": "delay",
+      "Type": "float",
+      "Nullable": "YES"
+    },
+    {
+      "Table": "weenie_properties_generator",
+      "Column": "init_Create",
+      "Type": "int",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_generator",
+      "Column": "max_Create",
+      "Type": "int",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_generator",
+      "Column": "when_Create",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_generator",
+      "Column": "where_Create",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_generator",
+      "Column": "stack_Size",
+      "Type": "int",
+      "Nullable": "YES"
+    },
+    {
+      "Table": "weenie_properties_generator",
+      "Column": "palette_Id",
+      "Type": "int unsigned",
+      "Nullable": "YES"
+    },
+    {
+      "Table": "weenie_properties_generator",
+      "Column": "shade",
+      "Type": "float",
+      "Nullable": "YES"
+    },
+    {
+      "Table": "weenie_properties_generator",
+      "Column": "obj_Cell_Id",
+      "Type": "int unsigned",
+      "Nullable": "YES"
+    },
+    {
+      "Table": "weenie_properties_generator",
+      "Column": "origin_X",
+      "Type": "float",
+      "Nullable": "YES"
+    },
+    {
+      "Table": "weenie_properties_generator",
+      "Column": "origin_Y",
+      "Type": "float",
+      "Nullable": "YES"
+    },
+    {
+      "Table": "weenie_properties_generator",
+      "Column": "origin_Z",
+      "Type": "float",
+      "Nullable": "YES"
+    },
+    {
+      "Table": "weenie_properties_generator",
+      "Column": "angles_W",
+      "Type": "float",
+      "Nullable": "YES"
+    },
+    {
+      "Table": "weenie_properties_generator",
+      "Column": "angles_X",
+      "Type": "float",
+      "Nullable": "YES"
+    },
+    {
+      "Table": "weenie_properties_generator",
+      "Column": "angles_Y",
+      "Type": "float",
+      "Nullable": "YES"
+    },
+    {
+      "Table": "weenie_properties_generator",
+      "Column": "angles_Z",
+      "Type": "float",
+      "Nullable": "YES"
+    },
+    {
+      "Table": "weenie_properties_i_i_d",
+      "Column": "id",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_i_i_d",
+      "Column": "object_Id",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_i_i_d",
+      "Column": "type",
+      "Type": "smallint unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_i_i_d",
+      "Column": "value",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_int",
+      "Column": "id",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_int",
+      "Column": "object_Id",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_int",
+      "Column": "type",
+      "Type": "smallint unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_int",
+      "Column": "value",
+      "Type": "int",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_int64",
+      "Column": "id",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_int64",
+      "Column": "object_Id",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_int64",
+      "Column": "type",
+      "Type": "smallint unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_int64",
+      "Column": "value",
+      "Type": "bigint",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_palette",
+      "Column": "id",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_palette",
+      "Column": "object_Id",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_palette",
+      "Column": "sub_Palette_Id",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_palette",
+      "Column": "offset",
+      "Type": "smallint unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_palette",
+      "Column": "length",
+      "Type": "smallint unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_position",
+      "Column": "id",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_position",
+      "Column": "object_Id",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_position",
+      "Column": "position_Type",
+      "Type": "smallint unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_position",
+      "Column": "obj_Cell_Id",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_position",
+      "Column": "origin_X",
+      "Type": "float",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_position",
+      "Column": "origin_Y",
+      "Type": "float",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_position",
+      "Column": "origin_Z",
+      "Type": "float",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_position",
+      "Column": "angles_W",
+      "Type": "float",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_position",
+      "Column": "angles_X",
+      "Type": "float",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_position",
+      "Column": "angles_Y",
+      "Type": "float",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_position",
+      "Column": "angles_Z",
+      "Type": "float",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_skill",
+      "Column": "id",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_skill",
+      "Column": "object_Id",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_skill",
+      "Column": "type",
+      "Type": "smallint unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_skill",
+      "Column": "level_From_P_P",
+      "Type": "smallint unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_skill",
+      "Column": "s_a_c",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_skill",
+      "Column": "p_p",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_skill",
+      "Column": "init_Level",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_skill",
+      "Column": "resistance_At_Last_Check",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_skill",
+      "Column": "last_Used_Time",
+      "Type": "double",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_spell_book",
+      "Column": "id",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_spell_book",
+      "Column": "object_Id",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_spell_book",
+      "Column": "spell",
+      "Type": "int",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_spell_book",
+      "Column": "probability",
+      "Type": "float",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_string",
+      "Column": "id",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_string",
+      "Column": "object_Id",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_string",
+      "Column": "type",
+      "Type": "smallint unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_string",
+      "Column": "value",
+      "Type": "text",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_texture_map",
+      "Column": "id",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_texture_map",
+      "Column": "object_Id",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_texture_map",
+      "Column": "index",
+      "Type": "tinyint unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_texture_map",
+      "Column": "old_Id",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    },
+    {
+      "Table": "weenie_properties_texture_map",
+      "Column": "new_Id",
+      "Type": "int unsigned",
+      "Nullable": "NO"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "Version": "2026.12.06.1",
+  "Repository": "derpymcgavn/DerpACE",
+  "ReleaseTag": "derpace-2026-12-06-mounts-arsenal-v1",
+  "TargetWorld": "test",
+  "CoreCommit": "668d26fd207d556748405d91e08f9f75d2db4a6c",
+  "ServerAssemblySHA256": "9606E7848592BDFC4F0DFC3053EE13FCDDE5D519EE9795FFB3498A0DCD071C33",
+  "LauncherVersion": "0.4.0",
+  "ClientSHA256": "BCA95BBEBED4B9ED1FF09D0DA83144E2FC4208F63AD7ADA5CB47C3CA207CCBA9",
+  "DatHashes": {
+    "client_portal.dat": "98B6171A8D174D9745B020E5E4B106AC8578C68538963AC87AD07899C71166F8",
+    "client_highres.dat": "FCDA2BA1BEFE713946BEE8B879CC9354A7A38404DB897693005FEFEEB785AB28",
+    "client_cell_1.dat": "6DB0ABF00FBCEED62C3F1EE842EE7C1F423D732BED77A5B7C102EE89A52AB99E",
+    "client_local_English.dat": "E85C820280C88FAC7DF6C8043F5E24596E9C8774193AF4123D756546F78FB2BB"
+  },
+  "WeaponTemplates": 12,
+  "MountEssenceTemplates": 54,
+  "MountRiderProfiles": 1512,
+  "RiderBodies": 28,
+  "DefaultTwoHandedAnimations": true,
+  "OwnerRefreshRetained": true,
+  "ClientPatchAdded": false,
+  "MainAndClassicPacksPreserved": true,
+  "Tests": {
+    "ServerIntegration": 141,
+    "LauncherFunctional": 57,
+    "LauncherArchiveAndSource": 32,
+    "FullTestPackEntryHashesVerified": true,
+    "MigrationCases": 12,
+    "ServerCatalog": 245
+  },
+  "Assets": [
+    {
+      "Name": "Derp-Test-Client-2026.12.06.1.zip",
+      "Bytes": 1152381605,
+      "SHA256": "CFFA3C11F5494A8BAC6E3F03EB3E3E14B5010E7C4C45214C37159B5C429E4E3F",
+      "Url": "https://github.com/derpymcgavn/DerpACE/releases/download/derpace-2026-12-06-mounts-arsenal-v1/Derp-Test-Client-2026.12.06.1.zip"
+    },
+    {
+      "Name": "Derptide-OneClick-0.4.0.zip",
+      "Bytes": 1558852552,
+      "SHA256": "56F8D66AC0989164A5E90E238A41D81782F8B9737708755EE626AC9353A35570",
+      "Url": "https://github.com/derpymcgavn/DerpACE/releases/download/derpace-2026-12-06-mounts-arsenal-v1/Derptide-OneClick-0.4.0.zip"
+    },
+    {
+      "Name": "Derptide-OneClick-0.4.0-Source.zip",
+      "Bytes": 56858,
+      "SHA256": "CD07995FA1146680305704DAE6AEEA3B1EE57B4FAAEFE65B55BE0948A6463596",
+      "Url": "https://github.com/derpymcgavn/DerpACE/releases/download/derpace-2026-12-06-mounts-arsenal-v1/Derptide-OneClick-0.4.0-Source.zip"
+    },
+    {
+      "Name": "DerpACE-Server-2026.12.06.1.zip",
+      "Bytes": 24201622,
+      "SHA256": "05F0AB4CCADF7C92EE8F35A42D5984ACDD5DAE8A4D5167159DCB0413CD38884E",
+      "Url": "https://github.com/derpymcgavn/DerpACE/releases/download/derpace-2026-12-06-mounts-arsenal-v1/DerpACE-Server-2026.12.06.1.zip"
+    }
+  ],
+  "NativeEvidenceScope": "Retail activation and persistent item state observed on the same-source candidate; manual movement/dismissal/race-outfit coverage remains limited. No production shard deployment performed.",
+  "Utc": "2026-12-06T21:02:52.6348945Z"
+}

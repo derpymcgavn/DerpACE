@@ -1,0 +1,1034 @@
+{
+  "Version": 1,
+  "Passed": true,
+  "AuthoritativeCurrentFxBindings": true,
+  "WeaponCount": 12,
+  "Weapons": [
+    {
+      "Wcid": 900001,
+      "Name": "Crimson-Eyed Warhammer",
+      "Setup": "0x0200FA17",
+      "DefaultScript": "0x3300FFC7",
+      "Emitter": "0x3200FF86",
+      "PartIndex": 0,
+      "Anchors": [
+        {
+          "Position": [
+            -0.19939871,
+            -0.072519116,
+            0.6590421
+          ],
+          "Rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "Position": [
+            0.19491331,
+            -0.092460126,
+            0.659928
+          ],
+          "Rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "Position": [
+            -0.0048870174,
+            -0.08454888,
+            0.81549203
+          ],
+          "Rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "Position": [
+            0.0002784588,
+            -0.031007279,
+            0.4300019
+          ],
+          "Rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "Position": [
+            -0.0125,
+            -0.03,
+            0.245
+          ],
+          "Rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "Position": [
+            0,
+            0.105,
+            0.74
+          ],
+          "Rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "MaximumParticles": 48,
+      "ExistingFaintSmokeReplaced": true
+    },
+    {
+      "Wcid": 900002,
+      "Name": "Frost Warhammer",
+      "Setup": "0x0200FA16",
+      "DefaultScript": "0x3300FFC7",
+      "Emitter": "0x3200FF86",
+      "PartIndex": 0,
+      "Anchors": [
+        {
+          "Position": [
+            -0.19939871,
+            -0.072519116,
+            0.6590421
+          ],
+          "Rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "Position": [
+            0.19491331,
+            -0.092460126,
+            0.659928
+          ],
+          "Rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "Position": [
+            -0.0048870174,
+            -0.08454888,
+            0.81549203
+          ],
+          "Rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "Position": [
+            0.0002784588,
+            -0.031007279,
+            0.4300019
+          ],
+          "Rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "Position": [
+            -0.0125,
+            -0.03,
+            0.245
+          ],
+          "Rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "Position": [
+            0,
+            0.105,
+            0.74
+          ],
+          "Rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "MaximumParticles": 48,
+      "ExistingFaintSmokeReplaced": true
+    },
+    {
+      "Wcid": 900003,
+      "Name": "Emerald Warhammer",
+      "Setup": "0x0200FA15",
+      "DefaultScript": "0x3300FFC7",
+      "Emitter": "0x3200FF86",
+      "PartIndex": 0,
+      "Anchors": [
+        {
+          "Position": [
+            -0.19939871,
+            -0.072519116,
+            0.6590421
+          ],
+          "Rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "Position": [
+            0.19491331,
+            -0.092460126,
+            0.659928
+          ],
+          "Rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "Position": [
+            -0.0048870174,
+            -0.08454888,
+            0.81549203
+          ],
+          "Rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "Position": [
+            0.0002784588,
+            -0.031007279,
+            0.4300019
+          ],
+          "Rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "Position": [
+            -0.0125,
+            -0.03,
+            0.245
+          ],
+          "Rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "Position": [
+            0,
+            0.105,
+            0.74
+          ],
+          "Rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "MaximumParticles": 48,
+      "ExistingFaintSmokeReplaced": true
+    },
+    {
+      "Wcid": 900004,
+      "Name": "Violet Warhammer",
+      "Setup": "0x0200FA14",
+      "DefaultScript": "0x3300FFC7",
+      "Emitter": "0x3200FF86",
+      "PartIndex": 0,
+      "Anchors": [
+        {
+          "Position": [
+            -0.19939871,
+            -0.072519116,
+            0.6590421
+          ],
+          "Rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "Position": [
+            0.19491331,
+            -0.092460126,
+            0.659928
+          ],
+          "Rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "Position": [
+            -0.0048870174,
+            -0.08454888,
+            0.81549203
+          ],
+          "Rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "Position": [
+            0.0002784588,
+            -0.031007279,
+            0.4300019
+          ],
+          "Rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "Position": [
+            -0.0125,
+            -0.03,
+            0.245
+          ],
+          "Rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "Position": [
+            0,
+            0.105,
+            0.74
+          ],
+          "Rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "MaximumParticles": 48,
+      "ExistingFaintSmokeReplaced": true
+    },
+    {
+      "Wcid": 900005,
+      "Name": "Ember Warhammer",
+      "Setup": "0x0200FA13",
+      "DefaultScript": "0x3300FFC7",
+      "Emitter": "0x3200FF86",
+      "PartIndex": 0,
+      "Anchors": [
+        {
+          "Position": [
+            -0.19939871,
+            -0.072519116,
+            0.6590421
+          ],
+          "Rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "Position": [
+            0.19491331,
+            -0.092460126,
+            0.659928
+          ],
+          "Rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "Position": [
+            -0.0048870174,
+            -0.08454888,
+            0.81549203
+          ],
+          "Rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "Position": [
+            0.0002784588,
+            -0.031007279,
+            0.4300019
+          ],
+          "Rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "Position": [
+            -0.0125,
+            -0.03,
+            0.245
+          ],
+          "Rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "Position": [
+            0,
+            0.105,
+            0.74
+          ],
+          "Rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "MaximumParticles": 48,
+      "ExistingFaintSmokeReplaced": true
+    },
+    {
+      "Wcid": 900006,
+      "Name": "Golden Warhammer",
+      "Setup": "0x0200FA12",
+      "DefaultScript": "0x3300FFC7",
+      "Emitter": "0x3200FF86",
+      "PartIndex": 0,
+      "Anchors": [
+        {
+          "Position": [
+            -0.19939871,
+            -0.072519116,
+            0.6590421
+          ],
+          "Rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "Position": [
+            0.19491331,
+            -0.092460126,
+            0.659928
+          ],
+          "Rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "Position": [
+            -0.0048870174,
+            -0.08454888,
+            0.81549203
+          ],
+          "Rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "Position": [
+            0.0002784588,
+            -0.031007279,
+            0.4300019
+          ],
+          "Rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "Position": [
+            -0.0125,
+            -0.03,
+            0.245
+          ],
+          "Rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "Position": [
+            0,
+            0.105,
+            0.74
+          ],
+          "Rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "MaximumParticles": 48,
+      "ExistingFaintSmokeReplaced": true
+    },
+    {
+      "Wcid": 900007,
+      "Name": "Obsidian Warhammer",
+      "Setup": "0x0200FA11",
+      "DefaultScript": "0x3300FFC7",
+      "Emitter": "0x3200FF86",
+      "PartIndex": 0,
+      "Anchors": [
+        {
+          "Position": [
+            -0.19939871,
+            -0.072519116,
+            0.6590421
+          ],
+          "Rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "Position": [
+            0.19491331,
+            -0.092460126,
+            0.659928
+          ],
+          "Rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "Position": [
+            -0.0048870174,
+            -0.08454888,
+            0.81549203
+          ],
+          "Rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "Position": [
+            0.0002784588,
+            -0.031007279,
+            0.4300019
+          ],
+          "Rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "Position": [
+            -0.0125,
+            -0.03,
+            0.245
+          ],
+          "Rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "Position": [
+            0,
+            0.105,
+            0.74
+          ],
+          "Rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "MaximumParticles": 48,
+      "ExistingFaintSmokeReplaced": true
+    },
+    {
+      "Wcid": 900008,
+      "Name": "Shadowfang Katar",
+      "Setup": "0x0200FA10",
+      "DefaultScript": "0x3300FFC6",
+      "Emitter": "0x3200FF86",
+      "PartIndex": 0,
+      "Anchors": [
+        {
+          "Position": [
+            0.0024295875,
+            5.104579E-05,
+            -0.14018063
+          ],
+          "Rotation": [
+            1,
+            0,
+            0,
+            -4.371139E-08
+          ]
+        },
+        {
+          "Position": [
+            -0.006792778,
+            0.005682688,
+            -0.2703065
+          ],
+          "Rotation": [
+            1,
+            0,
+            0,
+            -4.371139E-08
+          ]
+        },
+        {
+          "Position": [
+            -0.00033498043,
+            0.0002749567,
+            -0.3901291
+          ],
+          "Rotation": [
+            1,
+            0,
+            0,
+            -4.371139E-08
+          ]
+        },
+        {
+          "Position": [
+            0.0008292459,
+            0.00030346296,
+            -0.499887
+          ],
+          "Rotation": [
+            1,
+            0,
+            0,
+            -4.371139E-08
+          ]
+        }
+      ],
+      "MaximumParticles": 32,
+      "ExistingFaintSmokeReplaced": false
+    },
+    {
+      "Wcid": 900010,
+      "Name": "Shadow Crescent Longbow",
+      "Setup": "0x0200FA0E",
+      "DefaultScript": "0x3300FFC5",
+      "Emitter": "0x3200FF86",
+      "PartIndex": 2,
+      "Anchors": [
+        {
+          "Position": [
+            -0.012035847,
+            -0.8505241,
+            0.15030147
+          ],
+          "Rotation": [
+            0.70710677,
+            0,
+            0,
+            0.70710677
+          ]
+        },
+        {
+          "Position": [
+            -0.00011655959,
+            -0.40052474,
+            -0.0063178753
+          ],
+          "Rotation": [
+            0.70710677,
+            0,
+            0,
+            0.70710677
+          ]
+        },
+        {
+          "Position": [
+            -0.0554881,
+            0.3509544,
+            0.019339964
+          ],
+          "Rotation": [
+            -0.70710677,
+            0,
+            0,
+            0.70710677
+          ]
+        },
+        {
+          "Position": [
+            -0.035607938,
+            0.72331387,
+            0.21763563
+          ],
+          "Rotation": [
+            -0.70710677,
+            0,
+            0,
+            0.70710677
+          ]
+        },
+        {
+          "Position": [
+            -0.02625,
+            -0.62,
+            0.06
+          ],
+          "Rotation": [
+            0.70710677,
+            0,
+            0,
+            0.70710677
+          ]
+        },
+        {
+          "Position": [
+            -0.02625,
+            0.55,
+            0.1
+          ],
+          "Rotation": [
+            -0.70710677,
+            0,
+            0,
+            0.70710677
+          ]
+        }
+      ],
+      "MaximumParticles": 48,
+      "ExistingFaintSmokeReplaced": false
+    },
+    {
+      "Wcid": 900009,
+      "Name": "Crimson Oathblade",
+      "Setup": "0x0200FA0F",
+      "DefaultScript": "0x3300FFC8",
+      "Emitter": "0x3200FF86",
+      "PartIndex": 0,
+      "Anchors": [
+        {
+          "Position": [
+            0,
+            0,
+            0.23
+          ],
+          "Rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "Position": [
+            0,
+            0,
+            0.4
+          ],
+          "Rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "Position": [
+            0,
+            0,
+            0.57
+          ],
+          "Rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "Position": [
+            0,
+            0,
+            0.73
+          ],
+          "Rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "MaximumParticles": 32,
+      "PreservedByteForByte": true
+    },
+    {
+      "Wcid": 900011,
+      "Name": "Crimson Moon Crossbow",
+      "Setup": "0x0200FA0D",
+      "DefaultScript": "0x3300FFC4",
+      "Emitter": "0x3200FF86",
+      "PartIndex": 0,
+      "Anchors": [
+        {
+          "Position": [
+            -0.032286511177275594,
+            0.3672411054685814,
+            0.49436344734653026
+          ],
+          "Rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "Position": [
+            -0.04958027186263554,
+            0.21797948050565327,
+            0.5731462979203777
+          ],
+          "Rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "Position": [
+            -0.04476927713289425,
+            0.0006792990537673914,
+            0.638799406931019
+          ],
+          "Rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "Position": [
+            -0.04992063091243224,
+            -0.21055163503170055,
+            0.5738998802418386
+          ],
+          "Rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "Position": [
+            -0.021088894047613445,
+            -0.3799492143544404,
+            0.48586718566381776
+          ],
+          "Rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "Position": [
+            -0.018032019880545667,
+            -0.0011555100767458573,
+            0.43317266064823806
+          ],
+          "Rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "MaximumParticles": 48,
+      "NativeTriangles": 750,
+      "AddedInV1m": true
+    },
+    {
+      "Wcid": 900012,
+      "Name": "Bloodmoon Fang Atlatl",
+      "Setup": "0x0200FA0C",
+      "DefaultScript": "0x3300FFC3",
+      "Emitter": "0x3200FF86",
+      "PartIndex": 0,
+      "Anchors": [
+        {
+          "Position": [
+            0.0009514889627823608,
+            -0.04052686122917153,
+            0.2612968471848599
+          ],
+          "Rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "Position": [
+            0.023800065501575995,
+            -0.07949449243309566,
+            0.38441805137666685
+          ],
+          "Rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "Position": [
+            0.00020179393169548815,
+            -0.07009823317723847,
+            0.5942452160439231
+          ],
+          "Rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "Position": [
+            0.0010982481858336245,
+            -0.018522150222922664,
+            0.8251378326899003
+          ],
+          "Rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "MaximumParticles": 32,
+      "NativeTriangles": 600,
+      "AddedInV1o": true,
+      "HookFacesUp": true
+    }
+  ],
+  "SharedEmitter": "0x3200FF86",
+  "SharedEmitterSHA256": "7E1DE8A0480A98CEED5CBAD20D86BF005E9AA9FBF26095EE794A509E23F62577",
+  "MaximumPerWeapon": 48,
+  "ApprovedOathbladeUnchanged": true,
+  "SourceHashes": {
+    "client_portal.dat": "BAFCEE70FEC8B46121DC0E366062DBAB1462FDDCA606C4984C07C65415D08E32",
+    "client_highres.dat": "FCDA2BA1BEFE713946BEE8B879CC9354A7A38404DB897693005FEFEEB785AB28",
+    "client_cell_1.dat": "6DB0ABF00FBCEED62C3F1EE842EE7C1F423D732BED77A5B7C102EE89A52AB99E",
+    "client_local_English.dat": "E85C820280C88FAC7DF6C8043F5E24596E9C8774193AF4123D756546F78FB2BB"
+  },
+  "DatHashes": {
+    "client_portal.dat": "98B6171A8D174D9745B020E5E4B106AC8578C68538963AC87AD07899C71166F8",
+    "client_highres.dat": "FCDA2BA1BEFE713946BEE8B879CC9354A7A38404DB897693005FEFEEB785AB28",
+    "client_cell_1.dat": "6DB0ABF00FBCEED62C3F1EE842EE7C1F423D732BED77A5B7C102EE89A52AB99E",
+    "client_local_English.dat": "E85C820280C88FAC7DF6C8043F5E24596E9C8774193AF4123D756546F78FB2BB"
+  },
+  "ProbePlanSHA256": "D0C1C0E20F1450A5B7BD8DFC4D51ADCD8D33B5329112C42CB860743A863078E6",
+  "NativeClientVerified": false,
+  "InheritedCatalogPolicy": "This V1o catalog lists all twelve current native Setup.DefaultScript bindings. Inherited V1k/V1m catalogs and clone maps are historical provenance; no original sidecars or DAT records were rewritten.",
+  "VersionLabel": "V1o",
+  "NativeEvidenceScope": "Previous eleven weapons retain their earlier scoped evidence. New atlatl data/fit/SQL are verified; native atlatl equip/fire/FX observation is a separate pending check."
+}

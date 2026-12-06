@@ -9,6 +9,8 @@ on:
 
 jobs:
   docker:
+    # The inherited publication target belongs to upstream ACE, not to forks.
+    if: github.repository == 'ACEmulator/ACE'
     runs-on: ubuntu-latest
     steps:
       -
