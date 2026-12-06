@@ -1877,7 +1877,10 @@ namespace ACE.Server.Physics
             {
                 if (PartArray != null) PartArray.Update(quantum, ref offsetFrame);
 
-                if (TransientState.HasFlag(TransientStateFlags.OnWalkable))
+                // Match the flight-enabled client for player actors only. Other
+                // no-gravity NPCs/projectiles retain retail offset suppression.
+                if (TransientState.HasFlag(TransientStateFlags.OnWalkable) ||
+                    !State.HasFlag(PhysicsState.Gravity) && WeenieObj?.IsPlayer == true)
                     offsetFrame.Origin *= Scale;
                 else
                     offsetFrame.Origin *= 0.0f;     // OnWalkable getting reset?

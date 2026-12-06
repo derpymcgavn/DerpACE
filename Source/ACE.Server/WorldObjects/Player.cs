@@ -638,6 +638,9 @@ namespace ACE.Server.WorldObjects
         /// </summary>
         public bool LogOut(bool clientSessionTerminatedAbruptly = false, bool forceImmediate = false)
         {
+            // This must precede the PK logout branch, which freezes the player and returns.
+            PrepareMountFlightForcedExit(!clientSessionTerminatedAbruptly);
+
             if (PKLogoutActive && !forceImmediate)
             {
                 //Session.Network.EnqueueSend(new GameEventWeenieError(Session, WeenieError.YouHaveBeenInPKBattleTooRecently));
@@ -663,6 +666,7 @@ namespace ACE.Server.WorldObjects
 
         public void LogOut_Inner(bool clientSessionTerminatedAbruptly = false)
         {
+            if (IsMounted) Dismount(MountDismountReason.Logout, !clientSessionTerminatedAbruptly);
             IsBusy = true;
             IsLoggingOut = true;
 
@@ -792,6 +796,9 @@ namespace ACE.Server.WorldObjects
         public void ForceLogoff()
         {
             if (!ForcedLogOffRequested) return;
+
+            // ForceLogoff bypasses LogOut_Inner and must still leave flight safely.
+            PrepareMountFlightForcedExit(false);
 
             log.WarnFormat("[LOGOUT] Executing ForcedLogoff for Account {0} with character {1} (0x{2}) at {3}.", Account.AccountName, Name, Guid, DateTime.Now.ToCommonString());
 
@@ -1048,6 +1055,8 @@ namespace ACE.Server.WorldObjects
 
         public void HandleActionJump(JumpPack jump)
         {
+            if (IsMountFlying) return; // Native sidestep controls supply bounded climb/descent.
+            if (IsMounted && !Dismount(MountDismountReason.UnsupportedAction)) return;
             StartJump = new ACE.Entity.Position(Location);
             //Console.WriteLine($"JumpPack: Velocity: {jump.Velocity}, Extent: {jump.Extent}");
 

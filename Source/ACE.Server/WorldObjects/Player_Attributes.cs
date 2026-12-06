@@ -110,6 +110,8 @@ namespace ACE.Server.WorldObjects
             // calculate new rank
             creatureAttribute.Ranks = (ushort)CalcAttributeRank(creatureAttribute.ExperienceSpent);
 
+            RefreshMountedRidingBonus();
+
             return true;
         }
 

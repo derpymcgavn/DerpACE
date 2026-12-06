@@ -168,7 +168,9 @@ namespace ACE.Server.Factories
                 player.SetProperty(PropertyInt.AvailableSkillCredits, (int)heritageGroup.SkillCredits);
                 player.SetProperty(PropertyInt.TotalSkillCredits, (int)heritageGroup.SkillCredits);
 
-                if (characterCreateInfo.SkillAdvancementClasses.Count != 55)
+                // The retail chargen array is max SkillTable ID + 1, including inactive gaps.
+                var maximumSkillId = DatManager.PortalDat.SkillTable.SkillBaseHash.Keys.DefaultIfEmpty(0u).Max();
+                if (maximumSkillId >= byte.MaxValue || characterCreateInfo.SkillAdvancementClasses.Count != (int)maximumSkillId + 1)
                     return CreateResult.ClientServerSkillsMismatch;
 
                 for (int i = 0; i < characterCreateInfo.SkillAdvancementClasses.Count; i++)

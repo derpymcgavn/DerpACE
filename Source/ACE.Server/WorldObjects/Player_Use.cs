@@ -56,6 +56,11 @@ namespace ACE.Server.WorldObjects
         /// </summary>
         public void HandleActionUseWithTarget(uint sourceObjectGuid, uint targetObjectGuid)
         {
+            if (IsMounted && !Dismount(MountDismountReason.UnsupportedAction))
+            {
+                SendUseDoneEvent(WeenieError.YoureTooBusy);
+                return;
+            }
             if (PKLogout)
             {
                 SendUseDoneEvent(WeenieError.YouHaveBeenInPKBattleTooRecently);
@@ -448,6 +453,12 @@ namespace ACE.Server.WorldObjects
         /// </summary>
         public void HandleActionUseItem(uint itemGuid)
         {
+            var mountDevice = FindObject(itemGuid, SearchLocations.MyInventory | SearchLocations.MyEquippedItems) as MountDevice;
+            if (IsMounted && !(mountDevice?.IsOwnedUse(this) ?? false) && !Dismount(MountDismountReason.UnsupportedAction))
+            {
+                SendUseDoneEvent(WeenieError.YoureTooBusy);
+                return;
+            }
             if (PKLogout)
             {
                 SendUseDoneEvent(WeenieError.YouHaveBeenInPKBattleTooRecently);
@@ -495,6 +506,11 @@ namespace ACE.Server.WorldObjects
         /// </summary>
         public void TryUseItem(WorldObject item, bool success = true)
         {
+            if (IsMounted && !(item is MountDevice mountDevice && mountDevice.IsOwnedUse(this)) && !Dismount(MountDismountReason.UnsupportedAction))
+            {
+                SendUseDoneEvent(WeenieError.YoureTooBusy);
+                return;
+            }
             //Console.WriteLine($"{Name}.TryUseItem({item.Name}, {success})");
             LastUseTime = 0.0f;
 

@@ -281,7 +281,7 @@ namespace ACE.Server.WorldObjects
 
         public void TakeDamage_Falling(float amount)
         {
-            if (IsDead || Invincible || IsAdminFlying) return;
+            if (IsDead || Invincible || IsAdminFlying || IsMountFlying) return;
 
             // handle lifestone protection?
             if (UnderLifestoneProtection)

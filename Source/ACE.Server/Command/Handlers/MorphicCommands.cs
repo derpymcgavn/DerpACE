@@ -30,6 +30,9 @@ namespace ACE.Server.Command.Handlers
             if (player == null)
                 return;
 
+            if (player.IsMounted && !player.Dismount(MountDismountReason.UnsupportedAction))
+                return;
+
             if (!player.IsOlthoiPlayer)
             {
                 CommandHandlerHelper.WriteOutputInfo(session, "Only Olthoi characters can use /morphic.", ChatMessageType.Broadcast);

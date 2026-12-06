@@ -35,6 +35,7 @@ namespace ACE.Server.WorldObjects
 
         public void Player_Tick(double currentUnixTime)
         {
+            ValidateMountedLifecycle();
             if (CharacterSaveFailed)
             {
                 // Boot the player as their Character object is not saving properly
@@ -186,6 +187,7 @@ namespace ACE.Server.WorldObjects
 
         public void OnMoveToState(MoveToState moveToState)
         {
+            if (!PrepareMountedMovement(moveToState)) return;
             if (!FastTick)
                 return;
 
@@ -350,6 +352,8 @@ namespace ACE.Server.WorldObjects
 
             PhysicsObj.update_object();
 
+            EnforceMountFlightPhysicsBounds();
+
             // sync ace position?
             Location.Rotation = PhysicsObj.Position.Frame.Orientation;
 
@@ -423,15 +427,43 @@ namespace ACE.Server.WorldObjects
         {
             //Console.WriteLine($"{Name}.UpdatePlayerPhysics({newPosition}, {forceUpdate}, {Teleporting})");
             bool verifyContact = false;
+            bool correctFlightCollision = false;
 
             // possible bug: while teleporting, client can still send AutoPos packets from old landblock
             if (Teleporting && !forceUpdate) return false;
+
+            // Autonomous position wire data has no instance identifier. Bind an
+            // active flight request to the actor's authoritative server instance.
+            if (IsMountFlying && CurrentLandblock != null)
+                newPosition = new ACE.Entity.Position(newPosition) { InstanceId = CurrentLandblock.InstanceId };
 
             // pre-validate movement
             if (!ValidateMovement(newPosition))
             {
                 log.Error($"{Name}.UpdatePlayerPosition() - movement pre-validation failed from {Location} to {newPosition}");
                 return false;
+            }
+
+            // Only the active, server-owned flight epoch receives the altitude
+            // exception below. Its own finite/rate/terrain limits run first;
+            // normal dungeon, cell and collision validation remain in this path.
+            if (IsMountFlying && !ValidateMountFlightPosition(newPosition))
+            {
+                CorrectMountFlightPosition();
+                return false;
+            }
+            if (IsMountFlying)
+            {
+                // Autonomous-position synchronization itself does not perform
+                // the full movement sweep. Flight additionally checks real
+                // actor geometry along the complete server→requested path.
+                if (!TryResolveMountFlightPosition(newPosition, out var sweptPosition))
+                {
+                    CorrectMountFlightPosition();
+                    return false;
+                }
+                correctFlightCollision = newPosition.GetOffset(sweptPosition).LengthSquared() > 0.0025f;
+                newPosition = sweptPosition;
             }
 
             try
@@ -467,7 +499,7 @@ namespace ACE.Server.WorldObjects
                             }
 
                             // verify z-pos
-                            if (blockDist == 0 && LastGroundPos != null && newPosition.PositionZ - LastGroundPos.PositionZ > 10 && DateTime.UtcNow - LastJumpTime > TimeSpan.FromSeconds(1) && GetCreatureSkill(Skill.Jump).Current < 1000)
+                            if (!IsMountFlying && blockDist == 0 && LastGroundPos != null && newPosition.PositionZ - LastGroundPos.PositionZ > 10 && DateTime.UtcNow - LastJumpTime > TimeSpan.FromSeconds(1) && GetCreatureSkill(Skill.Jump).Current < 1000)
                                 verifyContact = true;
                         }
 
@@ -514,9 +546,36 @@ namespace ACE.Server.WorldObjects
 
                 if (!success) return false;
 
+                if (IsMountFlying)
+                {
+                    // The native transition can succeed at a clipped/sliding
+                    // point. An active flight must commit that real geometry
+                    // result, never the unchecked requested point beyond it.
+                    if (PhysicsObj?.CurCell == null)
+                    {
+                        CorrectMountFlightPosition();
+                        return false;
+                    }
+                    var resolved = new ACE.Entity.Position(PhysicsObj.Position.ObjCellID,
+                        PhysicsObj.Position.Frame.Origin, PhysicsObj.Position.Frame.Orientation)
+                    { InstanceId = CurrentLandblock.InstanceId };
+                    if (!ValidateMountFlightPosition(resolved))
+                    {
+                        CorrectMountFlightPosition();
+                        return false;
+                    }
+                    correctFlightCollision |= newPosition.GetOffset(resolved).LengthSquared() > 0.0025f;
+                    newPosition = resolved;
+                    if (correctFlightCollision) PhysicsObj.StopCompletely(true);
+                }
+
+                AcceptMountFlightPosition(newPosition);
+
                 var landblockUpdate = Location.Cell >> 16 != newPosition.Cell >> 16;
 
                 Location = newPosition;
+
+                if (correctFlightCollision) PublishMountFlightPositionCorrection();
 
                 if (RecordCast.Enabled)
                     RecordCast.Log($"CurPos: {Location.ToLOCString()}");

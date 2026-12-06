@@ -165,43 +165,51 @@ namespace ACE.Server.WorldObjects.Entity
         {
             get
             {
-                uint total = 0;
-
-                if (IsUsable)
-                    total = AttributeFormula.GetFormula(creature, Skill);
-
-                total += InitLevel + Ranks;
-
-                var player = creature as Player;
-
-                // base gets scaled by vitae
-                if (player != null)
-                    total += GetAugBonus_Base(player);
-
-                // apply multiplicative enchantments
-                var multiplier = creature.EnchantmentManager.GetSkillMod_Multiplier(Skill);
-
-                var fTotal = total * multiplier;
-
-                if (player != null)
-                {
-                    var vitae = player.Vitae;
-
-                    if (vitae != 1.0f)
-                        fTotal *= vitae;
-
-                    // everything beyond this point does not get scaled by vitae
-                    fTotal += GetAugBonus_Current(player);
-                }
-
-                var additives = creature.EnchantmentManager.GetSkillMod_Additives(Skill);
-
-                var iTotal = (fTotal + additives).Round();
-
-                iTotal = Math.Max(iTotal, 0);   // skill level cannot be debuffed below 0
-
-                return (uint)iTotal;
+                var extraInit = creature is Player player && Skill == ACE.Entity.Enum.Skill.Run ? player.MountedRidingRunBonus : 0;
+                return CalculateCurrent(extraInit);
             }
+        }
+
+        /// <summary>Calculates a skill without reading the mounted cache or changing persistent state.</summary>
+        internal uint CalculateCurrent(uint extraInitLevel = 0)
+        {
+            uint total = 0;
+
+            if (IsUsable)
+                total = AttributeFormula.GetFormula(creature, Skill);
+
+            var effectiveInit = (uint)Math.Min((ulong)InitLevel + extraInitLevel, uint.MaxValue);
+            total += effectiveInit + Ranks;
+
+            var player = creature as Player;
+
+            // base gets scaled by vitae
+            if (player != null)
+                total += GetAugBonus_Base(player);
+
+            // apply multiplicative enchantments
+            var multiplier = creature.EnchantmentManager.GetSkillMod_Multiplier(Skill);
+
+            var fTotal = total * multiplier;
+
+            if (player != null)
+            {
+                var vitae = player.Vitae;
+
+                if (vitae != 1.0f)
+                    fTotal *= vitae;
+
+                // everything beyond this point does not get scaled by vitae
+                fTotal += GetAugBonus_Current(player);
+            }
+
+            var additives = creature.EnchantmentManager.GetSkillMod_Additives(Skill);
+
+            var iTotal = (fTotal + additives).Round();
+
+            iTotal = Math.Max(iTotal, 0);   // skill level cannot be debuffed below 0
+
+            return (uint)iTotal;
         }
 
         public uint GetAugBonus_Base(Player player)

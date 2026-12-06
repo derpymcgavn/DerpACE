@@ -338,5 +338,8 @@ namespace ACE.Entity.Enum.Properties
         /* DerpACE Hardcore Crawler - behavioral flaw tracking */
         HardcoreCrawlerLastMealUnixTime   = 9064,  // last Eat motion timestamp for satiation-price boons
         HardcoreCrawlerNextHungerPulse    = 9065,  // next hunger penalty timestamp for satiation-price boons
+
+        // Server-only mount-device energy; ordinary Biota persistence, never a character vital or client mana.
+        MountStamina                     = 9066,
     }
 }

@@ -54,7 +54,8 @@ namespace ACE.Server.WorldObjects
 
             var coverage = new List<uint>();
 
-            uint thisSetupId = SetupTableId;
+            uint appearanceSetupId = this is Player appearancePlayer ? appearancePlayer.MountClothingSetupId : SetupTableId;
+            uint thisSetupId = appearanceSetupId;
             bool showHelm = true;
             bool showCloak = true;
             if (this is Player player)
@@ -177,13 +178,13 @@ namespace ACE.Server.WorldObjects
                         continue;
                     }
 
-                    if (item.ClothingBaseEffects.ContainsKey(SetupTableId) || item.ClothingBaseEffects.ContainsKey(thisSetupId))
+                    if (item.ClothingBaseEffects.ContainsKey(appearanceSetupId) || item.ClothingBaseEffects.ContainsKey(thisSetupId))
                     // Check if the player model has data. Gear Knights, this is usually you.
                     {
                         // Add the model and texture(s). Check if the original model has AnimParts defined, otherwise use the fallback if different
                         ClothingBaseEffect clothingBaseEffect;
-                        if (item.ClothingBaseEffects.ContainsKey(SetupTableId))
-                            clothingBaseEffect = item.ClothingBaseEffects[SetupTableId];
+                        if (item.ClothingBaseEffects.ContainsKey(appearanceSetupId))
+                            clothingBaseEffect = item.ClothingBaseEffects[appearanceSetupId];
                         else
                             clothingBaseEffect = item.ClothingBaseEffects[thisSetupId];
 
@@ -237,10 +238,10 @@ namespace ACE.Server.WorldObjects
             }
 
             // Add the "naked" body parts. These are the ones not already covered.
-            // Note that this is the original SetupTableId, not thisSetupId.
-            if (SetupTableId > 0)
+            // Use the real body, including while mounted, rather than the normalized clothing lookup.
+            if (appearanceSetupId > 0)
             {
-                var baseSetup = DatManager.PortalDat.ReadFromDat<SetupModel>(SetupTableId);
+                var baseSetup = DatManager.PortalDat.ReadFromDat<SetupModel>(appearanceSetupId);
                 for (byte i = 0; i < baseSetup.Parts.Count; i++)
                 {
                     if (!coverage.Contains(i) && i != 0x10) // Don't add body parts for those that are already covered. Also don't add the head, that was already covered by AddCharacterBaseModelData()

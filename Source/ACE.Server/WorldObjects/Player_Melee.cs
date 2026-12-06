@@ -53,6 +53,12 @@ namespace ACE.Server.WorldObjects
         /// </summary>
         public void HandleActionTargetedMeleeAttack(uint targetGuid, uint attackHeight, float powerLevel)
         {
+            if (IsMounted && !Dismount(MountDismountReason.Combat))
+            {
+                SendWeenieError(WeenieError.YoureTooBusy);
+                OnAttackDone();
+                return;
+            }
             //log.Info($"-");
 
             if (CombatMode != CombatMode.Melee)
@@ -172,6 +178,12 @@ namespace ACE.Server.WorldObjects
 
         public void HandleActionTargetedMeleeAttack_Inner(WorldObject target, int attackSequence)
         {
+            if (IsMounted && !Dismount(MountDismountReason.Combat))
+            {
+                SendWeenieError(WeenieError.YoureTooBusy);
+                OnAttackDone();
+                return;
+            }
             var dist = GetCylinderDistance(target);
 
             if (dist <= MeleeDistance || dist <= StickyDistance && IsMeleeVisible(target))

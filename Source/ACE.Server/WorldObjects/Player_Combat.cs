@@ -2952,6 +2952,7 @@ namespace ACE.Server.WorldObjects
         /// </summary>
         public void HandleActionChangeCombatMode(CombatMode newCombatMode, bool forceHandCombat = false, Action callback = null)
         {
+            if (IsMounted && newCombatMode != CombatMode.NonCombat && !Dismount(MountDismountReason.Combat)) return;
             //log.Info($"{Name}.HandleActionChangeCombatMode({newCombatMode})");
 
             // Make sure the player doesn't have an invalid weapon setup (e.g. sword + wand)
@@ -2993,6 +2994,7 @@ namespace ACE.Server.WorldObjects
 
         public void HandleActionChangeCombatMode_Inner(CombatMode newCombatMode, bool forceHandCombat = false, Action callback = null)
         {
+            if (IsMounted && newCombatMode != CombatMode.NonCombat && !Dismount(MountDismountReason.Combat)) return;
             //log.Info($"{Name}.HandleActionChangeCombatMode_Inner({newCombatMode})");
 
             var currentCombatStance = GetCombatStance();

@@ -138,6 +138,8 @@ namespace ACE.Server.WorldObjects
             // calculate new rank
             creatureSkill.Ranks = (ushort)CalcSkillRank(creatureSkill.AdvancementClass, creatureSkill.ExperienceSpent);
 
+            RidingSkillChanged(creatureSkill.Skill);
+
             return true;
         }
 
@@ -239,6 +241,7 @@ namespace ACE.Server.WorldObjects
             if (IsSkillSpecializedViaAugmentation(skill, out var playerHasAugmentation) && playerHasAugmentation)
                 SpecializeSkill(skill, 0, false);
 
+            RidingSkillChanged(skill);
             return true;
         }
 
@@ -296,6 +299,7 @@ namespace ACE.Server.WorldObjects
 
             AvailableSkillCredits -= creditsSpent;
 
+            RidingSkillChanged(skill);
             return true;
         }
 
@@ -344,6 +348,7 @@ namespace ACE.Server.WorldObjects
                 creatureSkill.ExperienceSpent = 0;
             }
 
+            RidingSkillChanged(skill);
             return true;
         }
 
@@ -372,6 +377,7 @@ namespace ACE.Server.WorldObjects
             creatureSkill.Ranks = 0;
             creatureSkill.ExperienceSpent = 0;
 
+            RidingSkillChanged(skill);
             return true;
         }
 
@@ -979,6 +985,7 @@ namespace ACE.Server.WorldObjects
             creatureSkill.ExperienceSpent = 0;
             creatureSkill.Ranks = 0;
 
+            RidingSkillChanged(skill);
             var updateSkill = new GameMessagePrivateUpdateSkill(this, creatureSkill);
             var availableSkillCredits = new GameMessagePrivateUpdatePropertyInt(this, PropertyInt.AvailableSkillCredits, AvailableSkillCredits ?? 0);
 
@@ -1035,7 +1042,8 @@ namespace ACE.Server.WorldObjects
             Skill.Recklessness,
             Skill.SneakAttack,
             Skill.DirtyFighting,
-            Skill.Summoning
+            Skill.Summoning,
+            Skill.Riding
         };
     }
 }

@@ -809,7 +809,12 @@ namespace ACE.Server.WorldObjects
                 {
                     positionCache[positionType] = position;
 
-                    Biota.SetPosition(positionType, position, BiotaDatabaseLock);
+                    // Flight is a live physics overlay. Persist its trusted ground anchor,
+                    // while keeping the current airborne position in the runtime cache.
+                    var persistentPosition = positionType == PositionType.Location && this is Player player
+                        ? player.ProjectMountFlightPersistentPosition(position)
+                        : position;
+                    Biota.SetPosition(positionType, persistentPosition, BiotaDatabaseLock);
                     ChangesDetected = true;
                 }
             }
@@ -879,7 +884,7 @@ namespace ACE.Server.WorldObjects
         /// </summary>
         public uint MotionTableId
         {
-            get => GetProperty(PropertyDataId.MotionTable) ?? 0;
+            get => (this as Player)?.MountedMotionOverride ?? GetProperty(PropertyDataId.MotionTable) ?? 0;
             set => SetProperty(PropertyDataId.MotionTable, value);
         }
 
@@ -906,7 +911,7 @@ namespace ACE.Server.WorldObjects
         /// </summary>
         public uint SetupTableId
         {
-            get => GetProperty(PropertyDataId.Setup) ?? 0;
+            get => (this as Player)?.MountedSetupOverride ?? GetProperty(PropertyDataId.Setup) ?? 0;
             set => SetProperty(PropertyDataId.Setup, value);
         }
 
@@ -916,7 +921,7 @@ namespace ACE.Server.WorldObjects
 
         public float? ObjScale
         {
-            get => (float?)GetProperty(PropertyFloat.DefaultScale);
+            get => (this as Player)?.MountedScaleOverride ?? (float?)GetProperty(PropertyFloat.DefaultScale);
             set { if (!value.HasValue) RemoveProperty(PropertyFloat.DefaultScale); else SetProperty(PropertyFloat.DefaultScale, value.Value); }
         }
 

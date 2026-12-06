@@ -141,6 +141,7 @@ namespace ACE.Server.WorldObjects
 
         public void HandleSalvaging(uint tool, List<uint> salvageItems)
         {
+            if (IsMounted && !Dismount(MountDismountReason.UnsupportedAction)) return;
             if (!ToolIsValidUst(tool))
                 return;
 

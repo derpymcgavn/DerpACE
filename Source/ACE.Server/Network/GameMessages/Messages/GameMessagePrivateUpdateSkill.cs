@@ -10,7 +10,8 @@ namespace ACE.Server.Network.GameMessages.Messages
         {
             Writer.Write(worldObject.Sequences.GetNextSequence(Sequence.SequenceType.UpdateSkill, creatureSkill.Skill));
 
-            ushort adjustPP = 1;            // If this is not 0, it appears to trigger the initLevel to be treated as extra XP applied to the skill
+            // Retail Skill::UnPack uses high-word 1 to preserve InitLevel, skipping legacy XP conversion.
+            ushort adjustPP = 1;
 
             Writer.Write((uint)creatureSkill.Skill);
             Writer.Write(creatureSkill.Ranks);
@@ -18,7 +19,7 @@ namespace ACE.Server.Network.GameMessages.Messages
             Writer.Write((uint)creatureSkill.AdvancementClass);
             Writer.Write(creatureSkill.ExperienceSpent);
 
-            Writer.Write(creatureSkill.InitLevel);            // starting point for advancement of the skill (eg. bonus points)
+            Writer.Write(worldObject is Player player ? player.GetClientSkillInitLevel(creatureSkill) : creatureSkill.InitLevel);
             Writer.Write(creatureSkill.PropertiesSkill.ResistanceAtLastCheck);
             Writer.Write(creatureSkill.PropertiesSkill.LastUsedTime);
         }

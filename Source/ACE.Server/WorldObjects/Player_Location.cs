@@ -58,6 +58,7 @@ namespace ACE.Server.WorldObjects
 
         public void HandleActionTeleToHouse()
         {
+            if (IsMounted && !Dismount(MountDismountReason.Teleport)) return;
             if (IsOlthoiPlayer)
             {
                 Session.Network.EnqueueSend(new GameEventWeenieError(Session, WeenieError.OlthoiCanOnlyRecallToLifestone));
@@ -131,6 +132,7 @@ namespace ACE.Server.WorldObjects
         /// </summary>
         public void HandleActionTeleToLifestone()
         {
+            if (IsMounted && !Dismount(MountDismountReason.Teleport)) return;
             if (PKTimerActive)
             {
                 Session.Network.EnqueueSend(new GameEventWeenieError(Session, WeenieError.YouHaveBeenInPKBattleTooRecently));
@@ -198,6 +200,7 @@ namespace ACE.Server.WorldObjects
 
         public void HandleActionTeleToMarketPlace()
         {
+            if (IsMounted && !Dismount(MountDismountReason.Teleport)) return;
             if (IsOlthoiPlayer)
             {
                 Session.Network.EnqueueSend(new GameEventWeenieError(Session, WeenieError.OlthoiCanOnlyRecallToLifestone));
@@ -265,6 +268,7 @@ namespace ACE.Server.WorldObjects
 
         public void HandleActionRecallAllegianceHometown()
         {
+            if (IsMounted && !Dismount(MountDismountReason.Teleport)) return;
             //Console.WriteLine($"{Name}.HandleActionRecallAllegianceHometown()");
 
             if (IsOlthoiPlayer)
@@ -358,6 +362,7 @@ namespace ACE.Server.WorldObjects
         /// </summary>
         public void HandleActionTeleToMansion()
         {
+            if (IsMounted && !Dismount(MountDismountReason.Teleport)) return;
             //Console.WriteLine($"{Name}.HandleActionTeleToMansion()");
 
             if (IsOlthoiPlayer)
@@ -479,6 +484,7 @@ namespace ACE.Server.WorldObjects
 
         public void HandleActionTeleToPkArena()
         {
+            if (IsMounted && !Dismount(MountDismountReason.Teleport)) return;
             //Console.WriteLine($"{Name}.HandleActionTeleToPkArena()");
 
             if (PlayerKillerStatus != PlayerKillerStatus.PK)
@@ -557,6 +563,7 @@ namespace ACE.Server.WorldObjects
 
         public void HandleActionTeleToPklArena()
         {
+            if (IsMounted && !Dismount(MountDismountReason.Teleport)) return;
             //Console.WriteLine($"{Name}.HandleActionTeleToPkLiteArena()");
 
             if (IsOlthoiPlayer)
@@ -653,6 +660,8 @@ namespace ACE.Server.WorldObjects
         /// </summary>
         public void Teleport(Position _newPosition, bool fromPortal = false)
         {
+            if (IsMounted && !Dismount(MountDismountReason.Teleport)) return;
+            if (DeferTeleportForMountRefresh(_newPosition, fromPortal)) return;
             var newPosition = new Position(_newPosition);
             //newPosition.PositionZ += 0.005f;
             newPosition.PositionZ += 0.005f * (ObjScale ?? 1.0f);
@@ -739,6 +748,8 @@ namespace ACE.Server.WorldObjects
 
         public void OnTeleportComplete()
         {
+            TraceMountOwnerRefresh("LoginComplete dispatched");
+            if (CompleteMountOwnerRefresh()) return;
             if (CurrentLandblock != null && !CurrentLandblock.CreateWorldObjectsCompleted)
             {
                 // If the critical landblock resources haven't been loaded yet, we keep the player in the pink bubble state

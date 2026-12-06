@@ -708,6 +708,8 @@ namespace ACE.Server.WorldObjects
             else
                 physicsState &= ~PhysicsState.Frozen;
 
+            if (this is Player flyingPlayer && flyingPlayer.IsMountFlying)
+                physicsState &= ~PhysicsState.Gravity;
             return physicsState;
         }
 

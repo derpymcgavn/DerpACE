@@ -8,7 +8,9 @@ using System.Net.Sockets;
 using System.Text;
 
 using ACE.Common.Cryptography;
+using ACE.Entity;
 using ACE.Entity.Enum;
+using ACE.Server.Network.GameEvent;
 using ACE.Server.Entity;
 using ACE.Server.Entity.Actions;
 using ACE.Server.Network.Enum;
@@ -116,47 +118,52 @@ namespace ACE.Server.Network
         /// <param name="messages">One or more GameMessages to send</param>
         public void EnqueueSend(params GameMessage[] messages)
         {
-            if (isReleased) // Session has been removed
-                return;
+            if (isReleased) return;
+            foreach (var message in messages) EnqueueGameMessage(message);
+        }
 
-            foreach (var message in messages)
+        public void EnqueueSend(IEnumerable<GameMessage> messages)
+        {
+            if (isReleased) return;
+            foreach (var message in messages) EnqueueGameMessage(message);
+        }
+
+        private void EnqueueGameMessage(GameMessage message)
+        {
+            if (message is GameEventMessage gameEvent && session.Player != null &&
+                session.Player.RouteMountOwnerGameEvent(gameEvent, () => EnqueueGameMessageCore(message))) return;
+            EnqueueGameMessageCore(message);
+        }
+
+        private void EnqueueGameMessageCore(GameMessage message)
+        {
+            var group = message.Group;
+            lock (currentBundleLocks[(int)group])
             {
-                var grp = message.Group;
-                var currentBundleLock = currentBundleLocks[(int) grp];
-                lock (currentBundleLock)
-                {
-                    var currentBundle = currentBundles[(int) grp];
-                    currentBundle.EncryptedChecksum = true;
-                    if (packetLog.IsDebugEnabled)
-                        packetLog.DebugFormat("[{0}] Enqueuing Message {1}", session.LoggingIdentifier, message.Opcode);
-                    currentBundle.Enqueue(message);
-                }
+                var bundle = currentBundles[(int)group];
+                bundle.EncryptedChecksum = true;
+                if (packetLog.IsDebugEnabled)
+                    packetLog.DebugFormat("[{0}] Enqueuing Message {1}", session.LoggingIdentifier, message.Opcode);
+                bundle.Enqueue(message);
             }
         }
 
-        /// <summary>
-        /// Enequeues a GameMessage for sending to this client.
-        /// This may be called from many threads.
-        /// </summary>
-        /// <param name="messages">One or more GameMessages to send</param>
-        public void EnqueueSend(IEnumerable<GameMessage> messages)
+        // Only not-yet-flushed bundles are covered. Already transmitted/in-flight events
+        // cannot be recalled here and remain a separate protocol-barrier concern.
+        internal List<GameEventMessage> TakeQueuedOwnerGameEvents(ObjectGuid owner)
         {
-            if (isReleased) // Session has been removed
-                return;
-
-            foreach (var message in messages)
+            var result = new List<GameEventMessage>();
+            for (int i = 0; i < currentBundles.Length; i++)
             {
-                var grp = message.Group;
-                var currentBundleLock = currentBundleLocks[(int)grp];
-                lock (currentBundleLock)
+                lock (currentBundleLocks[i])
                 {
-                    var currentBundle = currentBundles[(int)grp];
-                    currentBundle.EncryptedChecksum = true;
-                    if (packetLog.IsDebugEnabled)
-                        packetLog.DebugFormat("[{0}] Enqueuing Message {1}", session.LoggingIdentifier, message.Opcode);
-                    currentBundle.Enqueue(message);
+                    var bundle = currentBundles[i];
+                    if (bundle == null) continue;
+                    foreach (var message in bundle.ExtractMessages(m => m is GameEventMessage gameEvent && gameEvent.TargetGuid == owner))
+                        result.Add((GameEventMessage)message);
                 }
             }
+            return result;
         }
 
         /// <summary>

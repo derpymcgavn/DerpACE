@@ -4941,6 +4941,11 @@ namespace ACE.Server.Command.Handlers
         public static void HandleFly(Session session, params string[] parameters)
         {
             var player = session.Player;
+            if (player.IsMountFlying)
+            {
+                player.SendMessage("Use @land before changing admin flight mode.", ChatMessageType.System);
+                return;
+            }
 
             bool enable;
             if (parameters.Length > 0 && parameters[0].Equals("off", StringComparison.OrdinalIgnoreCase))

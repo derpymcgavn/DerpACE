@@ -21,6 +21,7 @@ namespace ACE.Server.WorldObjects
     {
         public void PlayerEnterWorld()
         {
+            if (IsMounted) Dismount(MountDismountReason.Logout, false);
             PlayerManager.SwitchPlayerFromOfflineToOnline(this);
             Teleporting = true;
 

@@ -42,6 +42,12 @@ namespace ACE.Server.WorldObjects
         /// <param name="accuracyLevel">The 0-1 accuracy bar level</param>
         public void HandleActionTargetedMissileAttack(uint targetGuid, uint attackHeight, float accuracyLevel)
         {
+            if (IsMounted && !Dismount(MountDismountReason.Combat))
+            {
+                SendWeenieError(WeenieError.YoureTooBusy);
+                OnAttackDone();
+                return;
+            }
             //log.Info($"-");
 
             if (CombatMode != CombatMode.Missile)

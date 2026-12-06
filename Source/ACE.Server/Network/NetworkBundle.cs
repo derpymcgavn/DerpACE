@@ -61,5 +61,20 @@ namespace ACE.Server.Network
         {
             return messages.Dequeue();
         }
+
+        // Caller holds this bundle's NetworkSession lock.
+        internal List<GameMessage> ExtractMessages(System.Predicate<GameMessage> predicate)
+        {
+            var extracted = new List<GameMessage>();
+            int count = messages.Count;
+            CurrentSize = 0;
+            for (int i = 0; i < count; i++)
+            {
+                var message = messages.Dequeue();
+                if (predicate(message)) extracted.Add(message);
+                else { messages.Enqueue(message); CurrentSize += (int)message.Data.Length; }
+            }
+            return extracted;
+        }
     }
 }

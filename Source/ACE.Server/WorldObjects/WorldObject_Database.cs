@@ -4,6 +4,7 @@ using System.Threading;
 using ACE.Common;
 using ACE.Database;
 using ACE.Entity.Enum;
+using ACE.Entity.Enum.Properties;
 using ACE.Entity.Models;
 using ACE.Server.Network.GameMessages.Messages;
 
@@ -51,7 +52,12 @@ namespace ACE.Server.WorldObjects
             foreach (var kvp in positionCache)
             {
                 if (kvp.Value != null)
-                    Biota.SetPosition(kvp.Key, kvp.Value, BiotaDatabaseLock);
+                {
+                    var persistentPosition = kvp.Key == PositionType.Location && this is Player player
+                        ? player.ProjectMountFlightPersistentPosition(kvp.Value)
+                        : kvp.Value;
+                    Biota.SetPosition(kvp.Key, persistentPosition, BiotaDatabaseLock);
+                }
             }
 
             LastRequestedDatabaseSave = DateTime.UtcNow;

@@ -9,6 +9,16 @@ namespace ACE.Server.Network.GameEvent
     {
         public GameEventType EventType { get; private set; }
 
+        public ObjectGuid TargetGuid { get; private set; }
+
+        internal void AssignSequence(uint sequence)
+        {
+            if (Data.Length < 16) throw new InvalidOperationException("Incomplete game-event header.");
+            long position = Data.Position;
+            try { Data.Position = 8; Writer.Write(sequence); }
+            finally { Data.Position = position; }
+        }
+
         protected Session Session { get; private set; }
 
         protected GameEventMessage(GameEventType eventType, GameMessageGroup group, Session session) : base(GameMessageOpcode.GameEvent, group)
@@ -17,6 +27,7 @@ namespace ACE.Server.Network.GameEvent
             Session = session;
 
             var guid = session.Player != null ? session.Player.Guid : new ObjectGuid(0);
+            TargetGuid = guid;
 
             Writer.WriteGuid(guid);
             //var debugMessage = $"GameEventSequence Update - {eventType} - GameEventSequence was {session.GameEventSequence}";
@@ -37,6 +48,7 @@ namespace ACE.Server.Network.GameEvent
             Session = session;
 
             var guid = session.Player != null ? session.Player.Guid : new ObjectGuid(0);
+            TargetGuid = guid;
 
             Writer.WriteGuid(guid);
             //var debugMessage = $"GameEventSequence Update - {eventType} - GameEventSequence was {session.GameEventSequence}";

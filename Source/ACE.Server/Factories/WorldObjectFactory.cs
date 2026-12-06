@@ -48,6 +48,11 @@ namespace ACE.Server.Factories
                 return robe;
             }
 
+            // Only explicit registered Generic WCIDs gain mount-device behavior.
+            // Existing special WCIDs above and all other native object types keep their handlers.
+            if (weenie.WeenieType == WeenieType.Generic && MountManager.TryGetDevice(weenie.WeenieClassId, out _))
+                return new MountDevice(weenie, guid);
+
             var objWeenieType = weenie.WeenieType;
 
             switch (objWeenieType)
@@ -196,6 +201,9 @@ namespace ACE.Server.Factories
                 TryOpenPathwardenRobeFeet(robe);
                 return robe;
             }
+
+            if (biota.WeenieType == WeenieType.Generic && MountManager.TryGetDevice(biota.WeenieClassId, out _))
+                return new MountDevice(biota);
 
             switch (biota.WeenieType)
             {

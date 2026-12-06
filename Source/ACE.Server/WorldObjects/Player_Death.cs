@@ -307,6 +307,7 @@ namespace ACE.Server.WorldObjects
         /// </summary>
         protected override void Die(DamageHistoryInfo lastDamager, DamageHistoryInfo topDamager)
         {
+            if (IsMounted) Dismount(MountDismountReason.Death);
             IsInDeathProcess = true;
 
             if (topDamager?.Guid == Guid && IsPKType)

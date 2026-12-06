@@ -64,7 +64,8 @@ namespace ACE.Entity.Enum
         SneakAttack,
         DirtyFighting,
         Challenge,          /* Unimplemented */
-        Summoning
+        Summoning,
+        Riding = 55
     }
 
     public static class SkillExtensions
@@ -149,6 +150,8 @@ namespace ACE.Entity.Enum
                     return "Lockpick";
                 case Skill.Run:
                     return "Run";
+                case Skill.Riding:
+                    return "Riding";
                 case Skill.Awareness:
                     return "Awareness";
                 case Skill.ArmsAndArmorRepair:
@@ -257,7 +260,8 @@ namespace ACE.Entity.Enum
             Skill.Recklessness,
             Skill.SneakAttack,
             Skill.DirtyFighting,
-            Skill.Summoning
+            Skill.Summoning,
+            Skill.Riding
         };
 
         public static HashSet<Skill> AttackSkills = new HashSet<Skill>

@@ -50,6 +50,12 @@ namespace ACE.Server.WorldObjects.Managers
             Player = obj as Player;
         }
 
+        /// <summary>Refresh dependent runtime values after registry changes and modifier cache invalidation.</summary>
+        protected virtual void OnEnchantmentChanged()
+        {
+            Player?.RefreshMountedRidingBonus();
+        }
+
 
         /// <summary>
         /// Returns TRUE if registry contains spellId for this creature
@@ -148,6 +154,7 @@ namespace ACE.Server.WorldObjects.Managers
 
                 result.Enchantment = newEntry;
                 result.StackType = StackType.Initial;
+                OnEnchantmentChanged();
                 return result;
             }
 
@@ -200,6 +207,7 @@ namespace ACE.Server.WorldObjects.Managers
             // output message is from StackType,
             // which is the largest of the combined StackTypes
 
+            OnEnchantmentChanged();
             return result;
         }
 
@@ -349,6 +357,7 @@ namespace ACE.Server.WorldObjects.Managers
                     }
                 }
             }
+            OnEnchantmentChanged();
         }
 
         /// <summary>
@@ -362,6 +371,7 @@ namespace ACE.Server.WorldObjects.Managers
 
             WorldObject.Biota.PropertiesEnchantmentRegistry.RemoveAllEnchantments(spellsToExclude, WorldObject.BiotaDatabaseLock);
             WorldObject.ChangesDetected = true;
+            OnEnchantmentChanged();
         }
 
         /// <summary>
@@ -375,6 +385,7 @@ namespace ACE.Server.WorldObjects.Managers
 
             WorldObject.Biota.PropertiesEnchantmentRegistry.RemoveAllEnchantments(spellsToExclude, WorldObject.BiotaDatabaseLock);
             WorldObject.ChangesDetected = true;
+            OnEnchantmentChanged();
         }
 
         /// <summary>
@@ -444,6 +455,7 @@ namespace ACE.Server.WorldObjects.Managers
             if (vitae.StatModValue > 1.0f)
                 vitae.StatModValue = 1.0f;
 
+            OnEnchantmentChanged();
             return vitae.StatModValue;
         }
 
@@ -454,6 +466,8 @@ namespace ACE.Server.WorldObjects.Managers
         {
             var vitae = GetVitae();
             vitae.StatModValue += 0.01f;
+
+            OnEnchantmentChanged();
 
             if (vitae.StatModValue.EpsilonEquals(1.0f) || vitae.StatModValue > 1.0f)
                 return 1.0f;
@@ -490,6 +504,7 @@ namespace ACE.Server.WorldObjects.Managers
 
             if (Player != null)
                 Player.Session.Network.EnqueueSend(new GameEventMagicDispelEnchantment(Player.Session, (ushort)entry.SpellId, entry.LayerId));
+            OnEnchantmentChanged();
         }
 
         /// <summary>
@@ -507,6 +522,7 @@ namespace ACE.Server.WorldObjects.Managers
             }
             if (Player != null)
                 Player.Session.Network.EnqueueSend(new GameEventMagicDispelMultipleEnchantments(Player.Session, entries));
+            OnEnchantmentChanged();
         }
 
         /// <summary>
@@ -1448,6 +1464,7 @@ namespace ACE.Server.WorldObjects.Managers
             if (Player == null) return;
             var vitae = new Enchantment(Player, GetVitae());
             Player.Session.Network.EnqueueSend(new GameEventMagicUpdateEnchantment(Player.Session, vitae));
+            OnEnchantmentChanged();
         }
 
         /// <summary>

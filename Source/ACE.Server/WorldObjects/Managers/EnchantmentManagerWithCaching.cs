@@ -44,6 +44,14 @@ namespace ACE.Server.WorldObjects.Managers
         {
         }
 
+        protected override void OnEnchantmentChanged()
+        {
+            // The dependent Run/Riding calculation must see the changed registry,
+            // before the outer mutation override returns and clears its cache again.
+            ClearCache();
+            base.OnEnchantmentChanged();
+        }
+
         /// <summary>
         /// Add/update an enchantment in this object's registry
         /// </summary>

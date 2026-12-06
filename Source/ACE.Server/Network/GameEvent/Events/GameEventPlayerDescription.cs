@@ -46,6 +46,8 @@ namespace ACE.Server.Network.GameEvent.Events
         public GameEventPlayerDescription(Session session)
             : base(GameEventType.PlayerDescription, GameMessageGroup.UIQueue, session, 16384) // 10,333 is the average seen in retail pcaps, 28,828 is the max seen in retail pcaps
         {
+            session.Player.EnsureRidingSkill();
+            session.Player.RefreshMountedRidingBonus(false);
             WriteEventBody();
         }
 
@@ -321,7 +323,7 @@ namespace ACE.Server.Network.GameEvent.Events
                     Writer.Write((ushort)1u);
                     Writer.Write((uint)kvp.Value.AdvancementClass); // skill state
                     Writer.Write(kvp.Value.ExperienceSpent); // xp spent on this skill
-                    Writer.Write(kvp.Value.InitLevel);  // init_level, for training/specialized bonus from character creation
+                    Writer.Write(Session.Player.GetClientSkillInitLevel(kvp.Value));
                     Writer.Write(0u); // task difficulty, aka "resistance_of_last_check"
                     Writer.Write(0d); // last_time_used
                 }
