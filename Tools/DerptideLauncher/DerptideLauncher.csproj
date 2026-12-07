@@ -5,7 +5,7 @@
     <AssemblyName>DerptideSetup</AssemblyName>
     <Product>Derptide Launcher</Product>
     <Description>Windows setup and launcher for Derptide</Description>
-    <Version>0.4.0</Version>
+    <Version>0.4.1</Version>
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
     <GenerateTargetFrameworkAttribute>false</GenerateTargetFrameworkAttribute>
     <LangVersion>latest</LangVersion>

@@ -1,8 +1,8 @@
-# Public world content catalog
+# V1t public world content catalog
 
-Twelve weapons plus54 mount essences. Existing exact definitions are preserved.
+22 weapons and54 mount essences. All existing exact templates are skipped.
 
-| WCID | Name | Skill | Setup | Icon | Current smoke script |
+| WCID | Name | Skill | Setup | Icon | Combat ON graphics / setup FX |
 |---:|---|---:|---|---|---|
 | 900001 | Crimson-Eyed Warhammer | 41 | 0x0200FA17 | 0x06FFFBB7 | 0x3300FFC7 |
 | 900002 | Frost Warhammer | 41 | 0x0200FA16 | 0x06FFFBB7 | 0x3300FFC7 |
@@ -16,8 +16,18 @@ Twelve weapons plus54 mount essences. Existing exact definitions are preserved.
 | 900010 | Shadow Crescent Longbow | 47 | 0x0200FA0E | 0x06FFFBAA | 0x3300FFC5 |
 | 900011 | Crimson Moon Crossbow | 47 | 0x0200FA0D | 0x06FFFBA8 | 0x3300FFC4 |
 | 900012 | Bloodmoon Fang Atlatl | 47 | 0x0200FA0C | 0x06FFFBA6 | 0x3300FFC3 |
+| 900013 | Aurum Blue Saber | 46 | 0x0200FA0B | 0x06FFFBA4 | ON 0x0100FA02 |
+| 900014 | Aurum Darksaber | 46 | 0x0200FA0A | 0x06FFFBA2 | ON 0x0100FA00 |
+| 900015 | Frostshard Greatsword | 41 | 0x0200FA09 | 0x06FFFBA0 | Cold mist +5× frost motes (V1s revision) |
+| 900016 | Aurum Red Saber | 46 | 0x0200FA0B | 0x06FFFB9F | ON 0x0100F9FE |
+| 900017 | Aurum Green Saber | 46 | 0x0200FA0B | 0x06FFFB9E | ON 0x0100F9FD |
+| 900018 | Aurum Purple Saber | 46 | 0x0200FA0B | 0x06FFFB9D | ON 0x0100F9FC |
+| 900019 | Aurum Yellow Saber | 46 | 0x0200FA0B | 0x06FFFB9C | ON 0x0100F9FB |
+| 900020 | Aurum Orange Saber | 46 | 0x0200FA0B | 0x06FFFB9B | ON 0x0100F9FA |
+| 900021 | Aurum Cyan Saber | 46 | 0x0200FA0B | 0x06FFFB9A | ON 0x0100F9F9 |
+| 900022 | Aurum White Saber | 46 | 0x0200FA0B | 0x06FFFB99 | ON 0x0100F9F8 |
 
-All twelve use the unchanged approved3200FF86 shadow emitter, with authored per-weapon anchors.
+The blue and seven colored Aurum sabers, plus the Darksaber, use shared hilt OFF geometry and their own ON graphics through server property9070. This requires the matched release core; it uses the unmodified retail client. Frostshard retains its translucent center and enlarged snowflakes. No new attack animations are included.
 
 | Essence WCID | Command family | Required Riding | Base Run | Max stamina |
 |---:|---|---:|---:|---:|

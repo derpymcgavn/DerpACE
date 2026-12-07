@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "Original66DefinitionsExact": true,
+  "VerifiedAdditionalWeapons": 10,
+  "PublicSourceDefinitions": [
+    {
+      "Path": "work/derpace-release/content/public-weapons-12.json",
+      "SHA256": "BA0A6917D0DD1EC1EC39013E3EE7733C7E3904C34E4D7714553CE63E7B720922",
+      "Definitions": 12
+    },
+    {
+      "Path": "work/aurum-saber/ace/verified-definition.json",
+      "SHA256": "05E2EB412F2691E83AAFB98BF50450B4BB265F874A17B95D0BE31947CA955FAD",
+      "Definitions": 1
+    },
+    {
+      "Path": "work/aurum-darksaber/ace/verified-definition.json",
+      "SHA256": "FAC1FD122E0A522E19AB7B223C9884A15E32BCF7C14291B9714026FA73E40494",
+      "Definitions": 1
+    },
+    {
+      "Path": "work/frostshard-greatsword/ace/verified-definition.json",
+      "SHA256": "0B8813E8D3EE4FA340CC4A1A2962EA9D2758699F965A3B91B50EE5AEE92AF6B5",
+      "Definitions": 1
+    },
+    {
+      "Path": "work/aurum-saber-colors/ace/verified-definitions.json",
+      "SHA256": "16406BC655B0F7453B04AA658290E856CE8928ED5AEC14B4069D9AA1BF0AA386",
+      "Definitions": 7
+    }
+  ],
+  "SanitizedHistoricalReceipts": [
+    {
+      "Source": "aurum-saber",
+      "Passed": true,
+      "AddedWcids": [
+        900013
+      ],
+      "AllPropertiesExact": true,
+      "NoCharacterDataModified": true,
+      "VerifiedDefinitionSHA256": "05E2EB412F2691E83AAFB98BF50450B4BB265F874A17B95D0BE31947CA955FAD",
+      "Scope": "Sanitized historical installation receipt; original private backup paths/hashes deliberately omitted"
+    },
+    {
+      "Source": "aurum-darksaber",
+      "Passed": true,
+      "AddedWcids": [
+        900014
+      ],
+      "AllPropertiesExact": true,
+      "NoCharacterDataModified": true,
+      "VerifiedDefinitionSHA256": "FAC1FD122E0A522E19AB7B223C9884A15E32BCF7C14291B9714026FA73E40494",
+      "Scope": "Sanitized historical installation receipt; original private backup paths/hashes deliberately omitted"
+    },
+    {
+      "Source": "frostshard-greatsword",
+      "Passed": true,
+      "AddedWcids": [
+        900015
+      ],
+      "AllPropertiesExact": true,
+      "NoCharacterDataModified": true,
+      "VerifiedDefinitionSHA256": "0B8813E8D3EE4FA340CC4A1A2962EA9D2758699F965A3B91B50EE5AEE92AF6B5",
+      "Scope": "Sanitized historical installation receipt; original private backup paths/hashes deliberately omitted"
+    },
+    {
+      "Source": "aurum-saber-colors",
+      "Passed": true,
+      "AddedWcids": [
+        900016,
+        900017,
+        900018,
+        900019,
+        900020,
+        900021,
+        900022
+      ],
+      "AllPropertiesExact": true,
+      "NoCharacterDataModified": true,
+      "VerifiedDefinitionSHA256": "16406BC655B0F7453B04AA658290E856CE8928ED5AEC14B4069D9AA1BF0AA386",
+      "Scope": "Sanitized historical installation receipt; original private backup paths/hashes deliberately omitted"
+    }
+  ],
+  "NoPrivateBackupPathsOrCredentialsIncluded": true
+}

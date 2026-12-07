@@ -1,7 +1,7 @@
 {
   "Version": 1,
-  "TemplateCount": 66,
-  "WeaponCount": 12,
+  "TemplateCount": 76,
+  "WeaponCount": 22,
   "MountEssenceCount": 54,
   "Wcids": [
     900001,
@@ -16,6 +16,16 @@
     900010,
     900011,
     900012,
+    900013,
+    900014,
+    900015,
+    900016,
+    900017,
+    900018,
+    900019,
+    900020,
+    900021,
+    900022,
     900100,
     900101,
     900102,
@@ -595,6 +605,446 @@
       },
       "ClassName": "ace900012-bloodmoon-fang-atlatl",
       "WeenieType": 3
+    },
+    {
+      "DID": {
+        "1": 33618443,
+        "3": 536870932,
+        "8": 117439396,
+        "22": 872415275,
+        "9070": 16841218
+      },
+      "Int": {
+        "1": 1,
+        "5": 450,
+        "8": 180,
+        "9": 1048576,
+        "16": 1,
+        "19": 240,
+        "44": 10,
+        "45": 3,
+        "46": 2,
+        "47": 6,
+        "48": 46,
+        "49": 40,
+        "51": 1,
+        "93": 1044,
+        "150": 103,
+        "151": 2,
+        "353": 2
+      },
+      "Bool": {
+        "22": 1
+      },
+      "Wcid": 900013,
+      "Float": {
+        "21": 0.95,
+        "22": 0.5,
+        "29": 1.0,
+        "62": 1.0
+      },
+      "String": {
+        "1": "Aurum Blue Saber",
+        "16": "A runed golden hilt. Its blue energy blade ignites when wielded in combat and disappears when combat ends. Uses Finesse Weapons."
+      },
+      "ClassName": "ace900013-aurum-blue-saber",
+      "WeenieType": 6
+    },
+    {
+      "DID": {
+        "1": 33618442,
+        "3": 536870932,
+        "8": 117439394,
+        "22": 872415275,
+        "9070": 16841216
+      },
+      "Int": {
+        "1": 1,
+        "5": 450,
+        "8": 180,
+        "9": 1048576,
+        "16": 1,
+        "19": 240,
+        "44": 10,
+        "45": 3,
+        "46": 2,
+        "47": 6,
+        "48": 46,
+        "49": 40,
+        "51": 1,
+        "93": 1044,
+        "150": 103,
+        "151": 2,
+        "353": 2
+      },
+      "Bool": {
+        "22": 1
+      },
+      "Wcid": 900014,
+      "Float": {
+        "21": 0.95,
+        "22": 0.5,
+        "29": 1.0,
+        "62": 1.0
+      },
+      "String": {
+        "1": "Aurum Darksaber",
+        "16": "A runed black hilt with silver details. Its dark energy blade with a bright rim appears only when wielded in combat. Uses Finesse Weapons."
+      },
+      "ClassName": "ace900014-aurum-darksaber",
+      "WeenieType": 6
+    },
+    {
+      "DID": {
+        "1": 33618441,
+        "3": 536870932,
+        "8": 117439392,
+        "22": 872415275
+      },
+      "Int": {
+        "1": 1,
+        "5": 700,
+        "9": 33554432,
+        "16": 1,
+        "19": 5000,
+        "44": 22,
+        "45": 8,
+        "46": 8,
+        "47": 4,
+        "48": 41,
+        "49": 20,
+        "51": 5,
+        "93": 1044,
+        "151": 2,
+        "292": 2
+      },
+      "Bool": {
+        "22": 1,
+        "69": 0
+      },
+      "Wcid": 900015,
+      "Float": {
+        "21": 1.0,
+        "22": 0.29,
+        "26": 0.0,
+        "29": 1.08,
+        "62": 1.08,
+        "63": 1.0
+      },
+      "String": {
+        "1": "Frostshard Greatsword",
+        "16": "An oversized icy greatsword wreathed in cold mist and frost motes. Uses Two-Handed Combat and deals cold damage."
+      },
+      "ClassName": "ace900015-frostshard-greatsword",
+      "WeenieType": 6
+    },
+    {
+      "DID": {
+        "1": 33618443,
+        "3": 536870932,
+        "8": 117439391,
+        "22": 872415275,
+        "9070": 16841214
+      },
+      "Int": {
+        "1": 1,
+        "5": 450,
+        "8": 180,
+        "9": 1048576,
+        "16": 1,
+        "19": 240,
+        "44": 10,
+        "45": 3,
+        "46": 2,
+        "47": 6,
+        "48": 46,
+        "49": 40,
+        "51": 1,
+        "93": 1044,
+        "150": 103,
+        "151": 2,
+        "353": 2
+      },
+      "Bool": {
+        "22": 1
+      },
+      "Wcid": 900016,
+      "Float": {
+        "21": 0.95,
+        "22": 0.5,
+        "29": 1.0,
+        "62": 1.0
+      },
+      "String": {
+        "1": "Aurum Red Saber",
+        "16": "A runed golden hilt. Its red energy blade ignites when wielded in combat and disappears when combat ends. Uses Finesse Weapons."
+      },
+      "ClassName": "ace900016-aurum-red-saber",
+      "WeenieType": 6
+    },
+    {
+      "DID": {
+        "1": 33618443,
+        "3": 536870932,
+        "8": 117439390,
+        "22": 872415275,
+        "9070": 16841213
+      },
+      "Int": {
+        "1": 1,
+        "5": 450,
+        "8": 180,
+        "9": 1048576,
+        "16": 1,
+        "19": 240,
+        "44": 10,
+        "45": 3,
+        "46": 2,
+        "47": 6,
+        "48": 46,
+        "49": 40,
+        "51": 1,
+        "93": 1044,
+        "150": 103,
+        "151": 2,
+        "353": 2
+      },
+      "Bool": {
+        "22": 1
+      },
+      "Wcid": 900017,
+      "Float": {
+        "21": 0.95,
+        "22": 0.5,
+        "29": 1.0,
+        "62": 1.0
+      },
+      "String": {
+        "1": "Aurum Green Saber",
+        "16": "A runed golden hilt. Its green energy blade ignites when wielded in combat and disappears when combat ends. Uses Finesse Weapons."
+      },
+      "ClassName": "ace900017-aurum-green-saber",
+      "WeenieType": 6
+    },
+    {
+      "DID": {
+        "1": 33618443,
+        "3": 536870932,
+        "8": 117439389,
+        "22": 872415275,
+        "9070": 16841212
+      },
+      "Int": {
+        "1": 1,
+        "5": 450,
+        "8": 180,
+        "9": 1048576,
+        "16": 1,
+        "19": 240,
+        "44": 10,
+        "45": 3,
+        "46": 2,
+        "47": 6,
+        "48": 46,
+        "49": 40,
+        "51": 1,
+        "93": 1044,
+        "150": 103,
+        "151": 2,
+        "353": 2
+      },
+      "Bool": {
+        "22": 1
+      },
+      "Wcid": 900018,
+      "Float": {
+        "21": 0.95,
+        "22": 0.5,
+        "29": 1.0,
+        "62": 1.0
+      },
+      "String": {
+        "1": "Aurum Purple Saber",
+        "16": "A runed golden hilt. Its purple energy blade ignites when wielded in combat and disappears when combat ends. Uses Finesse Weapons."
+      },
+      "ClassName": "ace900018-aurum-purple-saber",
+      "WeenieType": 6
+    },
+    {
+      "DID": {
+        "1": 33618443,
+        "3": 536870932,
+        "8": 117439388,
+        "22": 872415275,
+        "9070": 16841211
+      },
+      "Int": {
+        "1": 1,
+        "5": 450,
+        "8": 180,
+        "9": 1048576,
+        "16": 1,
+        "19": 240,
+        "44": 10,
+        "45": 3,
+        "46": 2,
+        "47": 6,
+        "48": 46,
+        "49": 40,
+        "51": 1,
+        "93": 1044,
+        "150": 103,
+        "151": 2,
+        "353": 2
+      },
+      "Bool": {
+        "22": 1
+      },
+      "Wcid": 900019,
+      "Float": {
+        "21": 0.95,
+        "22": 0.5,
+        "29": 1.0,
+        "62": 1.0
+      },
+      "String": {
+        "1": "Aurum Yellow Saber",
+        "16": "A runed golden hilt. Its yellow energy blade ignites when wielded in combat and disappears when combat ends. Uses Finesse Weapons."
+      },
+      "ClassName": "ace900019-aurum-yellow-saber",
+      "WeenieType": 6
+    },
+    {
+      "DID": {
+        "1": 33618443,
+        "3": 536870932,
+        "8": 117439387,
+        "22": 872415275,
+        "9070": 16841210
+      },
+      "Int": {
+        "1": 1,
+        "5": 450,
+        "8": 180,
+        "9": 1048576,
+        "16": 1,
+        "19": 240,
+        "44": 10,
+        "45": 3,
+        "46": 2,
+        "47": 6,
+        "48": 46,
+        "49": 40,
+        "51": 1,
+        "93": 1044,
+        "150": 103,
+        "151": 2,
+        "353": 2
+      },
+      "Bool": {
+        "22": 1
+      },
+      "Wcid": 900020,
+      "Float": {
+        "21": 0.95,
+        "22": 0.5,
+        "29": 1.0,
+        "62": 1.0
+      },
+      "String": {
+        "1": "Aurum Orange Saber",
+        "16": "A runed golden hilt. Its orange energy blade ignites when wielded in combat and disappears when combat ends. Uses Finesse Weapons."
+      },
+      "ClassName": "ace900020-aurum-orange-saber",
+      "WeenieType": 6
+    },
+    {
+      "DID": {
+        "1": 33618443,
+        "3": 536870932,
+        "8": 117439386,
+        "22": 872415275,
+        "9070": 16841209
+      },
+      "Int": {
+        "1": 1,
+        "5": 450,
+        "8": 180,
+        "9": 1048576,
+        "16": 1,
+        "19": 240,
+        "44": 10,
+        "45": 3,
+        "46": 2,
+        "47": 6,
+        "48": 46,
+        "49": 40,
+        "51": 1,
+        "93": 1044,
+        "150": 103,
+        "151": 2,
+        "353": 2
+      },
+      "Bool": {
+        "22": 1
+      },
+      "Wcid": 900021,
+      "Float": {
+        "21": 0.95,
+        "22": 0.5,
+        "29": 1.0,
+        "62": 1.0
+      },
+      "String": {
+        "1": "Aurum Cyan Saber",
+        "16": "A runed golden hilt. Its cyan energy blade ignites when wielded in combat and disappears when combat ends. Uses Finesse Weapons."
+      },
+      "ClassName": "ace900021-aurum-cyan-saber",
+      "WeenieType": 6
+    },
+    {
+      "DID": {
+        "1": 33618443,
+        "3": 536870932,
+        "8": 117439385,
+        "22": 872415275,
+        "9070": 16841208
+      },
+      "Int": {
+        "1": 1,
+        "5": 450,
+        "8": 180,
+        "9": 1048576,
+        "16": 1,
+        "19": 240,
+        "44": 10,
+        "45": 3,
+        "46": 2,
+        "47": 6,
+        "48": 46,
+        "49": 40,
+        "51": 1,
+        "93": 1044,
+        "150": 103,
+        "151": 2,
+        "353": 2
+      },
+      "Bool": {
+        "22": 1
+      },
+      "Wcid": 900022,
+      "Float": {
+        "21": 0.95,
+        "22": 0.5,
+        "29": 1.0,
+        "62": 1.0
+      },
+      "String": {
+        "1": "Aurum White Saber",
+        "16": "A runed golden hilt. Its white energy blade ignites when wielded in combat and disappears when combat ends. Uses Finesse Weapons."
+      },
+      "ClassName": "ace900022-aurum-white-saber",
+      "WeenieType": 6
     },
     {
       "Wcid": 900100,
@@ -2379,7 +2829,7 @@
       }
     }
   ],
-  "SourceWeaponsSHA256": "BA0A6917D0DD1EC1EC39013E3EE7733C7E3904C34E4D7714553CE63E7B720922",
+  "SourceWeaponsSHA256": "50772F928D639B549BF614B1DD0B74051C0D326AA3C746E391E853BBB281F246",
   "SourceMounts54SHA256": "16DDB1DD98216EDB00D849BF2D8E51D9D0B0A7662CB2C53C7309C7B32C66E9D8",
   "SourceMounts54BytePreserved": true,
   "ExpectedExtraPropertyRows": 0,

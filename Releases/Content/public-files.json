@@ -1,6 +1,9 @@
 {
-  "Version": 1,
+  "Version": 2,
+  "ReleaseVersion": "2026.12.07.1",
+  "ReleaseTag": "derpace-2026-12-07-arsenal-v1t",
   "ReleaseReady": true,
+  "Scope": "Public content/migration only; enclosing server package supplies final runtime and deployment gates",
   "OnlyTheseFilesAreReleasePayload": true,
   "Exclude": [
     "authoring/**",
@@ -14,28 +17,28 @@
   "Files": [
     {
       "Path": "README.txt",
-      "Bytes": 4820,
-      "SHA256": "5A79395926FFF6C2A373951F44491D1A2D6BD8110CCE652573BD943853DEBD93"
+      "Bytes": 4953,
+      "SHA256": "80690EA042F59A1C4CD5782953F7C173EFACC9A7F8CC85744B8AA54124216E2B"
     },
     {
       "Path": "CATALOG.md",
-      "Bytes": 3732,
-      "SHA256": "99F41E89770637401621801A776F62EA68A4D753C2518DD2A5FF98106E971B60"
+      "Bytes": 4792,
+      "SHA256": "6C9CAE83D11C661F53FF582EA138D6F87C321609BFB30061DDAD4FCADFC0663F"
     },
     {
       "Path": "world/expected-world-templates.json",
-      "Bytes": 81330,
-      "SHA256": "F3C69C289DF016119BA4CAD5F948F4814246C4702C56159ACCA4570D26B4B779"
+      "Bytes": 91218,
+      "SHA256": "A7A4C24E7702D6B98D69961C5694888444882000EB145A286DC4D07E3BA14F7F"
     },
     {
       "Path": "world/Install-WorldContent.sql",
-      "Bytes": 140590,
-      "SHA256": "DE17126F1372E7FFF0848DCBA754E046F5EB61D16F490100D7A231301907CEB8"
+      "Bytes": 150181,
+      "SHA256": "D7E6BC1ADE60495918F0B1E890C10B4CE301E80B483270D74120ED3DF612427A"
     },
     {
       "Path": "world/Readback-WorldContent.sql",
       "Bytes": 1090,
-      "SHA256": "BB17284DB57E15EC45023570A6A41B4D10BAF055318024773391E93B86CA196C"
+      "SHA256": "25E95D0986B912ED5BFE93AC1C0373C42CACBC17B6E4A0831DBE5ECF61403365"
     },
     {
       "Path": "registry/mounts.json",
@@ -43,9 +46,9 @@
       "SHA256": "0B51E13C733CD5A4A6D7F3642E7906883102E46EDB650C50080A72ACCAC94682"
     },
     {
-      "Path": "public-weapons-12.json",
-      "Bytes": 11336,
-      "SHA256": "BA0A6917D0DD1EC1EC39013E3EE7733C7E3904C34E4D7714553CE63E7B720922"
+      "Path": "public-weapons-22.json",
+      "Bytes": 22060,
+      "SHA256": "50772F928D639B549BF614B1DD0B74051C0D326AA3C746E391E853BBB281F246"
     },
     {
       "Path": "world-schema.json",
@@ -54,33 +57,63 @@
     },
     {
       "Path": "schema-coverage.json",
-      "Bytes": 1419,
-      "SHA256": "FC695BA3190C2BAE094A70D494823D340FF1FB9C8273222DE54992346BBE4D07"
+      "Bytes": 1498,
+      "SHA256": "5F6250201A9AE437F277FE07B326CE4A34D4B07CCD8518E3AEF615BD1D997E1D"
     },
     {
       "Path": "dat-payload-map.json",
-      "Bytes": 925,
-      "SHA256": "32F4C1A7CF741E0DE3C9C3751DC2D9A49FADA00688E84FD3777D8CF562621BC2"
+      "Bytes": 963,
+      "SHA256": "4D6AB4AAFA5CE2C0FB84526F78C0476777E9DBD59145B246F530D9FB7BD6CB60"
     },
     {
       "Path": "content-proof-bindings.json",
-      "Bytes": 2243,
-      "SHA256": "0E8E433092E48B6CAC6F3B86E7351ED1EB0101C98BCC3FED44D5A72BAC4DF289"
+      "Bytes": 4000,
+      "SHA256": "C59CD2C637ABDDCEE8B66ADF93AD6C198FD8787C5E5D495977250978043785BD"
+    },
+    {
+      "Path": "definition-provenance.json",
+      "Bytes": 2985,
+      "SHA256": "E3A34417FEA503E7C3B926B509C7C67D0F5F905C577203D319F34F1911E487E4"
     },
     {
       "Path": "verification/migration-tests.json",
-      "Bytes": 5703,
-      "SHA256": "D9B10865E2D1FA08BB02211D41DC46EEB256F0CF829C974FB623A57F69853BC2"
-    },
-    {
-      "Path": "evidence/default-animation-rollback-baseline.json",
-      "Bytes": 10737,
-      "SHA256": "2F5839105D7B7D06433C78983F9BCB63FA7CB0846984498137A3DDD2E8DAEA5A"
+      "Bytes": 6340,
+      "SHA256": "8072F5F1535EFBC8B6F3F5BE3E9A50CA2C4667D1CBD258770F3BAC434DAB8D47"
     },
     {
       "Path": "evidence/atlatl-v1o-preservation.json",
       "Bytes": 7077,
       "SHA256": "C62F7EA776377C0EFB32F2EF9C0B01773B7F8D669C69334D7E457FEAFFED0B2D"
+    },
+    {
+      "Path": "evidence/saber-v1p-preservation.json",
+      "Bytes": 7823,
+      "SHA256": "F5EDDE1F369BF87DA43C4FF111B6D3A87D822727CBC66D59BA4F527D0545AA3D"
+    },
+    {
+      "Path": "evidence/darksaber-v1q-preservation.json",
+      "Bytes": 8127,
+      "SHA256": "2EBBA545B9682CAA1936C11ED50009AF1792399EE9BD96D2B2D781C604239A39"
+    },
+    {
+      "Path": "evidence/frostshard-v1r-preservation.json",
+      "Bytes": 8456,
+      "SHA256": "A59D02D1504776C2339D776669F770CDC426117517C3CDB351FFAE4D1FCF03D9"
+    },
+    {
+      "Path": "evidence/snowflake-v1s-scale-only.json",
+      "Bytes": 7540,
+      "SHA256": "2D40D541A46E9723085D42D6999C98801E8DF3C82F258323C300BAAC887A8096"
+    },
+    {
+      "Path": "evidence/saber-colors-v1t-preservation.json",
+      "Bytes": 13837,
+      "SHA256": "7394C59529EA07219CFB4BE9BAA359D512EEAD7F10D194A459DC965F7EAF9D72"
+    },
+    {
+      "Path": "evidence/default-animation-rollback-baseline.json",
+      "Bytes": 10737,
+      "SHA256": "2F5839105D7B7D06433C78983F9BCB63FA7CB0846984498137A3DDD2E8DAEA5A"
     },
     {
       "Path": "evidence/bow-safe-placeholder.json",
@@ -103,9 +136,19 @@
       "SHA256": "A2B7FCFEFEE35E6422D1D81A2930E2A7326063010AF97D7091C3C904E6E4601F"
     },
     {
+      "Path": "evidence/saber-colors-local-runtime.json",
+      "Bytes": 17775,
+      "SHA256": "4CC8EA938E0CF0B2EA94BE3BB8BB68100A200FF428592DB399D60DF3D078E126"
+    },
+    {
+      "Path": "evidence/saber-colors-ids.json",
+      "Bytes": 11764,
+      "SHA256": "C0DADEAC8BA6A335763A627D12A9868A3F59BBD250AE84A8E878CFD242067EDF"
+    },
+    {
       "Path": "content-manifest.json",
-      "Bytes": 4455,
-      "SHA256": "60B645CF52D3572325985619FD52F58B14703116887979A1B3217F577F6D9F67"
+      "Bytes": 6354,
+      "SHA256": "84F99F8F7158E862BD63713BEF3F8DD7B17D3E66FF970178079046942EF7EEDD"
     }
   ]
 }

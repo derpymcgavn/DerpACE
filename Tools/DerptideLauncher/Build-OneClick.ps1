@@ -4,8 +4,8 @@ param(
     [string]$VirindiArchive,
     [Parameter(Mandatory)][ValidatePattern('^[0-9a-fA-F]{64}$')][string]$TestPackageSha256,
     [string]$TestFeedUrl = 'https://raw.githubusercontent.com/derpymcgavn/DerpACE/master/Releases/derp-test.json',
-    [string]$TestPackageUrl = 'https://github.com/derpymcgavn/DerpACE/releases/download/derpace-2026-12-06-mounts-arsenal-v1/Derp-Test-Client-2026.12.06.1.zip',
-    [string]$TestVersion = '2026.12.06.1'
+    [string]$TestPackageUrl = 'https://github.com/derpymcgavn/DerpACE/releases/download/derpace-2026-12-07-arsenal-v1t/Derp-Test-Client-2026.12.07.1.zip',
+    [string]$TestVersion = '2026.12.07.1'
 )
 
 $ErrorActionPreference = 'Stop'

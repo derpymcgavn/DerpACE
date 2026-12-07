@@ -1,0 +1,428 @@
+{
+  "Version": 1,
+  "Passed": true,
+  "PreflightOnly": false,
+  "DatPublished": true,
+  "SourceHashes": {
+    "client_portal.dat": "A1719B072C031D206DDACC988597A4384F236D87A27240B13A4FCCC518352B83",
+    "client_highres.dat": "FCDA2BA1BEFE713946BEE8B879CC9354A7A38404DB897693005FEFEEB785AB28",
+    "client_cell_1.dat": "6DB0ABF00FBCEED62C3F1EE842EE7C1F423D732BED77A5B7C102EE89A52AB99E",
+    "client_local_English.dat": "E85C820280C88FAC7DF6C8043F5E24596E9C8774193AF4123D756546F78FB2BB"
+  },
+  "SharedSetup": "0x0200FA0B",
+  "SharedOffMesh": "0x0100FA03",
+  "OffMesh": "0x0100FA03",
+  "SourceOnMesh": "0x0100FA02",
+  "SourceCore": "0x0800FCD4",
+  "SourceHalo": "0x0800FCD3",
+  "SharedHiltSurface": "0x0800FCD5",
+  "VariantCount": 7,
+  "AddedRecords": 28,
+  "ChangedExistingRecords": 0,
+  "ActiveTriangles": 692,
+  "InactiveTriangles": 500,
+  "ItemScale": 1,
+  "SetupParts": 1,
+  "NativePlacementFrames": 8,
+  "UnionUnusedAcrossAllFourDats": true,
+  "CoreRecipe": "90percentwhite plus10percent requestedhalo RGB, rounded away fromzero;Whitecore255",
+  "Variants": [
+    {
+      "Key": "red",
+      "Color": "Red",
+      "Name": "Aurum Red Saber",
+      "Wcid": 900016,
+      "Setup": "0x0200FA0B",
+      "OffMesh": "0x0100FA03",
+      "OnMesh": "0x0100F9FE",
+      "Core": "0x0800FCCD",
+      "CoreSurface": "0x0800FCCD",
+      "Halo": "0x0800FCCC",
+      "HaloSurface": "0x0800FCCC",
+      "Icon": "0x06FFFB9F",
+      "CoreRGB": [
+        255,
+        232,
+        233
+      ],
+      "HaloRGB": [
+        255,
+        25,
+        35
+      ],
+      "CoreTranslucency": 0,
+      "HaloTranslucency": 0.65,
+      "Luminosity": 1,
+      "CombatAppearanceProperty": 9070
+    },
+    {
+      "Key": "green",
+      "Color": "Green",
+      "Name": "Aurum Green Saber",
+      "Wcid": 900017,
+      "Setup": "0x0200FA0B",
+      "OffMesh": "0x0100FA03",
+      "OnMesh": "0x0100F9FD",
+      "Core": "0x0800FCCB",
+      "CoreSurface": "0x0800FCCB",
+      "Halo": "0x0800FCCA",
+      "HaloSurface": "0x0800FCCA",
+      "Icon": "0x06FFFB9E",
+      "CoreRGB": [
+        233,
+        255,
+        236
+      ],
+      "HaloRGB": [
+        35,
+        255,
+        65
+      ],
+      "CoreTranslucency": 0,
+      "HaloTranslucency": 0.65,
+      "Luminosity": 1,
+      "CombatAppearanceProperty": 9070
+    },
+    {
+      "Key": "purple",
+      "Color": "Purple",
+      "Name": "Aurum Purple Saber",
+      "Wcid": 900018,
+      "Setup": "0x0200FA0B",
+      "OffMesh": "0x0100FA03",
+      "OnMesh": "0x0100F9FC",
+      "Core": "0x0800FCC9",
+      "CoreSurface": "0x0800FCC9",
+      "Halo": "0x0800FCC8",
+      "HaloSurface": "0x0800FCC8",
+      "Icon": "0x06FFFB9D",
+      "CoreRGB": [
+        247,
+        234,
+        255
+      ],
+      "HaloRGB": [
+        175,
+        40,
+        255
+      ],
+      "CoreTranslucency": 0,
+      "HaloTranslucency": 0.65,
+      "Luminosity": 1,
+      "CombatAppearanceProperty": 9070
+    },
+    {
+      "Key": "yellow",
+      "Color": "Yellow",
+      "Name": "Aurum Yellow Saber",
+      "Wcid": 900019,
+      "Setup": "0x0200FA0B",
+      "OffMesh": "0x0100FA03",
+      "OnMesh": "0x0100F9FB",
+      "Core": "0x0800FCC7",
+      "CoreSurface": "0x0800FCC7",
+      "Halo": "0x0800FCC6",
+      "HaloSurface": "0x0800FCC6",
+      "Icon": "0x06FFFB9C",
+      "CoreRGB": [
+        255,
+        252,
+        232
+      ],
+      "HaloRGB": [
+        255,
+        225,
+        20
+      ],
+      "CoreTranslucency": 0,
+      "HaloTranslucency": 0.65,
+      "Luminosity": 1,
+      "CombatAppearanceProperty": 9070
+    },
+    {
+      "Key": "orange",
+      "Color": "Orange",
+      "Name": "Aurum Orange Saber",
+      "Wcid": 900020,
+      "Setup": "0x0200FA0B",
+      "OffMesh": "0x0100FA03",
+      "OnMesh": "0x0100F9FA",
+      "Core": "0x0800FCC5",
+      "CoreSurface": "0x0800FCC5",
+      "Halo": "0x0800FCC4",
+      "HaloSurface": "0x0800FCC4",
+      "Icon": "0x06FFFB9B",
+      "CoreRGB": [
+        255,
+        240,
+        231
+      ],
+      "HaloRGB": [
+        255,
+        105,
+        10
+      ],
+      "CoreTranslucency": 0,
+      "HaloTranslucency": 0.65,
+      "Luminosity": 1,
+      "CombatAppearanceProperty": 9070
+    },
+    {
+      "Key": "cyan",
+      "Color": "Cyan",
+      "Name": "Aurum Cyan Saber",
+      "Wcid": 900021,
+      "Setup": "0x0200FA0B",
+      "OffMesh": "0x0100FA03",
+      "OnMesh": "0x0100F9F9",
+      "Core": "0x0800FCC3",
+      "CoreSurface": "0x0800FCC3",
+      "Halo": "0x0800FCC2",
+      "HaloSurface": "0x0800FCC2",
+      "Icon": "0x06FFFB9A",
+      "CoreRGB": [
+        231,
+        253,
+        255
+      ],
+      "HaloRGB": [
+        10,
+        235,
+        255
+      ],
+      "CoreTranslucency": 0,
+      "HaloTranslucency": 0.65,
+      "Luminosity": 1,
+      "CombatAppearanceProperty": 9070
+    },
+    {
+      "Key": "white",
+      "Color": "White",
+      "Name": "Aurum White Saber",
+      "Wcid": 900022,
+      "Setup": "0x0200FA0B",
+      "OffMesh": "0x0100FA03",
+      "OnMesh": "0x0100F9F8",
+      "Core": "0x0800FCC1",
+      "CoreSurface": "0x0800FCC1",
+      "Halo": "0x0800FCC0",
+      "HaloSurface": "0x0800FCC0",
+      "Icon": "0x06FFFB99",
+      "CoreRGB": [
+        255,
+        255,
+        255
+      ],
+      "HaloRGB": [
+        235,
+        245,
+        255
+      ],
+      "CoreTranslucency": 0,
+      "HaloTranslucency": 0.65,
+      "Luminosity": 1,
+      "CombatAppearanceProperty": 9070
+    }
+  ],
+  "ProbeOnly": false,
+  "IconsNative32Rendered": true,
+  "Records": [
+    {
+      "Id": "0x0100F9FE",
+      "Kind": "GfxObj",
+      "Binary": "records/0100F9FE.bin",
+      "SHA256": "4BAAEFEA2E06162EAA3D3E4E887241B8293B516E3872749D85B767434232170C",
+      "Length": 37419
+    },
+    {
+      "Id": "0x0800FCCD",
+      "Kind": "Surface",
+      "Binary": "records/0800FCCD.bin",
+      "SHA256": "D4EBB088FE7D9A85104C01CAABAD26960E797956B018EB73C67179DB5327B13C",
+      "Length": 20
+    },
+    {
+      "Id": "0x0800FCCC",
+      "Kind": "Surface",
+      "Binary": "records/0800FCCC.bin",
+      "SHA256": "F4B9A3424A395746203D56C5403F14304E426C8D33BCA77EA725978D8FA54F1E",
+      "Length": 20
+    },
+    {
+      "Id": "0x06FFFB9F",
+      "Kind": "RenderSurface",
+      "Binary": "records/06FFFB9F.bin",
+      "SHA256": "49837D0380844AF08117849DC608ED6B007B1C999DA682948A3F0257905F7035",
+      "Length": 4120
+    },
+    {
+      "Id": "0x0100F9FD",
+      "Kind": "GfxObj",
+      "Binary": "records/0100F9FD.bin",
+      "SHA256": "F03C74736F1C1784ED3CB15D5A391438C6DD497719477BE86F35CBED5BC0EB6D",
+      "Length": 37419
+    },
+    {
+      "Id": "0x0800FCCB",
+      "Kind": "Surface",
+      "Binary": "records/0800FCCB.bin",
+      "SHA256": "48ECD8E1C214280E511ED2A44F256DE6E8F919F35879BB68019245A1EA776DD3",
+      "Length": 20
+    },
+    {
+      "Id": "0x0800FCCA",
+      "Kind": "Surface",
+      "Binary": "records/0800FCCA.bin",
+      "SHA256": "32BE981945CE6DF1FAA39C51ED8D8C0B91E95FD696EDE04F421305EAD6E15B1C",
+      "Length": 20
+    },
+    {
+      "Id": "0x06FFFB9E",
+      "Kind": "RenderSurface",
+      "Binary": "records/06FFFB9E.bin",
+      "SHA256": "C526780202EE8FFCECC6D98E09654A833394C96B191C2D512FB82FD961AF1CE5",
+      "Length": 4120
+    },
+    {
+      "Id": "0x0100F9FC",
+      "Kind": "GfxObj",
+      "Binary": "records/0100F9FC.bin",
+      "SHA256": "23A021933F4B710F09C2F7C1AAEEFE69809030066B91D49B9193FA74353ED0F7",
+      "Length": 37419
+    },
+    {
+      "Id": "0x0800FCC9",
+      "Kind": "Surface",
+      "Binary": "records/0800FCC9.bin",
+      "SHA256": "E2452FAD898EA6DB83772A8B6BC5DA6D84CD1E4E965141DAAD7A6D422831F721",
+      "Length": 20
+    },
+    {
+      "Id": "0x0800FCC8",
+      "Kind": "Surface",
+      "Binary": "records/0800FCC8.bin",
+      "SHA256": "CDE0A9D8E037B2D935CB01267DD19110584B1E5D13B16890C9D02E3682388378",
+      "Length": 20
+    },
+    {
+      "Id": "0x06FFFB9D",
+      "Kind": "RenderSurface",
+      "Binary": "records/06FFFB9D.bin",
+      "SHA256": "32BEC54CFAB608A8C63764B5720CE9A0F9E64936C88FD174914BD610626ED74E",
+      "Length": 4120
+    },
+    {
+      "Id": "0x0100F9FB",
+      "Kind": "GfxObj",
+      "Binary": "records/0100F9FB.bin",
+      "SHA256": "B8753D9765D0957D32ACC81F06D3DEBF66FAFDB80A072CFC8712C1C6375F874C",
+      "Length": 37419
+    },
+    {
+      "Id": "0x0800FCC7",
+      "Kind": "Surface",
+      "Binary": "records/0800FCC7.bin",
+      "SHA256": "6318F2535A932B12576B41EC20605FC61A927145893BA32C5440BA790441EFA7",
+      "Length": 20
+    },
+    {
+      "Id": "0x0800FCC6",
+      "Kind": "Surface",
+      "Binary": "records/0800FCC6.bin",
+      "SHA256": "1FEAA0E097AAE03293A51D674EFDCF76E0B3169BB0A176162ED1BB774CA8C710",
+      "Length": 20
+    },
+    {
+      "Id": "0x06FFFB9C",
+      "Kind": "RenderSurface",
+      "Binary": "records/06FFFB9C.bin",
+      "SHA256": "C47D3F33696650C60FE05B30AA45EAF6D15802840A5099F5D18D2671DFBB20C3",
+      "Length": 4120
+    },
+    {
+      "Id": "0x0100F9FA",
+      "Kind": "GfxObj",
+      "Binary": "records/0100F9FA.bin",
+      "SHA256": "5691216D7E6CEAA9A822C3E45C1469423189A369A67AEC58858636E8A0C323C9",
+      "Length": 37419
+    },
+    {
+      "Id": "0x0800FCC5",
+      "Kind": "Surface",
+      "Binary": "records/0800FCC5.bin",
+      "SHA256": "35CCB4EE8E74570C25BA5AB214D89BE8C169F36F80FD689CACABF78509741BD2",
+      "Length": 20
+    },
+    {
+      "Id": "0x0800FCC4",
+      "Kind": "Surface",
+      "Binary": "records/0800FCC4.bin",
+      "SHA256": "56E62E72EF0E06CC9AFAA8685217E6B08ED0FB83F0EB7783D32915DBDDD9C064",
+      "Length": 20
+    },
+    {
+      "Id": "0x06FFFB9B",
+      "Kind": "RenderSurface",
+      "Binary": "records/06FFFB9B.bin",
+      "SHA256": "9067787277CBB7FBB65A7AB5C925343845B2CBD197FFBDA86668E508F3901F30",
+      "Length": 4120
+    },
+    {
+      "Id": "0x0100F9F9",
+      "Kind": "GfxObj",
+      "Binary": "records/0100F9F9.bin",
+      "SHA256": "41AEA3687727152ED57722F735D63728321AB9C5FB381347E5F8189E7A7FC9F9",
+      "Length": 37419
+    },
+    {
+      "Id": "0x0800FCC3",
+      "Kind": "Surface",
+      "Binary": "records/0800FCC3.bin",
+      "SHA256": "5B1D20951FA363E0494E46D66D82E90B89A448EC3A3D61BA7E96DADD0951BAB9",
+      "Length": 20
+    },
+    {
+      "Id": "0x0800FCC2",
+      "Kind": "Surface",
+      "Binary": "records/0800FCC2.bin",
+      "SHA256": "8F7849F49DF338AB7D2EC9C615F9F7FE17807B4AD0412D1980348A119014A18E",
+      "Length": 20
+    },
+    {
+      "Id": "0x06FFFB9A",
+      "Kind": "RenderSurface",
+      "Binary": "records/06FFFB9A.bin",
+      "SHA256": "A6F4B6DEF3A8ED528C7B45CB43BDCAB26E55488770759BB7B122CE869609B084",
+      "Length": 4120
+    },
+    {
+      "Id": "0x0100F9F8",
+      "Kind": "GfxObj",
+      "Binary": "records/0100F9F8.bin",
+      "SHA256": "D4A8E399BE0927B1A5D105B24A240BEBDC0317C167DF51C383684A0AA67656B9",
+      "Length": 37419
+    },
+    {
+      "Id": "0x0800FCC1",
+      "Kind": "Surface",
+      "Binary": "records/0800FCC1.bin",
+      "SHA256": "E2A084E5FDCE32B1619923A39BB5C1AB3C7DE5CDCFB5FDA25D6A649512DF5FE5",
+      "Length": 20
+    },
+    {
+      "Id": "0x0800FCC0",
+      "Kind": "Surface",
+      "Binary": "records/0800FCC0.bin",
+      "SHA256": "69BAD40F288F260187FA61367413E68EFB8B4FF4B47ECCE2D0FDC651EDFCE33F",
+      "Length": 20
+    },
+    {
+      "Id": "0x06FFFB99",
+      "Kind": "RenderSurface",
+      "Binary": "records/06FFFB99.bin",
+      "SHA256": "9EBB5269BAE95BCCD00EC68711CCD9702E63DECE498DDEDB86617C48D92788CE",
+      "Length": 4120
+    }
+  ],
+  "IconsPortalResolvable": true
+}

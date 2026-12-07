@@ -2,27 +2,43 @@
   "Passed": true,
   "Cases": [
     {
-      "Case": "Fresh66",
+      "Case": "Fresh76",
       "Passed": true,
-      "Inserted": 66,
+      "Inserted": 76,
       "Skipped": 0,
-      "All66FiveGroupsExact": true
+      "All76FiveGroupsExact": true
     },
     {
-      "Case": "ExactRerun",
+      "Case": "Exact76Rerun",
       "Passed": true,
       "Inserted": 0,
-      "Skipped": 66,
-      "All66FiveGroupsExact": true,
+      "Skipped": 76,
+      "All76FiveGroupsExact": true,
       "ExactAllTableSnapshotUnchanged": true
+    },
+    {
+      "Case": "Upgrade66To76",
+      "Passed": true,
+      "Inserted": 10,
+      "Skipped": 66,
+      "All76FiveGroupsExact": true,
+      "ExistingAllTablesExact": true
+    },
+    {
+      "Case": "Upgrade69To76",
+      "Passed": true,
+      "Inserted": 7,
+      "Skipped": 69,
+      "All76FiveGroupsExact": true,
+      "ExistingAllTablesExact": true
     },
     {
       "Case": "PartialNonPrefixEight",
       "Passed": true,
-      "Inserted": 58,
+      "Inserted": 68,
       "Skipped": 8,
-      "All66FiveGroupsExact": true,
-      "ExistingIdentitiesAndTimestampsUnchanged": true
+      "All76FiveGroupsExact": true,
+      "ExistingAllTablesExact": true
     },
     {
       "Case": "IntMismatch",
@@ -97,43 +113,47 @@
       "AfterSHA256": "FC8A6E6ED26BE3872A26C5D1C4E0BDCC6BA4F5022B0CF40B9CA23BD096F96A00"
     }
   ],
-  "CaseCount": 12,
+  "CaseCount": 14,
   "Failure": null,
-  "MigrationSHA256": "DE17126F1372E7FFF0848DCBA754E046F5EB61D16F490100D7A231301907CEB8",
-  "Expected66SHA256": "F3C69C289DF016119BA4CAD5F948F4814246C4702C56159ACCA4570D26B4B779",
-  "CoreSHA256": "9866575E6A45B818F34A45E5BADC49768116D7BAFF07AB1717F1CCF7B37A224A",
+  "MigrationSHA256": "D7E6BC1ADE60495918F0B1E890C10B4CE301E80B483270D74120ED3DF612427A",
+  "Expected76SHA256": "A7A4C24E7702D6B98D69961C5694888444882000EB145A286DC4D07E3BA14F7F",
+  "SqlTestsLoadServerRuntime": false,
   "OwnedLoopbackEndpointVerified": true,
   "SourceWorldRowsCopiedOrModified": false,
   "OnlySourceSchemaDefinitionsRead": true,
   "NoCharacterShardOrAccountQueries": true,
   "CreatedSchemas": [
-    "ace_release_6fc6f8d59f0e41fda87f152167d3e666",
-    "ace_release_ad190d11acbd47f79f0e1e597cc0fe3b",
-    "ace_release_e25e525fcec94eee96cd5bf30ee576cb",
-    "ace_release_fdcab677816d4054bda8b09c4dd1a4bb",
-    "ace_release_331b2a3d89214cf1b7e2161a3ec3ed59",
-    "ace_release_871ee392742f43c0bd892960bde7578d",
-    "ace_release_e30ca04497c44d6c8f34941a55dd5a79",
-    "ace_release_92f264ff2754436aa89a168e251c99b3",
-    "ace_release_f3cc9279652945cba3dc63f2b89cf8b2",
-    "ace_release_8a18d1ffc266491685cade28fc1a9241",
-    "ace_release_5bffd8b4ff494361adfe8dfe3d551ff5"
+    "ace_release_v1t_2765e890e3234a57945cc1bb37c7af1d",
+    "ace_release_v1t_e830606f87a64dfb9a446801e6a01cd2",
+    "ace_release_v1t_74859b8e4ba048f6a7860480e7385753",
+    "ace_release_v1t_41ccb88ce6294244be5e2426a351ad23",
+    "ace_release_v1t_a92cbe498fcd4b32871842259a98a7fb",
+    "ace_release_v1t_9d4b1d216d4e4701825ccc97c4fb694a",
+    "ace_release_v1t_6f5822b162eb489a8df6bcc69d7b9a2c",
+    "ace_release_v1t_8ee26bcb9ab4481e9febebe385920b8c",
+    "ace_release_v1t_7fbf44fc57cb4c70a71c7f6c2390ffa5",
+    "ace_release_v1t_ce25fa407588420cb963eec1a94fdf9d",
+    "ace_release_v1t_cdeb3dec12db4fc3a9cfdbecb4792299",
+    "ace_release_v1t_cf4273d349f94e87857dfae94f486cec",
+    "ace_release_v1t_556d6c47f61f45a1bdce9c589ac88f57"
   ],
   "DroppedSchemas": [
-    "ace_release_6fc6f8d59f0e41fda87f152167d3e666",
-    "ace_release_ad190d11acbd47f79f0e1e597cc0fe3b",
-    "ace_release_e25e525fcec94eee96cd5bf30ee576cb",
-    "ace_release_fdcab677816d4054bda8b09c4dd1a4bb",
-    "ace_release_331b2a3d89214cf1b7e2161a3ec3ed59",
-    "ace_release_871ee392742f43c0bd892960bde7578d",
-    "ace_release_e30ca04497c44d6c8f34941a55dd5a79",
-    "ace_release_92f264ff2754436aa89a168e251c99b3",
-    "ace_release_f3cc9279652945cba3dc63f2b89cf8b2",
-    "ace_release_8a18d1ffc266491685cade28fc1a9241",
-    "ace_release_5bffd8b4ff494361adfe8dfe3d551ff5"
+    "ace_release_v1t_2765e890e3234a57945cc1bb37c7af1d",
+    "ace_release_v1t_e830606f87a64dfb9a446801e6a01cd2",
+    "ace_release_v1t_74859b8e4ba048f6a7860480e7385753",
+    "ace_release_v1t_41ccb88ce6294244be5e2426a351ad23",
+    "ace_release_v1t_a92cbe498fcd4b32871842259a98a7fb",
+    "ace_release_v1t_9d4b1d216d4e4701825ccc97c4fb694a",
+    "ace_release_v1t_6f5822b162eb489a8df6bcc69d7b9a2c",
+    "ace_release_v1t_8ee26bcb9ab4481e9febebe385920b8c",
+    "ace_release_v1t_7fbf44fc57cb4c70a71c7f6c2390ffa5",
+    "ace_release_v1t_ce25fa407588420cb963eec1a94fdf9d",
+    "ace_release_v1t_cdeb3dec12db4fc3a9cfdbecb4792299",
+    "ace_release_v1t_cf4273d349f94e87857dfae94f486cec",
+    "ace_release_v1t_556d6c47f61f45a1bdce9c589ac88f57"
   ],
   "AllCreatedSchemasDropped": true,
   "Utf8Mb4SingleConnectionPerMigration": true,
   "FirstErrorAbortNoForce": true,
-  "Scope": "Authorized disposable ace_release_GUID schema fixtures only. No existing world/config/server/client changes. Explicit66 public expected definitions and schema-only CREATE TABLE LIKE source."
+  "Scope": "Authorized disposable ace_release_v1t_GUID schema fixtures only. No existing world/config/server/client changes. Explicit76 public expected definitions and schema-only CREATE TABLE LIKE source."
 }

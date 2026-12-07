@@ -27,13 +27,12 @@
     "weenie_properties_spell_book",
     "weenie_properties_texture_map"
   ],
-  "WeaponCount": 12,
-  "CountRows": 276,
-  "AllWeaponExtraTablesEmpty": true,
-  "NestedEmoteActionsEmpty": true,
-  "CountsSource": "authoring/all-public-weapon-table-counts.tsv",
-  "CountsSHA256": "A3F2D98A28D7FCD97289FF48177CCAB69A9019526FDD44F65CF77B911DAB3679",
+  "WeaponCount": 22,
+  "Original12CountsSHA256": "A3F2D98A28D7FCD97289FF48177CCAB69A9019526FDD44F65CF77B911DAB3679",
+  "Original12CountsProvenance": "Frozen SELECT-only V1o export",
+  "Additional10Provenance": "Guarded installation verified definitions; each installer rejects unsupported extra property rows",
+  "AllExpectedExtraTablesEmpty": true,
   "SchemaSHA256": "0A91A502A801E5C959C61EAC58ED7AD943457B900078CB7FA0D11597C7901EC3",
   "ExpectedMount54ExtraRows": 0,
-  "Scope": "SELECT-only public world templates; no character, account, admin or private-data export"
+  "Scope": "Public expected world templates only; no character, account, admin or private data"
 }

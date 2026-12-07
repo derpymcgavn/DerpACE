@@ -1,13 +1,14 @@
-DERP TEST: MOUNTS AND SHADOW ARSENAL — 2026.12.06.1
+DERP TEST: EXPANDED SHADOW ARSENAL — 2026.12.07.1
 
-Release: https://github.com/derpymcgavn/DerpACE/releases/tag/derpace-2026-12-06-mounts-arsenal-v1
+Release: https://github.com/derpymcgavn/DerpACE/releases/tag/derpace-2026-12-07-arsenal-v1t
 
 PLAYER INSTALLATION
 
-Extract Derptide-OneClick-0.4.0.zip completely, run DerptideSetup.exe, and
+Extract Derptide-OneClick-0.4.1.zip completely, run DerptideSetup.exe, and
 choose Install launcher. Select Derp Test, then Install game files or
-Repair / reinstall. Test downloads its matched retail client and V1o DATs.
+Repair / reinstall. Test downloads its matched retail client and V1t DATs.
 Normal Play checks Releases/derp-test.json for later Test updates.
+Existing 0.4.0 launchers also receive this Test data update through normal Play.
 
 Main Derptide and Classic retain their existing bundled packs and clients.
 Existing saved accounts use the same Windows-user encryption and storage.
@@ -22,7 +23,7 @@ client is rejected before replacing the current installation.
 SERVER OPERATORS
 
 The Windows x64 server package requires the .NET 10 runtime. Its core was
-published from commit 668d26fd207d556748405d91e08f9f75d2db4a6c. The later
+published from commit 19784e60f7927d1438acb7eb871d81a85ecb5974. The later
 release commit adds distribution files and the launcher without changing
 those compiled core sources.
 
@@ -31,9 +32,9 @@ databases, and chosen private mods. The release contains public configuration
 examples and a DAT-bound mounts.json; it contains no live account database or
 private server configuration.
 
-Obtain the four DATs from Derp-Test-Client-2026.12.06.1.zip and point the
+Obtain the four DATs from Derp-Test-Client-2026.12.07.1.zip and point the
 server's DatFilesDirectory at those same files. The server and players must
-use the matching V1o set. Check their hashes against the release manifest.
+use the matching V1t set. Check their hashes against the release manifest.
 Keep the ordinary retail executable in the Test client; no mount client patch
 or free-flight client is required.
 
@@ -57,11 +58,20 @@ restart a running shard.
 
 INCLUDED CONTENT
 
-12 custom weapon templates: seven Crimson-Eyed hammer appearances, the
+22 custom weapon templates: seven Crimson-Eyed hammer appearances, the
 Shadowfang katar, Crimson Oathblade, Shadow Crescent longbow, Crimson Moon
 crossbow, and Bloodmoon Fang atlatl. The approved solid models, orientation
 fixes, safe bow parts and shadow-smoke effects are retained. Two-handed
 attack animations use their default versions.
+
+Aurum Blue Saber, Darksaber, Frostshard Greatsword, and seven additional
+Aurum saber colors are included. The colored blades ignite only while
+actually wielded in combat. They require this server core's cosmetic
+CombatAppearance property 9070, and use the ordinary retail client.
+Frostshard retains its translucent ice center, cold mist and enlarged
+snowflakes. The new colors are red, green, purple, yellow, orange, cyan
+and white. The world migration now covers all 76 templates and accepts
+exact older 66-template or 69-template installations.
 
 54 mount essences share the existing 1512 fitted profiles for 28 supported
 rider bodies. Each essence starts with 50 uses and a shared five-second
@@ -88,9 +98,10 @@ overlap the body during the stock throw release, as documented in its project.
 
 BUILD AND VERIFICATION
 
-The release core passed 141 mount-item/runtime checks and 245 full-catalog
-checks against the actual published assembly. The launcher passed 57 functional
-checks plus archive/source verification. Full client-pack entries are compared
+The release core passed 593 checks against the actual published assembly:
+141 mount-item/runtime, 245 full-catalog, 42 saber lifecycle and 165 saber-color
+checks. Both the frozen 0.4.0 updater and refreshed 0.4.1 launcher are checked
+against the new Test release, with archive/source verification. Full client-pack entries are compared
 to the approved sources. These checks do not claim every outfit, race and
 combat pose was manually tested in the retail client.
 

@@ -1,11 +1,11 @@
 {
-  "Version": "V1o",
+  "Version": "V1t",
   "FullFiles": true,
   "Files": [
     {
       "Name": "client_portal.dat",
-      "Bytes": 1661730816,
-      "SHA256": "98B6171A8D174D9745B020E5E4B106AC8578C68538963AC87AD07899C71166F8"
+      "Bytes": 1730674688,
+      "SHA256": "9B1EF6789FE2D2E95B80F75969D52A0B4FB20C42260E93CEE8BDA1C0D58B94C7"
     },
     {
       "Name": "client_highres.dat",
@@ -23,8 +23,8 @@
       "SHA256": "E85C820280C88FAC7DF6C8043F5E24596E9C8774193AF4123D756546F78FB2BB"
     }
   ],
-  "TotalBytes": 2206281728,
+  "TotalBytes": 2275225600,
+  "SourceDataset": "Shadow-Arsenal-DATs-v1t",
   "NoRejectedAnimation": true,
-  "SourceDataset": "Shadow-Arsenal-DATs-v1o",
-  "Scope": "Exact full4DAT map; content authoring does not duplicate or modify these files."
+  "Scope": "Frozen full4DAT fingerprints from chained native readback proofs; this author does not duplicate or modify DAT files."
 }

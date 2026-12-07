@@ -1,49 +1,88 @@
 {
   "StaticBindingPassed": true,
   "TemporarySchemaMigrationTestPassed": true,
+  "ProductionWorldMigrationExecutedByThisAuthor": false,
+  "ExistingWorldOrShardRowsModified": false,
+  "MigrationCaseCount": 14,
+  "DisposableSchemasCreatedAndDropped": 13,
+  "MigrationReceipt": {
+    "Path": "verification/migration-tests.json",
+    "SHA256": "8072F5F1535EFBC8B6F3F5BE3E9A50CA2C4667D1CBD258770F3BAC434DAB8D47"
+  },
+  "Original66DefinitionsExact": true,
+  "OriginalMount54SourceExact": true,
+  "MountRegistryByteExact": true,
+  "ReviewedSchemaByteExact": true,
   "ExactDefaultTwoHandAnimation": true,
   "RejectedTrial03FA17Absent": true,
   "BowSafePlaceholderAndOrientationPreserved": true,
-  "All12CurrentSmokeBindings": true,
+  "OriginalTwelveSmokePreserved": true,
+  "Saber9070CombatAppearanceRequired": true,
   "Proofs": [
-    {
-      "Path": "evidence/default-animation-rollback-baseline.json",
-      "SHA256": "2F5839105D7B7D06433C78983F9BCB63FA7CB0846984498137A3DDD2E8DAEA5A",
-      "SourcePath": "work/two-hand-animation/rollback-default/rollback-baseline-proof.json"
-    },
     {
       "Path": "evidence/atlatl-v1o-preservation.json",
       "SHA256": "C62F7EA776377C0EFB32F2EF9C0B01773B7F8D669C69334D7E457FEAFFED0B2D",
       "SourcePath": "work/shadow-atlatl/verification/final-v1o/atlatl-final-readback.json"
     },
     {
+      "Path": "evidence/saber-v1p-preservation.json",
+      "SHA256": "F5EDDE1F369BF87DA43C4FF111B6D3A87D822727CBC66D59BA4F527D0545AA3D",
+      "SourcePath": "work/aurum-saber/dat/verification/final-v1p/saber-final-readback.json"
+    },
+    {
+      "Path": "evidence/darksaber-v1q-preservation.json",
+      "SHA256": "2EBBA545B9682CAA1936C11ED50009AF1792399EE9BD96D2B2D781C604239A39",
+      "SourcePath": "work/aurum-darksaber/dat/verification/final-v1q/darksaber-final-readback.json"
+    },
+    {
+      "Path": "evidence/frostshard-v1r-preservation.json",
+      "SHA256": "A59D02D1504776C2339D776669F770CDC426117517C3CDB351FFAE4D1FCF03D9",
+      "SourcePath": "work/frostshard-greatsword/dat/verification/final-v1r/frostshard-final-readback.json"
+    },
+    {
+      "Path": "evidence/snowflake-v1s-scale-only.json",
+      "SHA256": "2D40D541A46E9723085D42D6999C98801E8DF3C82F258323C300BAAC887A8096",
+      "SourcePath": "work/frostshard-greatsword/snowflakes-v2/verification/final-v1s/snowflakes-v2-readback.json"
+    },
+    {
+      "Path": "evidence/saber-colors-v1t-preservation.json",
+      "SHA256": "7394C59529EA07219CFB4BE9BAA359D512EEAD7F10D194A459DC965F7EAF9D72",
+      "SourcePath": "work/aurum-saber-colors/dat/verification/final-v1t/saber-colors-final-readback.json"
+    },
+    {
+      "Path": "evidence/default-animation-rollback-baseline.json",
+      "SHA256": "2F5839105D7B7D06433C78983F9BCB63FA7CB0846984498137A3DDD2E8DAEA5A",
+      "Source": "Frozen V1o content evidence"
+    },
+    {
       "Path": "evidence/bow-safe-placeholder.json",
       "SHA256": "26367E4C34083C7B9069A1A452905181FFC800534488727210103189CEFCA79D",
-      "SourcePath": "work/shadow-crescent/repair-v1i/verification/final-v1i/placeholder-final-readback.json"
+      "Source": "Frozen V1o content evidence"
     },
     {
       "Path": "evidence/bow-upper-lower-orientation.json",
       "SHA256": "D29E6EED8FD93A6109634471C7C25C53B6FB3E7BD5490008B0EF23FFD9F0A604",
-      "SourcePath": "work/shadow-crescent/orientation-v1j/verification/final-v1j/orientation-final-readback.json"
+      "Source": "Frozen V1o content evidence"
     },
     {
       "Path": "evidence/current-12-smoke.json",
       "SHA256": "3EF2E7CF0CCF9B23E937934A95D741E214253D701A8D341174DD8333B5F35B67",
-      "SourcePath": "outputs/Shadow-Arsenal-DATs-v1o/arsenal-smoke-manifest-v1o.json"
+      "Source": "Frozen V1o content evidence"
     },
     {
       "Path": "evidence/mount-item-native-assets.json",
       "SHA256": "A2B7FCFEFEE35E6422D1D81A2930E2A7326063010AF97D7091C3C904E6E4601F",
-      "SourcePath": "work/mount-items/definitions/native-asset-proof.json"
+      "Source": "Frozen V1o content evidence"
+    },
+    {
+      "Path": "evidence/saber-colors-local-runtime.json",
+      "SHA256": "4CC8EA938E0CF0B2EA94BE3BB8BB68100A200FF428592DB399D60DF3D078E126",
+      "Scope": "Local same-feature core3246; new release-core proof is bound separately"
+    },
+    {
+      "Path": "evidence/saber-colors-ids.json",
+      "SHA256": "C0DADEAC8BA6A335763A627D12A9868A3F59BBD250AE84A8E878CFD242067EDF"
     }
   ],
-  "Scope": "Uses frozen fullpreservation/default-animation proofs. No new broadDAT scan or native playtest.",
-  "ProductionWorldMigrationExecutedByThisAuthor": false,
-  "ExistingWorldOrShardRowsModified": false,
-  "MigrationCaseCount": 12,
-  "DisposableSchemasCreatedAndDropped": 11,
-  "MigrationReceipt": {
-    "Path": "verification/migration-tests.json",
-    "SHA256": "D9B10865E2D1FA08BB02211D41DC46EEB256F0CF829C974FB623A57F69853BC2"
-  }
+  "Scope": "Transitive exact-payload/metadata preservation chain V1m rollback→V1o→V1p→V1q→V1r→V1s scale-only→V1t. No fresh broad DAT scan or claim of manual testing of every finish/body."
 }

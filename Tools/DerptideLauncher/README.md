@@ -1,6 +1,8 @@
-# Derptide Launcher 0.4.0
+# Derptide Launcher 0.4.1
 
 ## One-click bundle
+
+This release refreshes the Derp Test fallback to `2026.12.07.1`, including the current V1t weapon DATs. Existing 0.4.0 launchers already follow the same Test feed and receive the new game files when normal Play checks for updates. Derptide, Classic, add-ons and saved-account behavior remain unchanged.
 
 Extract the whole release ZIP, including its `packs` and `addons` folders. Run `DerptideSetup.exe` and select **Install launcher**. Then pick a world and select **Install game files**. Derptide and Classic install from their unchanged 0.3.0 packs. Derp Test downloads its matched unmodified retail client and current mount/weapon DATs over HTTPS. Keep the extracted setup folder for the bundled worlds and optional add-ons. If you move it, run its `DerptideSetup.exe` again to reconnect those packs.
 
@@ -17,7 +19,7 @@ The add-on option installs the plugins and their dependencies. In-game plugin us
 For this release, reuse the exact 0.3.0 `derptide.zip` and `classic.zip` in a staging directory's `packs` subfolder. Build the Test client ZIP separately with `Pack-Client.ps1`, including the native client, runtime DLLs, and matched DATs. Publish that ZIP at the immutable release URL before enabling the feed. The one-click ZIP deliberately does not bundle a third client pack, keeping each GitHub release asset below 2 GiB.
 
 ```powershell
-.\Build-OneClick.ps1 -StagingDirectory .\staging -Output .\Derptide-OneClick-0.4.0.zip -TestPackageSha256 <64-hex-Test-ZIP-SHA256> -VirindiArchive .\virindi-offline-installer-1.1.zip
+.\Build-OneClick.ps1 -StagingDirectory .\staging -Output .\Derptide-OneClick-0.4.1.zip -TestPackageSha256 <64-hex-Test-ZIP-SHA256> -VirindiArchive .\virindi-offline-installer-1.1.zip
 ```
 
 Pass `-VirindiArchive .\virindi-offline-installer-1.1.zip` to include the optional add-ons. The build checks the supplied archive against the reviewed release checksum. The launcher repeats that check before extracting the installers and plugin files.
