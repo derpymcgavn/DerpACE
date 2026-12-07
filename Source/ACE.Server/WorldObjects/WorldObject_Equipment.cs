@@ -186,6 +186,7 @@ namespace ACE.Server.WorldObjects
 
         public virtual void OnWield(Creature creature)
         {
+            creature.BroadcastCombatAppearance(this);
             EmoteManager.OnWield(creature);
 
             // Thief's Dagger: enter stealth.
@@ -230,6 +231,7 @@ namespace ACE.Server.WorldObjects
 
         public virtual void OnUnWield(Creature creature)
         {
+            creature.BroadcastCombatAppearance(this);
             EmoteManager.OnUnwield(creature);
 
             // Thief's Dagger: only exit stealth when the last Thief's Dagger is removed

@@ -113,6 +113,10 @@ namespace ACE.Entity.Enum.Properties
         MorphicOriginalSkinPalette       = 9010,
         GravecallerCorpseSoundTable       = 9011,
         GravecallerCorpseCombatTable      = 9012,
+
+        // Server-only single-part melee appearance while actually wielded in combat.
+        // Value is a GfxObj (0x01); the canonical OFF part stays in the item's Setup.
+        CombatAppearance                 = 9070,
     }
 
     public static class PropertyDataIdExtensions
@@ -163,6 +167,8 @@ namespace ACE.Entity.Enum.Properties
 
         public static bool IsHexData(this PropertyDataId property)
         {
+            if (property == PropertyDataId.CombatAppearance)
+                return true;
 
             switch (property)
             {

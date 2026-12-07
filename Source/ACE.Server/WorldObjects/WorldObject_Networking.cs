@@ -223,6 +223,7 @@ namespace ACE.Server.WorldObjects
         private void SerializeModelData(BinaryWriter writer)
         {
             var objDesc = CalculateObjDesc();
+            ApplyCombatAppearance(objDesc);
 
             writer.Write((byte)0x11);
             writer.Write((byte)objDesc.SubPalettes.Count);

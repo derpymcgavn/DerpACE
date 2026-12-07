@@ -100,6 +100,9 @@ namespace ACE.Server.WorldObjects
 
             queueTime = HandleStanceQueue(animLength);
 
+            if (!animOnly)
+                RefreshCombatAppearances();
+
             //Console.WriteLine($"SetCombatMode(): queueTime({queueTime}) + animLength({animLength})");
             return queueTime + animLength;
         }
